@@ -82,7 +82,12 @@ def call_model(client, types, model: str, image: bytes, max_retries: int):
             return client.models.generate_content(
                 model=model,
                 contents=[PROMPT, types.Part.from_bytes(data=image, mime_type="image/jpeg")],
-                config=types.GenerateContentConfig(response_mime_type="application/json"),
+                config=types.GenerateContentConfig(
+                response_mime_type="application/json",
+                # Transcription is extraction, not deep reasoning: low thinking
+                # cuts latency and thought tokens (smoke test: ~1,050/doc).
+                thinking_config=types.ThinkingConfig(thinking_level="low"),
+            ),
             )
         except Exception as e:  # noqa: BLE001 - re-raised unless transient
             transient = any(s in str(e).upper() for s in
@@ -159,8 +164,8 @@ def main() -> int:
     p.add_argument("--start", type=int, default=1)
     p.add_argument("--end", type=int, default=TOTAL)
     p.add_argument("--limit", type=int, default=0, help="process at most N pending documents")
-    p.add_argument("--workers", type=int, default=4, help="parallel calls; keep low on free tier")
-    p.add_argument("--max-retries", type=int, default=5)
+    p.add_argument("--workers", type=int, default=2, help="parallel calls; keep low on free tier")
+    p.add_argument("--max-retries", type=int, default=3)
     p.add_argument("--image-transform", default=DEFAULT_TRANSFORM)
     p.add_argument("--force", action="store_true", help="redo documents that already validate")
     p.add_argument("--dry-run", action="store_true")
@@ -202,14 +207,19 @@ def main() -> int:
         return 2
     from google import genai  # lazy: --dry-run/--make-csv work without the SDK
     from google.genai import types
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    # 3-minute HTTP timeout: without it a single 503/high-demand call hung
+    # ~40 minutes in the smoke test (SDK/server-side retries).
+    client = genai.Client(
+        api_key=os.environ["GEMINI_API_KEY"],
+        http_options=types.HttpOptions(timeout=180_000),
+    )
 
     failures = []
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = {pool.submit(process_one, i, args, client, types): i for i in pending}
         for fut in as_completed(futures):
             try:
-                print(fut.result(), flush=True)
+                print(time.strftime("%H:%M:%S"), fut.result(), flush=True)
             except Exception as e:  # noqa: BLE001 - collect, keep going, report at end
                 failures.append((futures[fut], str(e)))
                 print(f"FAIL {futures[fut]:05d}: {e}", flush=True)
