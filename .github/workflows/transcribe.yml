@@ -1,0 +1,49 @@
+name: Transcribe Saba Tuvia archive
+
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Gemini model ID"
+        default: "gemini-4-hydrogen"
+      limit:
+        description: "Max documents this run (0 = all pending; use 3 for a smoke test)"
+        default: "3"
+      image_transform:
+        description: "Yad Vashem image transform"
+        default: "t_f_low_image"
+
+permissions:
+  contents: write
+
+# One run at a time: parallel runs would race on committing outputs.
+concurrency: transcribe
+
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Transcribe
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: >
+          python transcribe.py --model "${{ inputs.model }}"
+          --limit "${{ inputs.limit }}"
+          --image-transform "${{ inputs.image_transform }}"
+      - name: Build CSV
+        if: always()
+        run: python transcribe.py --model "${{ inputs.model }}" --make-csv
+      - name: Commit outputs
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add outputs/
+          git diff --cached --quiet || git commit -m "Transcribe with ${{ inputs.model }} (limit ${{ inputs.limit }})"
+          git push
