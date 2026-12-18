@@ -1,0 +1,21 @@
+{
+  "file": "00001.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00001.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 444,
+    "thought_tokens": 1029,
+    "total_tokens": 2841
+  },
+  "result": {
+    "language": "Hebrew, English",
+    "transcription": "ארכיון יד ושם\nYAD VASHEM ARCHIVES\n\nRECORD GROUP: O.75 חטיבה :\nRECORD GROUP: אוסף מכתבים שם חטיבה :\nוגלויות\n\nFILE NUMBER: 3872 מספר תיק :\n\nPREVIOUS FILE סימול תיק קודם :\nNUMBER:\n\nORIGINAL ARCHIVE: ארכיון מוצא :\n\nORIGINAL FILE סימול מקורי :\nNUMBER:\n\nINVENTORY 126 12264 מספר נכנסות :\nNUMBER:\n\nNUMBER OF PAGES: 500 מספר עמודים :\nITEM NUMBER: מספר פריט :\n12612299",
+    "translation_he": "ארכיון יד ושם\n\nחטיבה: O.75\nשם חטיבה: אוסף מכתבים וגלויות\n\nמספר תיק: 3872\n\nסימול תיק קודם:\n\nארכיון מוצא:\n\nסימול מקורי:\n\nמספר נכנסות: 126 12264\n\nמספר עמודים: 500\nמספר פריט: 12612299",
+    "people": [],
+    "places": [],
+    "dates": [],
+    "notes": "Printed bilingual (Hebrew and English) Yad Vashem Archives cover sheet featuring the Yad Vashem logo at the top. The record group (O.75) and name ('אוסף מכתבים וגלויות') are printed, while the file number (3872), inventory number (126 12264), number of pages (500), and item number (12612299) are handwritten in pencil."
+  }
+}

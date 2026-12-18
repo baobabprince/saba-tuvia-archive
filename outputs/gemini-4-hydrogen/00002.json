@@ -1,0 +1,32 @@
+{
+  "file": "00002.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00002.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 437,
+    "thought_tokens": 1078,
+    "total_tokens": 2883
+  },
+  "result": {
+    "language": "Hebrew",
+    "transcription": "ב\"ה\nבסימן טוב ✡ ובמזל טוב\nמלכה צוקרברוט        טוביה הוטנר\nנתניה                נתניה\nמתכבדים בזה להזמין את כב' וב\"ב לחתונתם\nשתתקיים ביום שלישי כ\"ג בתשרי (7.10.47).\nהחופה תתקיים בשעה 7 בערב בבית מוברמן, גבע, אצל אורגלר.\nהמען למברקים: צוקרברוט-הוטנר, נתניה, גבע",
+    "translation_he": "בעזרת השם\nבסימן טוב ובמזל טוב\nמלכה צוקרברוט (נתניה) וטוביה הוטנר (נתניה)\nמתכבדים בזה להזמין את כבודו ובני ביתו לחתונתם\nשתתקיים ביום שלישי כ\"ג בתשרי (7.10.47).\nהחופה תתקיים בשעה 7 בערב בבית מוברמן, גבע, אצל אורגלר.\nהמען למברקים: צוקרברוט-הוטנר, נתניה, גבע",
+    "people": [
+      "מלכה צוקרברוט",
+      "טוביה הוטנר",
+      "מוברמן",
+      "אורגלר"
+    ],
+    "places": [
+      "נתניה",
+      "גבע",
+      "בית מוברמן"
+    ],
+    "dates": [
+      "יום שלישי כ\"ג בתשרי (7.10.47)"
+    ],
+    "notes": "Printed wedding invitation card in Hebrew, with a Star of David symbol in the header. No handwriting or stamps."
+  }
+}
