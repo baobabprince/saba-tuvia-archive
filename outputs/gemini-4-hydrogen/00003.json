@@ -1,0 +1,28 @@
+{
+  "file": "00003.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00003.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 344,
+    "thought_tokens": 683,
+    "total_tokens": 2395
+  },
+  "result": {
+    "language": "Hebrew",
+    "transcription": "313/63\nקורקוב, ח אייר\nלחבר טובה גרין שום!\nאנו מאשרים את קבלת גלויתך והננו להודיעך\nשאנו מסכימים לביאתך על כבוש עבודה למשך\nשבועיים.\nבברכת הגשמה\n[ארנאי?]\n[סכנים?]",
+    "translation_he": "313/63\nקרקוב, ח' אייר\nלחבר טובה גרין שלום!\nאנו מאשרים את קבלת גלוייתך והננו להודיעך\nשאנו מסכימים לביאתך על כיבוש עבודה למשך\nשבועיים.\nבברכת הגשמה\n[ארנאי?]\n[סכנים?]",
+    "people": [
+      "טובה גרין",
+      "ארנאי"
+    ],
+    "places": [
+      "קורקוב"
+    ],
+    "dates": [
+      "ח אייר"
+    ],
+    "notes": "Handwritten in pencil/ink on a card with a vertical fold crease in the middle. The name 'טובה' is written over in darker ink. Red circular stamp on the bottom left with Polish and Hebrew text ('הסתדרות החלוץ המזרחי')."
+  }
+}

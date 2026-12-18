@@ -1,0 +1,30 @@
+{
+  "file": "00004.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00004.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 337,
+    "thought_tokens": 582,
+    "total_tokens": 2287
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Kartka pocztowa\nNadawca:\n[Kibuc?] [לא קריא]\n[Kraków?], skr. p. [17?]\n\n[Otrzymano?] 8/XII 1939\n\nW. P.\nDow Schlesinger\nTarnów\nTargowa 10\ndla [Tobiasza?] [לא קריא]",
+    "translation_he": "גלוית דואר\nהשולח:\n[קיבוץ?] [לא קריא]\n[קרקוב?], ת.ד. [17?]\n\n[התקבל?] 8/XII 1939\n\nלכבוד\nדב שלזינגר\nטרנוב\nטרגובה 10\nעבור [טוביה?] [לא קריא]",
+    "people": [
+      "Dow Schlesinger",
+      "Tobiasz [לא קריא]"
+    ],
+    "places": [
+      "Kraków",
+      "Tarnów",
+      "Targowa 10"
+    ],
+    "dates": [
+      "8/XII 1939"
+    ],
+    "notes": "Printed Polish postcard ('Kartka pocztowa') with faint pencil handwriting. Postage stamp has been removed, leaving a partial circular postmark."
+  }
+}

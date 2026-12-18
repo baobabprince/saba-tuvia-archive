@@ -1,0 +1,41 @@
+{
+  "file": "00005.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00005.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 786,
+    "thought_tokens": 603,
+    "total_tokens": 2757
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Absender: Jehuda Rosenzweig\nTarnów, Osten\nul. Zamkowa 2\nw lepszym porządku. Często\nprzychodzimy do Was. Tak\nsamo jak u Dawa i Joska.\nPozdrawiamy was serdecznie\nTwoi Koledzy\n[Fejnek?]\n[Lubek?]\n\nLiceum Rolnicze\nBiałokrynica\nK Krzemieńca\nOddział leśny\nKurs I dla [לא קריא]\n\nP.S. Pozdrowienie od dziew-\nczy Luski. [Jo lolą?]\ndla Joska S. Proszę Cię bardzo napisz\ndo Leibka kartkę o ile jest w możliwym\n[rynek?].\n\nOczekujemy na\nkartkę na\nodpowiedź\n\nPostkarte\nKibuc „Baderech”\nZamiast dla T. Hüttner.\nVilnius\nSzeptyckiego 10/8\nLitwa",
+    "translation_he": "השולח: יהודה רוזנצווייג\nטרנוב, אוסטן (מזרח)\nרח' זמקובה 2\nבסדר טוב יותר. לעתים קרובות\nאנו באים אליכם. כמו\nכן אצל דב ויוסק.\nאנו דורשים בשלומכם בחום\nחבריך\n[פיינק?]\n[לובק?]\n\nתיכון חקלאי\nביאלוקריניצה\nליד קרמניץ\nמחלקת יערנות\nקורס א' עבור [לא קריא]\n\nנ.ב. דרישת שלום מהבחורה\nלוסקה. [לא קריא]\nעבור יוסק ס. אני מבקש ממך מאוד כתוב\nללייבק גלויה אם הדבר אפשרי\n[לא קריא].\n\nאנו מצפים\nלגלויה\nכתשובה\n\nגלויה\nקיבוץ \"בדרך\"\nבמקום עבור ט. היטנר.\nוילנה\nשפטיצקייגו 10/8\nליטא",
+    "people": [
+      "Jehuda Rosenzweig",
+      "Dawa",
+      "Joska",
+      "Fejnek",
+      "Lubek",
+      "Luska",
+      "Joska S.",
+      "Leibek",
+      "T. Hüttner"
+    ],
+    "places": [
+      "Tarnów, Osten",
+      "ul. Zamkowa 2",
+      "Białokrynica",
+      "Krzemieńca",
+      "Vilnius",
+      "Szeptyckiego 10/8",
+      "Litwa"
+    ],
+    "dates": [
+      "21.2.40"
+    ],
+    "notes": "Postcard (Postkarte) with German printed form, 30 Groschen stamp ('Deutsche Post OSTEN'), postmark 'TARNOW 21.2.40', and red German censorship stamp 'Geprüft / Oberkommando der Wehrmacht'. Handwritten in Polish."
+  }
+}
