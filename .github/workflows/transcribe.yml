@@ -13,9 +13,9 @@ on:
         description: "Yad Vashem image transform"
         default: "t_f_low_image"
   schedule:
-    # Every 6 hours, 20 documents per run = ~80/day.
-    # 662 remaining on 2026-12-18 -> done in ~9 days, before month end.
-    - cron: "17 */6 * * *"
+    # Free tier quota is 20 requests/day for gemini-4-hydrogen, resetting
+    # at midnight Pacific (10:00 IST). One run of 20/day, just after reset.
+    - cron: "17 8 * * *"
 
 permissions:
   contents: write
@@ -39,7 +39,7 @@ jobs:
         run: >
           python transcribe.py --model "${{ inputs.model || 'gemini-4-hydrogen' }}"
           --limit "${{ inputs.limit || '20' }}"
-          --image-transform "${{ inputs.image_transform || 't_f_low_image' }}"
+          --image-transform "${{ inputs.image_transform || 't_f_low_image' }}" --max-retries 1
       - name: Build CSV
         if: always()
         run: python transcribe.py --model "${{ inputs.model || 'gemini-4-hydrogen' }}" --make-csv
