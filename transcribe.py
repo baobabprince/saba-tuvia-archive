@@ -155,6 +155,12 @@ def make_csv(out_dir: Path) -> Path:
                                  "translation_he", "people", "places", "dates", "notes"])
         writer.writeheader()
         writer.writerows(rows)
+    # Keep TIMELINE.md / INDEX.md current with every batch.
+    try:
+        import build_index
+        build_index.build(out_dir)
+    except Exception as e:  # index is a bonus; never fail the batch for it
+        print(f"index build skipped: {e}", flush=True)
     return csv_path
 
 
