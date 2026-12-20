@@ -7,11 +7,15 @@ on:
         description: "Gemini model ID"
         default: "gemini-4-hydrogen"
       limit:
-        description: "Max documents this run (0 = all pending; use 3 for a smoke test)"
-        default: "3"
+        description: "Max documents this run (0 = all pending)"
+        default: "20"
       image_transform:
         description: "Yad Vashem image transform"
         default: "t_f_low_image"
+  schedule:
+    # Every 6 hours, 20 documents per run = ~80/day.
+    # 662 remaining on 2026-12-18 -> done in ~9 days, before month end.
+    - cron: "17 */6 * * *"
 
 permissions:
   contents: write
@@ -22,7 +26,7 @@ concurrency: transcribe
 jobs:
   transcribe:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,17 +37,18 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: >
-          python transcribe.py --model "${{ inputs.model }}"
-          --limit "${{ inputs.limit }}"
-          --image-transform "${{ inputs.image_transform }}"
+          python transcribe.py --model "${{ inputs.model || 'gemini-4-hydrogen' }}"
+          --limit "${{ inputs.limit || '20' }}"
+          --image-transform "${{ inputs.image_transform || 't_f_low_image' }}"
       - name: Build CSV
         if: always()
-        run: python transcribe.py --model "${{ inputs.model }}" --make-csv
+        run: python transcribe.py --model "${{ inputs.model || 'gemini-4-hydrogen' }}" --make-csv
       - name: Commit outputs
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add outputs/
-          git diff --cached --quiet || git commit -m "Transcribe with ${{ inputs.model }} (limit ${{ inputs.limit }})"
+          git diff --cached --quiet || git commit -m "Transcribe with ${{ inputs.model || 'gemini-4-hydrogen' }} (limit ${{ inputs.limit || '20' }})"
+          git pull --rebase origin master
           git push
