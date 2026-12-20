@@ -90,6 +90,10 @@ def call_model(client, types, model: str, image: bytes, max_retries: int):
             ),
             )
         except Exception as e:  # noqa: BLE001 - re-raised unless transient
+            # Daily free-tier quota (20 req/day): retrying only burns time,
+            # the quota resets tomorrow. Fail fast.
+            if "PERDAY" in str(e).upper().replace("_", "") or "per day" in str(e).lower():
+                raise
             transient = any(s in str(e).upper() for s in
                             ("429", "503", "UNAVAILABLE", "RESOURCE_EXHAUSTED", "QUOTA"))
             if transient and attempt < max_retries:
