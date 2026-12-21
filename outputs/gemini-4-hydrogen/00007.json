@@ -1,0 +1,31 @@
+{
+  "file": "00007.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00007.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 432,
+    "thought_tokens": 527,
+    "total_tokens": 2327
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Absender: Leib Rosenzweig.\nTarnow Ost\nul. Zamkowa 3.\n\nOczekujemy rychłej\nodpowiedzi.\nOsobiste pozdrowienia\ndla Baszka.\n\nPostkarte\n30 Groschen 30\nDeutsche Post OSTEN\n\nKibus „Baderech”\ndla T. Shüttuera\nVilnius\nKijowska 9-ve 4/37\nLietuva",
+    "translation_he": "שולח: לייב רוזנצווייג.\nטרנוב מזרח\nרחוב זמקובה 3.\n\nאנו מצפים לתשובה\nמהירה.\nדרישת שלום אישית\nלבשקה.\n\nגלויה\n30 גרושן 30\nהדואר הגרמני במזרח\n\nקיבוץ \"בדרך\"\nעבור ט. שיטואר\nוילנה\nרחוב קיובסקה 9-ו 4/37\nליטא",
+    "people": [
+      "Leib Rosenzweig",
+      "Baszka",
+      "T. Shüttuera"
+    ],
+    "places": [
+      "Tarnow Ost",
+      "ul. Zamkowa 3",
+      "Vilnius",
+      "Kijowska 9-ve 4/37",
+      "Lietuva"
+    ],
+    "dates": [],
+    "notes": "Printed German postcard ('Postkarte') with handwritten Polish text. Features a '30 Groschen Deutsche Post OSTEN' stamp, a faint 'TARNOW' postmark, and a red Nazi censorship stamp ('Auslandsbriefprüfstelle Königsberg (Pr)')."
+  }
+}
