@@ -18,11 +18,28 @@ import argparse
 import csv
 import json
 import os
+import re
 import sys
+import threading
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
+
+# Free tier for gemini-4-hydrogen is 5 requests/minute AND 20/day
+# (learned 2026-12-21: 19/20 failed, mostly per-minute 429s). Pace request
+# starts at least 13s apart so a 20-doc batch stays under 5/minute.
+_MIN_INTERVAL = 13.0
+_rate_lock = threading.Lock()
+_last_start = [0.0]
+
+
+def _pace() -> None:
+    with _rate_lock:
+        wait = _last_start[0] + _MIN_INTERVAL - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        _last_start[0] = time.monotonic()
 
 # t_f_low_image is what the old pipeline used. The transform is a flag so a
 # higher-resolution variant can be smoke-tested (--image-transform) without
@@ -76,9 +93,15 @@ def download(url: str) -> bytes:
 
 
 def call_model(client, types, model: str, image: bytes, max_retries: int):
-    delay = 5
-    for attempt in range(1, max_retries + 1):
+    # Transient 429 (per-minute) / 503 need real retries with waits; the
+    # workflow passes --max-retries 1, which is too few. Floor at 8 attempts
+    # (paced, so worst case adds minutes, not quota: failed calls that hit
+    # the per-minute limit are retried after the window resets).
+    attempts = max(max_retries, 8)
+    delay = 10
+    for attempt in range(1, attempts + 1):
         try:
+            _pace()
             return client.models.generate_content(
                 model=model,
                 contents=[PROMPT, types.Part.from_bytes(data=image, mime_type="image/jpeg")],
@@ -96,9 +119,14 @@ def call_model(client, types, model: str, image: bytes, max_retries: int):
                 raise
             transient = any(s in str(e).upper() for s in
                             ("429", "503", "UNAVAILABLE", "RESOURCE_EXHAUSTED", "QUOTA"))
-            if transient and attempt < max_retries:
-                time.sleep(delay)
-                delay *= 2
+            if transient and attempt < attempts:
+                # Honor the API's retryDelay (per-minute 429 says ~57s).
+                m = re.search(r"retry in ([\d.]+)s|retryDelay\D+(\d+)s", str(e))
+                wait = float(m.group(1) or m.group(2)) + 3 if m else delay
+                print(f"  transient error, retry {attempt}/{attempts} in {wait:.0f}s: "
+                      f"{str(e)[:120]}", flush=True)
+                time.sleep(wait)
+                delay = min(delay * 2, 120)
             else:
                 raise
 
