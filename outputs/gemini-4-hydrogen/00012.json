@@ -1,0 +1,33 @@
+{
+  "file": "00012.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00012.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 689,
+    "thought_tokens": 1029,
+    "total_tokens": 3086
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "21/V 1940. Kochany Romku. [Tarnów?].\nZ twoją kartką bardzo się ucieszyłem\nbo bardzo długo oczekiwałem od ciebie pisma\nco do mnie to już mija dziesiąty tydzień\njak nie jestem w Tarnowie pracuję\nrazem z Szymkiem i twoim Tatuniem.\nBardzo mnie cieszy że otrzymałeś mój\nostatni list, bo ci w tym liście bardzo\ndużo napisałem ale obecnie to się tylko\nkartką ograniczam bo naprawdę dużo\nczasu nie mam z powodu choroby dostałem\nurlop i na krótki czas jestem w domu\nbyłem też u was w domu Hania pokazała\nmi zdjęcie na którym jesteś z całą\ngrupą fotografowany jest to bardzo\npiękne zdjęcie i ty też bardzo ładnie\nwyglądasz. Co słychać u [Dawa?] i [Józka?]\njuż bardzo długo jak od [Dawa?]\nżadne pismo nie otrzymałem\na co do Józka\ntem bardziej\nnic.",
+    "translation_he": "21/V 1940. רומק היקר. [טרנוב?].\nשמחתי מאוד על הגלויה שלך\nכי חיכיתי זמן רב מאוד למכתב ממך\nבאשר אליי, כבר חולף השבוע העשירי\nשאני לא בטרנוב, אני עובד\nיחד עם שימק ועם אביך היקר.\nמשמח אותי מאוד שקיבלת את\nמכתבי האחרון, כי כתבתי לך במכתב ההוא\nהרבה מאוד, אבל כעת אני מסתפק רק\nבגלויה כי באמת אין לי הרבה\nזמן, בגלל מחלה קיבלתי\nחופשה ולזמן קצר אני בבית.\nהייתי גם אצלכם בבית, חניה הראתה\nלי תמונה שבה אתה מצולם עם כל\nהקבוצה, זו תמונה יפה מאוד\nוגם אתה נראה בה יפה מאוד.\nמה נשמע אצל [דאווה?] ו[יוזק?]\nכבר זמן רב מאוד שלא קיבלתי\nשום מכתב מ[דאווה?]\nובאשר ליוזק\nעל אחת כמה וכמה\nכלום.",
+    "people": [
+      "Romku",
+      "Szymkiem",
+      "Tatuniem",
+      "Hania",
+      "[Dawa?]",
+      "[Józka?]"
+    ],
+    "places": [
+      "Tarnów",
+      "Tarnowie"
+    ],
+    "dates": [
+      "21/V 1940."
+    ],
+    "notes": "Handwritten in ink on a small card/sheet of paper. The final three lines are written diagonally at the bottom left."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "file": "00010.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00010.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 860,
+    "thought_tokens": 1531,
+    "total_tokens": 3759
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Tarnów 24/XII 40\nKochany Toliasie.\nTwoja kartka bardzo mnie ucieszyła\nkiedy tylko piszę do Ciebie, lub otrzy\nmoje twoje pismo wtedy nawiedza mnie\npełno wspomnień razem przeżytych\ni teraz kochany Toliasie gdy piszę\ndo Ciebie również to odczuwam.\nCzasem gdy moja tęsknota za Tobą\njest bardzo wielka wtedy biorę\nte kartki i listy które otrzymałem\nod Ciebie i czytam je to trochę rozpraszam\nsię. Kiedy tylko mam czas to jestem u\nwas. Mamusia mówiła mi że ci pisała\nczyś by mógł przysłać pakunek do domu\nwięc ja przy sposobności pisząc do Ciebie\nproszę cię iż by się starał spełnić\nprośbę twojej Mamusi o ile ci tylko\nmożliwe.\nWidziałem się z Goldą powiedziała\nże dostała list od Ciebie i będzie\nsię starała jak najszybciej ci odpisać\ni kiedy ja pytam co do Ciebie uśmiecha\nsię i mówi że sobie nie wyobrażała\niż ty będąc w towarzystwie dziewcząt\nmi to taki długi czas. Masz te same\nuczucia do niej. co w domu. Kochany\nprzyjacielu mojem zdaniem jest [mimo?]\nmnie o niem nie piszesz.\no ile naprawdę masz\nte same\nuczucia",
+    "translation_he": "טרנוב 24/XII 40\nטוליאש היקר.\nהגלויה שלך שימחה אותי מאוד\nבכל פעם שאני כותב אליך, או מקבל\nאת מכתבך, אז פוקדים אותי\nשפע זיכרונות שחווינו יחד\nועכשיו טוליאש היקר כשאני כותב\nאליך אני חש זאת גם כן.\nלפעמים כשהגעגועים שלי אליך\nגדולים מאוד, אז אני לוקח\nאת הגלויות והמכתבים שקיבלתי\nממך וקורא אותם, זה קצת מסיח\nאת דעתי. בכל פעם שיש לי זמן אני נמצא\nאצלכם. אמא אמרה לי שהיא כתבה לך\nהאם תוכל לשלוח חבילה הביתה\nלכן אני בהזדמנות זו כשאני כותב אליך\nמבקש ממך שתשתדל למלא את\nבקשת אמך ככל שרק\nאפשר לך.\nנפגשתי עם גולדה, היא אמרה\nשקיבלה מכתב ממך ושהיא\nתשתדל לענות לך מהר ככל האפשר\nוכשאני שואל לגביך היא מחייכת\nואומרת שלא תיארה לעצמה\nשאתה, בהיותך בחברת נערות\n[למרות?] זמן כה ארוך. יש לך אותם\nרגשות כלפיה כמו בבית. ידידי\nהיקר, לדעתי זה [למרות?]\nשאינך כותב לי על כך.\nאם באמת יש לך\nאותם\nרגשות",
+    "people": [
+      "Toliasie",
+      "Mamusia",
+      "Goldą"
+    ],
+    "places": [
+      "Tarnów"
+    ],
+    "dates": [
+      "24/XII 40"
+    ],
+    "notes": "Handwritten postcard/letter in Polish, dated 24 December 1940 in Tarnów. Some ink smudging and minor edge wear."
+  }
+}

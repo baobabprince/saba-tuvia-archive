@@ -1,0 +1,32 @@
+{
+  "file": "00006.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00006.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 885,
+    "thought_tokens": 993,
+    "total_tokens": 3246
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Kochany bracie! Tarnów. 31/II. 1940.\nTwoja kartka bardzo nas ucieszyła.\nPiszesz o kibucu, że odjeżdżasz do\nmiejscowości [Łomienico?]. Co skłoniło\ndo tego że oddzielono Ciebie od Dowa S.\ni Jośka D.? Proszę Cię bardzo podaj dokład\nnie kto jest ze ziomków razem z wami.\nOpisujesz że Tobie się b. przykrzy. Możesz\nbyć [się?] pewny że tęsknota za Wami\njest większa niż można sobie wyobrazić\nListu nie piszemy gdyż doręczenie\ndłużej trwa niż kartka. O ile jest Ci\nmożliwe napisz nam twój tryb życia.\nt.j. jak spędzasz czas, ilu ludzi liczy kibuc\nz jakich miast, Napisz kiedy jedziesz\ndo tej miejscowości. Co do Chewry nie\njest w porządku, [Zuck?] ze swoją paczką\n\"szachel\" grają w karty palą papierosy.\nktóre nawet nie odpowiada na wychowa\nnego człowieka. Co do dziewcząt jak zwyk\nle. Czasami zbieram u Mali B. Nusek Hüttner\njest w domu. Tym kończę kartkę oczekuję\nrychłej odpowiedzi. U twoich rodziców w naj=",
+    "translation_he": "אח יקר! טרנוב. 31/II. 1940.\nהגלויה שלך שימחה אותנו מאוד.\nאתה כותב על הקיבוץ, שאתה נוסע\nלמקום [לומייניצו?]. מה גרם\nלכך שהפרידו אותך מדוב ס.\nומיוסק ד.? אני מבקש ממך מאוד, מסור במדויק\nמי מבני עירנו נמצא יחד אתכם.\nאתה מתאר שמשעמם/עצוב לך מאוד. אתה יכול\nלהיות בטוח שהגעגועים אליכם\nגדולים יותר משניתן לתאר.\nמכתב איננו כותבים כי המסירה\nנמשכת יותר זמן מגלויה. אם הדבר אפשרי\nעבורך, כתוב לנו על אורח חייך.\nכלומר, איך אתה מבלה את הזמן, כמה אנשים מונה הקיבוץ,\nמאיזה ערים, כתוב מתי אתה נוסע\nלמקום הזה. באשר לחבר'ה (חברה) לא\nהכל בסדר, [צוק?] עם החבורה שלו\n\"שחל\" משחקים בקלפים, מעשנים סיגריות,\nשזה אפילו לא הולם אדם מחונך.\nבאשר לבנות – כרגיל.\nלפעמים אני מתאסף אצל מלה ב. נוסאק היטנר\nנמצא בבית. בזאת אני מסיים את הגלויה, מצפה\nלתשובה מהירה. אצל הוריך ב...",
+    "people": [
+      "Dow S.",
+      "Josiek D.",
+      "Zuck",
+      "Mala B.",
+      "Nusek Hüttner"
+    ],
+    "places": [
+      "Tarnów",
+      "Łomienico"
+    ],
+    "dates": [
+      "31/II. 1940"
+    ],
+    "notes": "Handwritten postcard in Polish. The date is written as '31/II. 1940' (an impossible calendar date, likely a slip of the pen for 31/III or 21/II). The last word at the bottom ('w naj=') is hyphenated/cut off, indicating continuation elsewhere."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "file": "00009.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00009.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 843,
+    "thought_tokens": 848,
+    "total_tokens": 3059
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "CZYTELNY I DOKŁADNY ADRES — PRZYŚPIES[ZA]\nPOSTKARTE\nKARTKA POCZTOWA\n\nAdolf Rosenzweig\nTarnów Zamkowa 2\nG.G. Polen.\n\nNADAWCA:\ndo mej [ołówniej?] to pisz do\nczęściej. Napisz mi co słychać\nz Lwem i Joskiem bo już\ndługo jak żadnej wiadomo-\nści o nich nie dostałem.\nNapisz mi zaraz odpowiedź.\nSerdeczne pozdrowienia od\nmoich Rodziców i od\nGoldy. Pozdrawiam cię\nserdecznie twój oddany\nLubek. Przy sposobnoś-\nci i ja również cię poz-\ndrawiam i również pozdrowienia\nod P. Borgena dla którego\nczęsto pracuję. Adolf\n\nW. P.\nT. Küttner\nPonevežys.\nRamigalos. 48.\nL.T.S.R. Lietuva.",
+    "translation_he": "כתובת קריאה ומדויקת — מזרזת\nגלויה (POSTKARTE / KARTKA POCZTOWA)\n\nאדולף רוזנצווייג\nטרנוב, זמקובה 2\nגנרלגוברנמן, פולין.\n\nהשולח:\nאל [ołówniej?] שלי, אז כתוב\nלעיתים קרובות יותר. כתוב לי מה נשמע\nעם לב ועם יוסק, כי כבר\nהרבה זמן שלא קיבלתי\nמהם שום ידיעה.\nכתוב לי מיד תשובה.\nדרישת שלום לבבית\nמהוריי ומגולדה.\nאני שולח לך דרישת שלום\nלבבית, שלך המסור\nלובק. בהזדמנות\nזו גם אני שולח לך דרישת\nשלום, וכן דרישת שלום\nמאדון בורגן שעבורו\nאני עובד לעיתים קרובות. אדולף\n\nלכבוד\nט. קיטנר\nפוניבז'.\nרמיגאלוס 48.\nהרפובליקה הסובייטית הסוציאליסטית הליטאית (L.T.S.R.), ליטא.",
+    "people": [
+      "Adolf Rosenzweig",
+      "Lwem",
+      "Joskiem",
+      "Goldy",
+      "Lubek",
+      "P. Borgena",
+      "Adolf",
+      "T. Küttner"
+    ],
+    "places": [
+      "Tarnów",
+      "Zamkowa 2",
+      "G.G. Polen",
+      "Ponevežys",
+      "Ramigalos. 48",
+      "L.T.S.R. Lietuva"
+    ],
+    "dates": [
+      "X-1938"
+    ],
+    "notes": "Postcard with printed Polish/German headers (POSTKARTE overprinted on KARTKA POCZTOWA). Stamp: 12 Groschen General-Gouvernement overprint. Purple circular stamp 'Aa.' and a smudged/illegible red stamp near the recipient's name. Printer's mark at bottom left: 'P. P. T. T. (X-1938) 3.000.000.'."
+  }
+}

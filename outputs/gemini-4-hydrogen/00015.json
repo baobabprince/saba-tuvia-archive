@@ -1,0 +1,31 @@
+{
+  "file": "00015.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00015.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 514,
+    "thought_tokens": 436,
+    "total_tokens": 2318
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "[Post Stempel?]\nKartka pocztowa\n\nNadawca:\nElla Schneider\nTarnow. Wekslarska 4\n\nspotykam się tylko z tymi\nz którymi pracuję\nrazem. Pozdrowienie\nod rodziców i kolegów\nPozdrów odemnie twoich\nprzyjaciół i przyjaciółkę\nz którymi mieszkasz.\nBądź zdrów [לא קריא]\n[לא קריא]\n\nW. P.\nzur Beförderung zugelassen\nTobiasz Hüttner\nPanevežys\nAa.\nul. Ramigalas g-ve 48\nLitauen\nLietuva",
+    "translation_he": "[חותמת דואר?]\nגלויה\n\nהשולחת:\nאלה שניידר\nטרנוב. וקסלרסקה 4\n\nאני נפגשת רק עם אלה\nשאני עובדת איתם\nיחד. דרישת שלום\nמההורים ומהחברים\nמסור דרישת שלום ממני לחברים\nולחברה שלך\nשאתה גר איתם.\nהיה בריא [לא קריא]\n[לא קריא]\n\nלכבוד אדון\nמאושר למשלוח\nטוביאש היטנר\nפוניבז'\nAa.\nרח' רמיגאלאס 48\nליטא\nליטא",
+    "people": [
+      "Ella Schneider",
+      "Tobiasz Hüttner"
+    ],
+    "places": [
+      "Tarnow",
+      "Wekslarska 4",
+      "Panevežys",
+      "ul. Ramigalas g-ve 48",
+      "Litauen",
+      "Lietuva"
+    ],
+    "dates": [],
+    "notes": "Printed Polish postcard ('Kartka pocztowa') with handwritten text in Polish. Contains German censorship stamps: red 'zur Beförderung zugelassen' and purple circular 'Aa.'. Some handwriting at the bottom left is smudged/illegible."
+  }
+}
