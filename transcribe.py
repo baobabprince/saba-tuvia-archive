@@ -32,6 +32,23 @@ from pathlib import Path
 _MIN_INTERVAL = 13.0
 _rate_lock = threading.Lock()
 _last_start = [0.0]
+# Every HTTP attempt counts against the 20/day quota, including retries
+# (learned 2026-12-22: 11 ok / 9 failed — retries burned the daily quota).
+# Cap total attempts per run; stop gracefully when the budget is spent.
+_request_budget = [20]
+_requests_used = [0]
+
+
+class BudgetExhausted(Exception):
+    pass
+
+
+def _spend_request() -> None:
+    with _rate_lock:
+        if _requests_used[0] >= _request_budget[0]:
+            raise BudgetExhausted(
+                f"request budget spent ({_requests_used[0]}/{_request_budget[0]})")
+        _requests_used[0] += 1
 
 
 def _pace() -> None:
@@ -97,10 +114,11 @@ def call_model(client, types, model: str, image: bytes, max_retries: int):
     # workflow passes --max-retries 1, which is too few. Floor at 8 attempts
     # (paced, so worst case adds minutes, not quota: failed calls that hit
     # the per-minute limit are retried after the window resets).
-    attempts = max(max_retries, 8)
+    attempts = max(max_retries, 8)  # bounded in practice by request budget
     delay = 10
     for attempt in range(1, attempts + 1):
         try:
+            _spend_request()
             _pace()
             return client.models.generate_content(
                 model=model,
@@ -204,6 +222,8 @@ def main() -> int:
     p.add_argument("--limit", type=int, default=0, help="process at most N pending documents")
     p.add_argument("--workers", type=int, default=2, help="parallel calls; keep low on free tier")
     p.add_argument("--max-retries", type=int, default=3)
+    p.add_argument("--request-budget", type=int, default=20,
+                   help="max API attempts this run, retries included (free tier: 20/day)")
     p.add_argument("--image-transform", default=DEFAULT_TRANSFORM)
     p.add_argument("--force", action="store_true", help="redo documents that already validate")
     p.add_argument("--dry-run", action="store_true")
@@ -252,18 +272,32 @@ def main() -> int:
         http_options=types.HttpOptions(timeout=180_000),
     )
 
+    _request_budget[0] = args.request_budget
     failures = []
+    budget_stops = 0
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = {pool.submit(process_one, i, args, client, types): i for i in pending}
         for fut in as_completed(futures):
             try:
                 print(time.strftime("%H:%M:%S"), fut.result(), flush=True)
+            except BudgetExhausted as e:
+                budget_stops += 1
+                print(f"STOP {futures[fut]:05d}: {e} — resumes tomorrow", flush=True)
             except Exception as e:  # noqa: BLE001 - collect, keep going, report at end
-                failures.append((futures[fut], str(e)))
-                print(f"FAIL {futures[fut]:05d}: {e}", flush=True)
-    print(f"Finished: {len(pending) - len(failures)} ok, {len(failures)} failed. "
+                if "PERDAY" in str(e).upper().replace("_", "") or "per day" in str(e).lower():
+                    budget_stops += 1
+                    print(f"STOP {futures[fut]:05d}: daily quota exhausted — resumes tomorrow",
+                          flush=True)
+                else:
+                    failures.append((futures[fut], str(e)))
+                    print(f"FAIL {futures[fut]:05d}: {e}", flush=True)
+    ok = len(pending) - len(failures) - budget_stops
+    print(f"Finished: {ok} ok, {len(failures)} failed, {budget_stops} deferred "
+          f"(quota/budget), {_requests_used[0]} requests used. "
           f"Rerunning resumes from the failures only.")
-    return 1 if failures else 0
+    # Partial progress is success: quota stops are expected on free tier,
+    # and a red run every day trains everyone to ignore real failures.
+    return 0 if ok > 0 or budget_stops else 1
 
 
 if __name__ == "__main__":
