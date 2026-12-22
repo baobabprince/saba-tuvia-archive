@@ -1,0 +1,33 @@
+{
+  "file": "00017.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00017.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 503,
+    "thought_tokens": 701,
+    "total_tokens": 2572
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Absender\nElla Schneider\nTarnow\nul. Pilz. Brama 3\n\nPOSTKARTE\n\nOdb: C. Jofe\nPanevežys\nRamygolos g-ve 48\nLitauen. Litwa\nDla T. Plättnera\n\n[Doro?] pisze coś do Ciebie, jak\nmu się powodzi, czy ma\npracę i co porabia. Pozdrów\nwszystkich Twoich współ-\nkompanów. Odpowiedz\nszybko i bezpośrednio\ndo mnie pozdrawia\nCię Twój kolega Jurek.",
+    "translation_he": "השולח\nאלה שניידר\nטרנוב\nרח' פילז. ברמה 3\n\nגלויה\n\nהנמען: צ. יופה\nפוניבז'\nרח' רמיגולוס 48\nליטא. ליטא\nעבור ט. פלטנר\n\n[דורו?] כותב לך משהו, איך\nהולך לו, אם יש לו\nעבודה ומה הוא עושה. מסור דרישת שלום\nלכל חבריך-\nשותפיך. ענה\nמהר וישירות\nאליי, דורש בשלומך\nחברך יורק.",
+    "people": [
+      "Ella Schneider",
+      "C. Jofe",
+      "T. Plättnera",
+      "Jurek"
+    ],
+    "places": [
+      "Tarnow",
+      "ul. Pilz. Brama 3",
+      "Panevežys",
+      "Ramygolos g-ve 48",
+      "Litauen",
+      "Litwa"
+    ],
+    "dates": [],
+    "notes": "Postcard with printed German headers ('Absender', 'POSTKARTE') and handwritten Polish text. Features a partial postmark 'TARN[OW]', a red/pink censor stamp in the center, and faint pencil annotations."
+  }
+}

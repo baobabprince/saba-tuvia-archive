@@ -1,0 +1,26 @@
+{
+  "file": "00018.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00018.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 465,
+    "thought_tokens": 658,
+    "total_tokens": 2491
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Serwus Tobjas!\nOd Twoich rodziców dowiedziałem się\nże się żali na milczenie kolegów\na także Twój nowy adres, więc\npostanowiłem napisać. Tu u nas\nnic nowego pracujemy i zarabiamy\npo 3-4 zł dziennie. Ja pracuję\nna folwarku. Od czasu do czasu\nspotykam się z kolegami. Bardzo\npochwalam Twój postępek jest to\nbardzo mądre z waszej strony urządzo-\nne bardzo mądrze i praktycznie.\nPoślij mi fotografję waszą. Postaraj się\no wyjazd d Ameryki gdyż stamtąd\nkto wie kiedy będzisz się mógł\nzobaczyć z Chaitą. Napisz czy",
+    "translation_he": "שלום טוביאס!\nמהוריך נודע לי\nשאתה מתלונן על שתיקת החברים\nוכן את כתובתך החדשה, לכן\nהחלטתי לכתוב. כאן אצלנו\nאין חדש, אנו עובדים ומרוויחים\n3-4 זלוטי ליום. אני עובד\nבחווה. מדי פעם\nאני נפגש עם חברים. אני מאוד\nמשבח את מעשיך, זה\nמאורגן בחוכמה רבה מצדכם,\nבחוכמה רבה ובאופן מעשי.\nשלח לי תצלום שלכם. השתדל\nלנסוע לאמריקה כי משם\nמי יודע מתי תוכל\nלהיפגש עם חיטה. כתוב האם",
+    "people": [
+      "Tobjas",
+      "Chaitą"
+    ],
+    "places": [
+      "Ameryki"
+    ],
+    "dates": [],
+    "notes": "Handwritten letter in Polish; the text ends mid-sentence at the bottom of the page."
+  }
+}

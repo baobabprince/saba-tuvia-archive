@@ -1,0 +1,32 @@
+{
+  "file": "00016.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00016.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 718,
+    "thought_tokens": 1445,
+    "total_tokens": 3531
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Serwus [Tobjas?]\nTarnów 1/XII\nTwoją kartkę otrzymałem. Radzę Ci jeszcze raz i wyjeżdżaj\ndo Palestyny, dziwi mnie żeś to nie uczynił dotychczas.\nMasz rację twierdząc że odległość [miłość?]\npowiększa ją, i wyjedź a zbliży się ona napewno\ndo Twego celu t.j. do [Chawity?] nie tylko myślami\nlecz fizycznie. Co do Idy to radzę Ci zrobić to\nsamo co ona t.j. wyzuć ją z pamięci ona już\nwlecze się z [Lalikiem?] on u niej bywa w domu\nspodobał się nawet rodzicom gdyż należy do tak\nzwanej „dobrej rodziny” ona już [z powodu?] jego\n[nosi?] się chodzącą powagą i wogóle. Ale nie warto\no tym nawet pisać, szkoda słów, zadziera nosa i dziwne\njak indor się [pyszni?]. Napisz mi adres Dowa\ni co on porabia. U mnie nic nowego z kolegami",
+    "translation_he": "שלום [טוביאס?]\nטרנוב 1/XII\nקיבלתי את גלוייתך. אני מייעץ לך שוב: סע\nלארץ ישראל, מפליא אותי שעדיין לא עשית זאת עד כה.\nאתה צודק בטענתך שהמרחק [את האהבה?]\nמגדיל אותה, וסע והיא תתקרב בוודאי\nאל מטרתך, כלומר אל [חוויטה?] לא רק במחשבות\nאלא פיזית. באשר לאידה, אני מייעץ לך לעשות את\nאותו הדבר כמוה, כלומר למחוק אותה מהזיכרון, היא כבר\nמסתובבת עם [לאליק?], הוא מבקר אצלה בבית,\nמצא חן אפילו בעיני ההורים כי הוא שייך למה\nשנקרא \"משפחה טובה\", היא כבר [בגללו?]\n[מתהלכת?] ברצינות תהומית ובכלל. אבל לא כדאי\nאפילו לכתוב על זה, חבל על המילים, היא מרימה את האף ומוזרה\nכמו תרנגול הודו ש[מתנפח?]. כתוב לי את הכתובת של דוב\nומה הוא עושה. אצלי אין חדש עם החברים",
+    "people": [
+      "Tobjas",
+      "Chawity",
+      "Idy",
+      "Lalikiem",
+      "Dowa"
+    ],
+    "places": [
+      "Tarnów",
+      "Palestyny"
+    ],
+    "dates": [
+      "1/XII"
+    ],
+    "notes": "Handwritten in pencil/ink on lined paper (postcard/note). Some words are faded or slightly smudged."
+  }
+}

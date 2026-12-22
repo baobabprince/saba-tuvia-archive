@@ -1,0 +1,36 @@
+{
+  "file": "00023.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00023.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 576,
+    "thought_tokens": 477,
+    "total_tokens": 2421
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Absender: F. Hüttner\nTarnow Szopena 12\nDeutsche Post Osten\n\nPrzy sposobności\nteż Cię pozdrawiam,\npozdrowienie\nod Babci i od cioci\ni wujcia\nBalka\n\nPostkarte\n30 Groschen 30\nDeutsche Post OSTEN\n[TARNOW 18.9.40 - 14]\n[Geprüft / Oberkommando der Wehrmacht]\n\nKibuc Benej Akiwa\nfür Tobias Hüttner\nPanevėžys\nKranto-g-ve 13\nLitauen Lietuva",
+    "translation_he": "שולח: פ. היטנר\nטרנוב, שופנה 12\nהדואר הגרמני במזרח\n\nבהזדמנות זו\nאני גם דורש/ת בשלומך,\nדרישת שלום\nמסבתא ומדודה\nומדוד\nבלקה\n\nגלויה\n30 גרושן 30\nהדואר הגרמני במזרח\n[טרנוב 18.9.40 - 14]\n[נבדק / הפיקוד העליון של הוורמאכט]\n\nקיבוץ בני עקיבא\nעבור טוביאס היטנר\nפוניבז'\nרחוב קרנטו 13\nליטא",
+    "people": [
+      "F. Hüttner",
+      "Babcia",
+      "ciocia",
+      "wujcio Balka",
+      "Tobias Hüttner"
+    ],
+    "places": [
+      "Tarnow",
+      "Szopena 12",
+      "Panevėžys",
+      "Kranto-g-ve 13",
+      "Litauen",
+      "Lietuva"
+    ],
+    "dates": [
+      "18.9.40"
+    ],
+    "notes": "Printed German postcard ('Postkarte', 'Deutsche Post OSTEN') with a 30 Groschen stamp, postmarked Tarnów 18.9.40, and a red Nazi censor stamp ('Geprüft / Oberkommando der Wehrmacht'). Handwritten address in black ink and handwritten Polish message in blue ink."
+  }
+}

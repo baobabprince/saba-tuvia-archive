@@ -1,0 +1,36 @@
+{
+  "file": "00011.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00011.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 693,
+    "thought_tokens": 977,
+    "total_tokens": 3038
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Absender: Adolf Rosenzweig\nTarnów G.G. Polen\nWohnort, auch Zustell- oder Leitpostamt\nZamkowa 2\nStraße, Hausnummer, Gebäudeteil, Stockwerk od. Postschließfachnummer\n\nFeldpost\nAn\nJ. Joffe\n[del?] Hüttner\nRamigosos 48.\nFeldpostnummer: Paneverys\nLIETUVA\n\nWięc proszę cię bardzo jak\nbędziesz pisał do [Tatka?] oddaj\nserdeczne pozdrowienie od de-\nmnie. Pozdrawiam cię serdecznie\ni życzę ci wszystkiego najlepszego\nz powodu twoich urodzin pierw-\nszego Listopada. Twój oddany\nkolega Leile. P. S. Co do [לא קריא]\nto się nic nie [udziałało?].\nPozdrawiam cię\nserdecznie\n[Abe?]",
+    "translation_he": "שולח: אדולף רוזנצווייג\nטרנוב, גנרלגוברנמן, פולין\nמקום מגורים, גם דואר מוסר או מנתב\nזמקובה 2\nרחוב, מספר בית, חלק בניין, קומה או מספר תא דואר\n\nדואר צבאי\nאל\nי. יופה\n[אצל?] היטנר\nרמיגוסוס 48.\nמספר דואר צבאי: פוניבז'\nליטא\n\nאז אני מבקש ממך מאוד, כאשר\nתכתוב [לאבא?] מסור\nדרישת שלום לבבית ממ-\nני. אני שולח לך דרישת שלום לבבית\nומאחל לך את כל הטוב\nלרגל יום הולדתך בראשון\nבנובמבר. חברך המסור\nליילה. נ.ב. באשר ל[לא קריא]\nאז שום דבר לא [הסתדר?].\nשולח לך דרישת שלום\nלבבית\n[אבה?]",
+    "people": [
+      "Adolf Rosenzweig",
+      "J. Joffe",
+      "Hüttner",
+      "Leile",
+      "Abe"
+    ],
+    "places": [
+      "Tarnów",
+      "G.G. Polen",
+      "Zamkowa 2",
+      "Ramigosos 48",
+      "Paneverys",
+      "LIETUVA"
+    ],
+    "dates": [
+      "pierwszego Listopada"
+    ],
+    "notes": "German Feldpost postcard form with handwritten Polish message. Features a red circular Nazi military censorship stamp ('Geprüft / Oberkommando der Wehrmacht') and a partial 'TARN...' postmark. Additional vertical pencil/ink notations on the right margin."
+  }
+}

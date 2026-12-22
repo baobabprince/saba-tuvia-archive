@@ -1,0 +1,35 @@
+{
+  "file": "00020.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00020.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 677,
+    "thought_tokens": 827,
+    "total_tokens": 2872
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Serwus Tobjas! Tarnów dn. 22/I 40\nTwoją kartkę otrzymałem. Bardzo mnie\ncieszy, że masz szanse wyjazdu, więc\nstaraj się i rób co się tylko da\nbyłeś wyjechał, napisz do rodziny\nw Ameryce a oni się już wystarają\nim to łatwiej przyjdzie. Bardzo\nmnie cieszy, że Josek D.\nwyjechał do [Łomży?] napisz\nmi czy już przybył. W poprzed-\nnim liście prosiłem Cię o\nadres Dowa i nie dałeś mi go,\nwięc proszę Cię jeszcze raz abyś\nmi go podał. Z kolegami mało\nsię spotykam, [Zuka?] taki z [Leśnej?]\nodwaliła Grymba a kto wie kto będzie\nnastępny. Te smarkate udają\njuż całe panie a w rzeczywistości są\n\n[בשוליים השמאליים:]\nwraz z tym [sz.?] [Zajdek?] i żoną uściski w domu",
+    "translation_he": "שלום טוביאס! טרנוב, יום 22/I 40\nקיבלתי את הגלויה שלך. אני שמח מאוד שיש לך סיכויים לנסוע, אז תתאמץ ותעשה כל מה שאפשר כדי שתיסע, תכתוב למשפחה באמריקה והם כבר ישתדלו, להם זה יבוא יותר בקלות. אני שמח מאוד שיוסק ד. נסע ל[לומז'ה?], תכתוב לי אם הוא כבר הגיע. במכתב הקודם ביקשתי ממך את הכתובת של דוב ולא נתת לי אותה, אז אני מבקש ממך שוב שתמסור לי אותה. עם החברים אני נפגש מעט, [זוקה?] כזה מ[לשנה?] עשתה [גרימבה?] ומי יודע מי יהיה הבא. המנוזלות האלה מעמידות פנים שהן כבר גברות שלמות ובמציאות הן\n\n[בשוליים השמאליים:]\nיחד עם זה [ש.?] [זיידק?] ואשתו, חיבוקים בבית",
+    "people": [
+      "Tobjas",
+      "Josek D.",
+      "Dow",
+      "Zuka",
+      "Grymba",
+      "Zajdek"
+    ],
+    "places": [
+      "Tarnów",
+      "Ameryka",
+      "Łomża",
+      "Leśna"
+    ],
+    "dates": [
+      "22/I 40"
+    ],
+    "notes": "Handwritten postcard/letter in Polish with vertical text along the left margin. Red vertical lines/markings on the paper."
+  }
+}

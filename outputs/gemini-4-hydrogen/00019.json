@@ -1,0 +1,32 @@
+{
+  "file": "00019.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00019.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 478,
+    "thought_tokens": 417,
+    "total_tokens": 2263
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "ABSENDER\nElla Schneider\nTarnów\nul. Wekslarska L. 4.\n\nmało się z nami spotyka\ngdyż go zawsze naciągam\nU Twoich rodziców nie\nmogłem być z powodów\nodemnie niezależnych\nPozdrów Twoich przyjaciół\nTwój kolega [Smek?]\n\nPOSTKARTE\n[oddałeś - ?]\n\nTobjasz\nHüttner\nPanevezys\nul. Ramigolos g-v 48\nLitauen. L.T.S.R.",
+    "translation_he": "שולח:\nאלה שניידר\nטרנוב\nרחוב וקסלרסקה מס' 4.\n\nהוא נפגש איתנו מעט\nכי אני תמיד מושך אותו\nאצל הוריך לא\nיכולתי להיות מסיבות\nשאינן תלויות בי\nדרוש בשלום חבריך\nחברך [סמק?]\n\nגלויה\n[מסרת - ?]\n\nטוביאש\nהיטנר\nפוניבז'\nרחוב רמיגולוס 48\nליטא. L.T.S.R.",
+    "people": [
+      "Ella Schneider",
+      "Smek",
+      "Tobjasz Hüttner"
+    ],
+    "places": [
+      "Tarnów",
+      "ul. Wekslarska L. 4",
+      "Panevezys",
+      "ul. Ramigolos g-v 48",
+      "Litauen",
+      "L.T.S.R."
+    ],
+    "dates": [],
+    "notes": "Postcard printed in German ('POSTKARTE', 'ABSENDER', 'IX.40.') with a 12-groszy Generalgouvernement stamp. Handwritten in Polish. Postmarks partially legible."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "00026.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00026.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 655,
+    "thought_tokens": 571,
+    "total_tokens": 2594
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Kochany, Towku dn 10/X 1940\nKartkę Twoją otrzymałyśmy\ni z radością my czytały, a co do\ntego żeś nie dostał od nas pisma to\nmie bardzo dziwi, bo ja Ci odpisa=\nłam. Piszesz że sobie kupiłeś\nbuty, i inne rzeczy, bardzo nas\nto cieszy, życzymy Ci żebyś sobie\nkupił wszystkiego najlepszego.\nPiszesz że tęsknisz za domem,\nja Ci wierzę bo nam tęskno za\nTobą Pytasz się jak ze świętami,\nnarazie pierwsze święta, były\ndosyć przykre gdyż Tatusia nie\nma w domu, pracuje w Dębicy\ndziwisz się żeś nie dostał od Leibka\npisma i Szymka, gdyż oni również pracu=\nją w Dębicy. Narazie Ci nic więcej\nnie piszę bo nie mam cierpliwości\nŻyczymy Ci wszyscy do nowego\nroku wszystkiego najlepszego",
+    "translation_he": "טובקה היקר, יום 10/X 1940\nקיבלנו את הגלויה שלך\nוקראנו אותה בשמחה, ואשר\nלכך שלא קיבלת מאיתנו מכתב, זה\nמפליא אותי מאוד, כי אני עניתי\nלך. אתה כותב שקנית לעצמך\nנעליים ודברים אחרים, זה מאוד\nמשמח אותנו, אנו מאחלות לך שתקנה\nלעצמך כל טוב.\nאתה כותב שאתה מתגעגע הביתה,\nאני מאמינה לך כי אנו מתגעגעות\nאליך. אתה שואל איך עברו החגים,\nבינתיים החגים הראשונים היו\nדי עצובים מפני שאבא איננו\nבבית, הוא עובד בדמביצה.\nאתה מתפלא שלא קיבלת מלייבקה\nמכתב ומשימקה, מפני שגם הם עובדים\nבדמביצה. בינתיים איני כותבת לך\nיותר כי אין לי סבלנות.\nאנו כולנו מאחלים לך לשנה\nהחדשה כל טוב.",
+    "people": [
+      "Towku",
+      "Tatusia",
+      "Leibka",
+      "Szymka"
+    ],
+    "places": [
+      "Dębicy"
+    ],
+    "dates": [
+      "10/X 1940"
+    ],
+    "notes": "Handwritten in blue ink on a small card. Some insertions above the line ('dostał') and in the left margin ('pisma'), and a crossed-out word on the last line."
+  }
+}

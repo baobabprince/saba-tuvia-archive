@@ -1,0 +1,31 @@
+{
+  "file": "00022.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00022.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 567,
+    "thought_tokens": 452,
+    "total_tokens": 2387
+  },
+  "result": {
+    "language": "German",
+    "transcription": "Tarnów am 26.I.940\nFielgelibter Sohn Towek\nIch kan Dir mitteilen das\nwir haben Deine Karte fon dir\nmit grose freide erhalten und\nbei uns gott sei dank alles\ngesund. Lieber Towek bitte\nuns zu schreiben zu welchen\nOnkel Du hast nach Amerika\ngeschrieben Du solst nur zu\nSpiewakin schreiben wir\nzinden sehr gewesen an dir\nbesorgt und warum! Schlesinger\nhat nicht gar nicht geschrieben bitte\nzu schreiben ob du hast arbeit mehr\nkein neies Wir grüssen und küssen\nDich sehr herzlich jeder besonder\nDie Babciu grüst und küst Dich\nsehr du zolst zein gesund Die ganze\nFamilie grüst Dich und küst [לא קריא]",
+    "translation_he": "טרנוב, ב-26.1.1940\nבני האהוב טווק,\nאני יכול להודיע לך שקיבלנו את הגלויה שלך ממך בשמחה רבה, ואצלנו ברוך השם הכול בריא. טווק היקר, אנא כתוב לנו לאיזה דוד כתבת באמריקה. עליך לכתוב רק לספיווקין. היינו מודאגים מאוד לגביך ומדוע! שלזינגר לא כתב כלל וכלל. אנא כתוב אם יש לך עבודה, אין עוד חדשות. אנו דורשים בשלומך ומנשקים אותך בלבביות רבה, כל אחד בנפרד. סבתא (בבצ'ו) דורשת בשלומך ומנשקת אותך מאוד, שתהיה בריא. כל המשפחה דורשת בשלומך ומנשקת [לא קריא].",
+    "people": [
+      "Towek",
+      "Spiewakin",
+      "Schlesinger",
+      "Babciu"
+    ],
+    "places": [
+      "Tarnów",
+      "Amerika"
+    ],
+    "dates": [
+      "26.I.940"
+    ],
+    "notes": "Handwritten in German with Yiddish and Polish influences (e.g., 'Fielgelibter', 'zinden', 'zolst zein', 'Babciu'). Small tear on the left edge, slight ink smudging at the bottom right."
+  }
+}

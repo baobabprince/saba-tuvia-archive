@@ -1,0 +1,30 @@
+{
+  "file": "00008.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00008.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 474,
+    "thought_tokens": 647,
+    "total_tokens": 2489
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Tarnów, 28/I. 40.\nKochani bracia!\nPo długim oczekiwaniu daliście\no Was słychać. Podajcie dokładnie,\nz chewry kto się z wami znajduje\nto podamy rodzicom, gdyż oczekują\nz niecierpliwością.\nCo do nas nic nowego. Tutaj w naj-\nlepszym porządku. Co słychać u Was.\nCzy jesteście zdrowi. Pozdrowienie\nod rodziców Leibka R. i od całej\nchewry. Osobne pozdrowienie od\nŁuśki G. Pozdrawiamy Was serdecz-\nnie. Wasi bracia: Szymek G.\nLeibek R.",
+    "translation_he": "טרנוב, 28/I. 40.\nאחים יקרים!\nלאחר המתנה ארוכה השמעתם\nקול. מסרו במדויק,\nמהחבר'ה מי נמצא אתכם\nונמסור להורים, כי הם מצפים\nבקוצר רוח.\nאצלנו אין חדש. כאן הכול\nבסדר גמור. מה נשמע אצלכם.\nהאם אתם בריאים. דרישת שלום\nמהוריו של לייבק ר. ומכל\nהחבר'ה. דרישת שלום מיוחדת מ\nלושקה ג. אנו דורשים בשלומכם בלבביות.\nאחיכם: שימק ג.\nלייבק ר.",
+    "people": [
+      "Leibka R.",
+      "Łuśki G.",
+      "Szymek G.",
+      "Leibek R."
+    ],
+    "places": [
+      "Tarnów"
+    ],
+    "dates": [
+      "28/I. 40."
+    ],
+    "notes": "Handwritten in ink on a small card/sheet, with a horizontal fold crease across the middle."
+  }
+}
