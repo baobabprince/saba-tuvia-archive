@@ -3,18 +3,14 @@ name: Transcribe Saba Tuvia archive
 on:
   workflow_dispatch:
     inputs:
-      model:
-        description: "Gemini model ID"
-        default: "gemini-4-hydrogen"
       limit:
-        description: "Max documents this run (0 = all pending)"
+        description: "Max documents per model this run"
         default: "20"
-      image_transform:
-        description: "Yad Vashem image transform"
-        default: "t_f_low_image"
   schedule:
-    # Free tier quota is 20 requests/day for gemini-4-hydrogen, resetting
-    # at midnight Pacific (10:00 IST). One run of 20/day, just after reset.
+    # Free tier quota is 20 requests/day per model, resetting at midnight
+    # Pacific (10:00 IST). Hydrogen does docs 1-334, Helium 335-667,
+    # 20 each per day. If the quota turns out to be shared, the second
+    # model just stops on 429 and resumes tomorrow — no harm done.
     - cron: "17 8 * * *"
 
 permissions:
@@ -33,22 +29,34 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - name: Transcribe
+      - name: Transcribe with Hydrogen (docs 1-334)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: >
-          python transcribe.py --model "${{ inputs.model || 'gemini-4-hydrogen' }}"
+        run: >-
+          python transcribe.py --model "gemini-4-hydrogen"
+          --start 1 --end 334
           --limit "${{ inputs.limit || '20' }}"
-          --image-transform "${{ inputs.image_transform || 't_f_low_image' }}" --max-retries 1
-      - name: Build CSV
+          --image-transform "t_f_low_image" --max-retries 1
+      - name: Transcribe with Helium (docs 335-667)
         if: always()
-        run: python transcribe.py --model "${{ inputs.model || 'gemini-4-hydrogen' }}" --make-csv
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: >-
+          python transcribe.py --model "gemini-helium"
+          --start 335 --end 667
+          --limit "${{ inputs.limit || '20' }}"
+          --image-transform "t_f_low_image" --max-retries 1
+      - name: Build CSVs and combined timeline/index
+        if: always()
+        run: |
+          python transcribe.py --model "gemini-4-hydrogen" --make-csv
+          python transcribe.py --model "gemini-helium" --make-csv
       - name: Commit outputs
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add outputs/
-          git diff --cached --quiet || git commit -m "Transcribe with ${{ inputs.model || 'gemini-4-hydrogen' }} (limit ${{ inputs.limit || '20' }})"
+          git diff --cached --quiet || git commit -m "Transcribe Hydrogen+Helium (limit ${{ inputs.limit || '20' }} each)"
           git pull --rebase origin master
           git push
