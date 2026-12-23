@@ -1,0 +1,38 @@
+{
+  "file": "00028.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00028.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 814,
+    "thought_tokens": 946,
+    "total_tokens": 3128
+  },
+  "result": {
+    "language": "German",
+    "transcription": "Tarnów den 22/II 940\nLieber Sohn Towek\nDeine Karte haben wir fon dir\nerhalten mit grose freide gelesen\naber wir haben gewart folle fier\nwochen. Lieber Towek bitte uns\nzu schreiben ob du hast alles\nwas du hast dir fon der heim\nmitgenomen das zeigeril auch?\nauch zolst uns schreiben ob du\nhast schon bekomen antwort\nfon Amerika und du zolst\nzei schreiben das zollen zu\ndi Babci schreiben. dan kan ich dir l.\nTowek schreiben das ich habe forige\nwoche einen grose [benegien?]\nfon die Schlesinger weil er hat\neinen Brief aheim geschriben\nzolst uns schreiben ob du bist mit\nSchlesingern zuzamen dan kan\nich dir schreiben das Wujciu Leibis\nhat chasene gehabt und Wujciu Majer\nMajer auch schon chasene gehabt mit\nCiociu Riweli Schwegerin Este fon\ndie [grabürki?] und bei uns ist mehr\n[kein?] nichs Gott sei dank gesund und\nauch schreib ich dir deine Kolegin\nLeibis mit [Limek?] haben",
+    "translation_he": "טרנוב, 22 בפברואר 1940\nבני היקר טובק,\nאת גלוייתך קיבלנו ממך\nוקראנו בשמחה רבה,\nאך חיכינו ארבעה שבועות\nמלאים. טובק היקר, אנא\nכתוב לנו אם לקחת איתך\nמהבית את הכול,\nגם את השעון הקטן?\nכמו כן כתוב לנו אם\nכבר קיבלת תשובה\nמאמריקה, ועליך\nלכתוב להם שיכתבו\nלסבתא. אז אוכל, טובק\nהיקר, לכתוב לך שבשבוע\nשעבר היה לי [תענוג?] גדול\nמשלזינגר, כי הוא\nכתב מכתב הביתה.\nכתוב לנו אם אתה נמצא\nיחד עם שלזינגר. אז אוכל\nלכתוב לך שדוד לייביש\nהתחתן, וגם דוד מאיר\nמאיר כבר התחתן עם\nאסתר, גיסתה של דודה ריוולי\nמ[גרבורקי?]. ואצלנו אין\nשום דבר נוסף, תודה לאל בריאים,\nוגם אני כותב לך שחברתך\nלייביש עם [לימק?]...",
+    "people": [
+      "Towek",
+      "Babci",
+      "Schlesinger",
+      "Schlesingern",
+      "Wujciu Leibis",
+      "Wujciu Majer",
+      "Ciociu Riweli",
+      "Este",
+      "Leibis",
+      "[Limek?]"
+    ],
+    "places": [
+      "Tarnów",
+      "Amerika",
+      "[grabürki?]"
+    ],
+    "dates": [
+      "22/II 940"
+    ],
+    "notes": "Handwritten letter in Yiddish-inflected German with some Polish terms (e.g., Babci, Wujciu, Ciociu). The bottom line is partially faded/cut off. A color calibration card and ruler are visible below the document."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "file": "00030.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00030.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 737,
+    "thought_tokens": 913,
+    "total_tokens": 3018
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Kochany Lowku. Tarnów. 7/III 1941\nMogę Ci zawiadomić żeś my dostały\npaczkę wraz kartką za którą Ci serde=\ncznie dziękujemy, nie masz wprost\npojęcia jak się mamusia ucieszyła\nale jest nam bardzo przykro żeś nad=\nwyrężał się ponad siły, mamusia\nma trochę zmartwienie bo zdaje się\njej że nie byłeś w stanie tego pakunku\nposłać. To coś posłał wszystko przyszło\nw najlepszym porządku, tylko co herba=\nta brakowała, co do smalcu chciałabym\nsię zapytać czy można użyć na święta=\nnie, bo mamusia chce schować na święta.\nKochany Lowku piszesz że starasz\nsię na wyjazd, więc to cię proszę żebyś\nnapisał dokąd, gdzie tylko pojedziesz\nżeby Pan Bóg dopomógł na każdym\nkroku, a jak gdzieś pojedziesz, nie=\nzatrzymuj poczty, bo przychodzi ta\nchwila że ma przyjść poczta od Ciebie\nto mamusia strasznie oczekuje.\nW domu Bogu dzięki wszystko zdrowe.\nTeraz nie mam więcej [gdzie?] dalej pisać\ndrugim razem napiszę [więcej?].",
+    "translation_he": "לובק היקר. טרנוב. 7/III 1941\nאני יכולה להודיע לך שקיבלנו\nאת החבילה יחד עם הגלויה שעליה אנו\nמודים לך מקרב לב, אין לך מושג\nכמה אמא שמחה,\nאבל עצוב לנו מאוד שהתאמצת\nמעל לכוחותיך, אמא\nקצת מודאגת כי נדמה\nלה שלא היית מסוגל לשלוח את החבילה הזו.\nמה ששלחת הגיע הכל\nבסדר גמור, רק שהתה\nהיה חסר, באשר לשומן הייתי רוצה\nלשאול אם אפשר להשתמש בו בחג,\nכי אמא רוצה לשמור לחג.\nלובק היקר, אתה כותב שאתה משתדל\nלנסוע, אז אני מבקשת ממך שתכתוב\nלאן, לאן שרק תיסע\nשאלוהים יעזור לך בכל\nצעד, וכשתיסע לאנשהו, אל\nתעצור את הדואר, כי מגיע\nהרגע שצריך להגיע דואר ממך\nואמא מצפה לו מאוד.\nבבית תודה לאל הכל בריא.\nעכשיו אין לי יותר [איפה?] להמשיך לכתוב\nבפעם אחרת אכתוב [יותר?].",
+    "people": [
+      "Lowku"
+    ],
+    "places": [
+      "Tarnów"
+    ],
+    "dates": [
+      "7/III 1941"
+    ],
+    "notes": "Handwritten postcard in Polish; slight smudging/crowding at the very bottom two lines."
+  }
+}

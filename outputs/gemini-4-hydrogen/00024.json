@@ -1,0 +1,31 @@
+{
+  "file": "00024.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00024.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 540,
+    "thought_tokens": 854,
+    "total_tokens": 2762
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Kochany Jówku. Tarnów 15/IX 42\nTwoją kartkę otrzymałyśmy\ni z radością czytałyśmy żeś\nBogu dzięki zdrowy. Wybacz że\nCi zaraz nie odpisałam gdyż nie\nmiałam cierpliwości, bo tatuś wyje=\nchał do Dębicy do pracy. Narazie\nw domu nic nowego, jesteśmy\nBogu dzięki zdrowi. Co słychać\nu Ciebie jak Ci się pracuje,\njak tam z pogodą, bo u nas\ndeszczowne dnie. Narazie\nnie mam Ci nic nowego\ndo pisania drugim razem\nCi więcej napiszę. Pozdrawiam\nCię serdecznie. Osobne pozdro=\nwienia od Rodziców od Szymka\ni Leibka bo też pracują.\nHanka.",
+    "translation_he": "יובק היקר. טרנוב 15/IX 42\nקיבלנו את גלויתך\nוקראנו בשמחה שאתה,\nתודה לאל, בריא. סלח לי\nשלא עניתי לך מיד כי לא\nהייתה לי סבלנות, משום שאבא נסע\nלדמביצה לעבודה. בינתיים\nבבית אין שום דבר חדש, אנחנו,\nתודה לאל, בריאים. מה נשמע\nאצלך, איך העבודה שלך,\nאיך מזג האוויר שם, כי אצלנו\nימים גשומים. בינתיים\nאין לי שום דבר חדש\nלכתוב, בפעם אחרת\nאכתוב לך יותר. דרישת שלום\nלבבית לך. דרישת שלום מיוחדת\nמההורים, משימק\nומלייבק, כי גם הם עובדים.\nהנקה.",
+    "people": [
+      "Jówku",
+      "Szymka",
+      "Leibka",
+      "Hanka"
+    ],
+    "places": [
+      "Tarnów",
+      "Dębicy"
+    ],
+    "dates": [
+      "15/IX 42"
+    ],
+    "notes": "Handwritten in blue ink on a yellowed card."
+  }
+}

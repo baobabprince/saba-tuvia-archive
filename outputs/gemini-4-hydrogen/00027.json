@@ -1,0 +1,39 @@
+{
+  "file": "00027.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00027.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 696,
+    "thought_tokens": 514,
+    "total_tokens": 2578
+  },
+  "result": {
+    "language": "German",
+    "transcription": "Absender: Majer Griess\nTuchowska strasse 28\nTarnów\n\neine Karte geschrieben\nauch haben zei dich\ngeheisen grissen Szimek\nRom[?] und auch hast\ngrise fon Mali Boron\nWir grissen und küssen\ndich sehr herzlich\nfon di ganze familie\njeden bezonder und\nfon die Babiu auch\nfon hemi und Beilkeli\ndeine schwesterin kissen\ngrissen dich die l. Mutterleben\ndein Fater sehr fiel mal\nMajer bitte baldige antwort\n\n[בשוליים השמאליים במאונך:] auch solst schreiben wie lang es [לא קריא]\n\nPostkarte\nKibúc Baderech\nDamast dla Hüttnera\nVilinus\nSzeptyckiego 10/8\nLitwa",
+    "translation_he": "השולח: מאיר גריס\nרחוב טוחובסקה 28\nטרנוב\n\nכתבו גלויה,\nגם ביקשו למסור לך\nדרישת שלום שימק\nרום[?] וגם יש לך\nדרישת שלום ממאלי בורון.\nאנו דורשים בשלומך ומנשקים\nאותך בלבביות רבה\nמכל המשפחה,\nכל אחד בנפרד, וגם\nמסבתא, וגם\nמחמי ומביילקעלי\nאחיותיך מנשקות\nודורשות בשלומך, אמא היקרה\nואביך פעמים רבות מאוד.\nמאיר, בבקשה תשובה מהירה.\n\n[בשוליים השמאליים במאונך:] גם תכתוב כמה זמן זה [לא קריא]\n\nגלויה\nקיבוץ בדרך\nדמסט עבור היטנר\nוילנה\nשפטיצקייגו 10/8\nליטא",
+    "people": [
+      "Majer Griess",
+      "Szimek Rom",
+      "Mali Boron",
+      "Babiu",
+      "hemi",
+      "Beilkeli",
+      "Majer",
+      "Damast",
+      "Hüttnera"
+    ],
+    "places": [
+      "Tuchowska strasse 28",
+      "Tarnów",
+      "Vilinus",
+      "Szeptyckiego 10/8",
+      "Litwa"
+    ],
+    "dates": [
+      "22.2.40"
+    ],
+    "notes": "Postcard (Postkarte) with Deutsche Post OSTEN 30 Groschen stamp, postmarked TARNOW 2 (22.2.40. 14). Red Nazi censor stamp (Oberkommando der Wehrmacht). Handwritten in German with strong Yiddish/phonetic influence."
+  }
+}

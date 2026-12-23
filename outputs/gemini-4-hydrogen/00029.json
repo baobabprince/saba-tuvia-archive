@@ -1,0 +1,35 @@
+{
+  "file": "00029.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00029.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 732,
+    "thought_tokens": 627,
+    "total_tokens": 2727
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "osobne podziękowanie\ni pozdrowienie serdeczne\nod twojego tatusia całuję\ncię bądź zdrowy i najlepszego\ntobie życzę.\nABSENDER:\nMajer Gries\nTarnów\nTuchowska N. 28\n\nBabcię poczęstowałyśmy troche\nmiodu a Wujciowi J. kawałek\nkiełbasy so którym li bardzo\ndziękuję. Pozdrawiam Cię\nserdecznie osobne pozdro-\nwienie od k. mamusi Ba-\nbi Babci Wujcia Cioci i wszy-\nscy znajomi Cię pozdra-\nwiają. Bywaj zdrów\ndobrej\nżyczy Ci Twoja myśli\nszczera siostra\nHanka.\n\nPOSTKARTE\nW. P.\nTobias Hüttner\nG Jaffe\nPanevėžys\nRamigalos. 48\nL. T. 2. R\nLitwa",
+    "translation_he": "תודה מיוחדת\nודרישת שלום לבבית\nמאביך, אני מנשק\nאותך, היה בריא ואת הטוב ביותר\nאני מאחל לך.\nהשולח:\nמאיר גריס\nטרנוב\nטוחובסקה מס' 28\n\nכיבדנו את סבתא במעט\nדבש ולדוד י. חתיכת\nנקניק שעליה אני מודה\nמאוד. אני מברכת אותך\nבלבביות, דרישת שלום מיוחדת\nמאמא היקרה, סבתא,\nדוד, דודה וכל\nהמכרים מברכים\nאותך. היה בריא\nמאחלת לך מחשבות טובות\nאחותך הכנה\nהנקה.\n\nגלויה\nלכבוד\nטוביאס היטנר\nג' יפה\nפוניבז'\nרמיגלוס 48\nל. ט. 2. ר.\nליטא",
+    "people": [
+      "Majer Gries",
+      "Wujcio J.",
+      "Hanka",
+      "Tobias Hüttner",
+      "G Jaffe"
+    ],
+    "places": [
+      "Tarnów",
+      "Tuchowska N. 28",
+      "Panevėžys",
+      "Ramigalos. 48",
+      "Litwa"
+    ],
+    "dates": [
+      "08. 3. 41"
+    ],
+    "notes": "Handwritten postcard in Polish on a printed German General Government postcard (marked 'POSTKARTE', 'ABSENDER:', and 'IX.40.'). Includes a 30-groszy Generalgouvernement stamp, a black postmark 'TARNOW 2 / 08. 3. 41 - 18 / b', and a red circular arrival postmark from 'PANEVĖŽYS'."
+  }
+}

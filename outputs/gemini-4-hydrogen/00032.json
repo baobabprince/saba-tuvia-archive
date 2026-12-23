@@ -1,0 +1,30 @@
+{
+  "file": "00032.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00032.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 637,
+    "thought_tokens": 571,
+    "total_tokens": 2576
+  },
+  "result": {
+    "language": "German",
+    "transcription": "Tarnów am 3/XII 940\nLieber Sohn Jowek !\nDeine Karte fon 20. ten haben wir\ngestern erhalten mit grose freude\ngelesen wir danken dir sehr.\nLieber Jowek Ich kan dir schreiben\ndas Ich bin zu hause wie lange\nweis Ich nicht dan bitte uns\nzu schreiben ob du hast bekomen\nschreiben fon Ameryka dan bitte\ndich du zolst schreiben das zei zollen\ndir fon Ameryka schiken apakietel\nund du zolst das uns fon dir\nüberschiken . Lieber Sohn Jowek\nIch kan dir mitteilen das man\nhat gesagt das [man?] kan zich dort\nmachen züschtendig? bei uns\nhat zich gemacht schon kalt. Ich\nhabe einige mahl angefragt ob du\nkorespodirst mit [I.?] Schlesinger und\ndu hast fon Ihm nischt geschriben\ndie Mutter fragt zich wegen\nIhm Gott sei dank wir sinden\ngesund mehr kein neues",
+    "translation_he": "טרנוב, 3/XII [1]940\nבני היקר יובק!\nאת גלויתך מה-20 לחודש קיבלנו\nאתמול, קראנו אותה בשמחה רבה,\nאנו מודים לך מאוד.\nיובק היקר, אני יכול לכתוב לך\nשאני בבית, עד מתי\nאיני יודע, אז בבקשה כתוב לנו\nאם קיבלת\nמכתב מאמריקה, אז בבקשה\nממך שתכתוב להם שישלחו\nלך מאמריקה חבילה\nושאתה תשלח לנו אותה\nממך. בני היקר יובק,\nאני יכול להודיע לך שאמרו\nשאפשר להסתדר שם [מילה?]. אצלנו\nכבר נהיה קר. אני\nשאלתי כמה פעמים אם אתה\nמתכתב עם י. שלזינגר ו-\nלא כתבת עליו,\nאמא שואלת עליו.\nברוך השם אנו\nבריאים, אין יותר חדשות.",
+    "people": [
+      "Jowek",
+      "I. Schlesinger"
+    ],
+    "places": [
+      "Tarnów",
+      "Ameryka"
+    ],
+    "dates": [
+      "3/XII 940",
+      "20. ten"
+    ],
+    "notes": "Handwritten in German with Yiddish/Polish phonetic spelling influences (e.g., 'fon', 'Ameryka', 'apakietel', 'nischt')."
+  }
+}

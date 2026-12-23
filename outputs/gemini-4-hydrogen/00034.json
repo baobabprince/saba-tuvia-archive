@@ -1,0 +1,26 @@
+{
+  "file": "00034.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00034.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 615,
+    "thought_tokens": 686,
+    "total_tokens": 2669
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Kochany Towku.\nWybacz że przez taki długi czas\nnie odpisałam, gdyż nie miałam\ncierpliwości bo mamusia była\nchora prze 3 tygodnie, ale dzięki\nPanu Bogu mamusi lepiej. U nas\njest ciężka zima, czy u Was też\ntakie mrozy. Co słychać u Ciebie\nno i wogóle jak spędzasz czas,\npiszesz co do zdjęcia aby my Ci po=\nsłali, więc proszę Cię żebyś poczekał\ntrochę bo narazie nie ma się\ncierpliwości jak Pan Bóg da na\nwiosnę. Pytasz się co do Tatusia\nTatuś jest w domu pytasz czy zara=\nbia jak zwykle. Kochany Towku\nchciałam Ci się zapytać czy korespo=\nndujesz z Jośkiem Zamastem, bo\nsłyszałam że pojechał do Palestyny.\nKończę te parę słów, jak\ntylko Cię serdecznie pozdra=\nwiam i całuję",
+    "translation_he": "טובקו היקר.\nסלח לי שכל כך הרבה זמן\nלא עניתי, כי לא הייתה לי\nסבלנות מפני שאמא הייתה\nחולה במשך 3 שבועות, אבל תודה\nלאל אמא מרגישה טוב יותר. אצלנו\nיש חורף קשה, האם גם אצלכם\nיש כפור כזה. מה נשמע אצלך\nובכלל איך אתה מבלה את הזמן,\nאתה כותב לגבי התמונה שנשלח\nלך, אז אני מבקשת ממך שתחכה\nקצת כי בינתיים אין\nסבלנות, אם ירצה השם\nבאביב. אתה שואל לגבי אבא,\nאבא בבית, אתה שואל אם הוא\nמרוויח כרגיל. טובקו היקר\nרציתי לשאול אותך אם אתה מתכתב\nעם יושק זמאסט, כי\nשמעתי שהוא נסע לפלשתינה.\nאני מסיימת את המילים הספורות האלה,\nרק דרישת שלום לבבית\nונשיקות",
+    "people": [
+      "Towku",
+      "Jośkiem Zamastem"
+    ],
+    "places": [
+      "Palestyny"
+    ],
+    "dates": [],
+    "notes": "Handwritten letter in blue ink on a small sheet of paper. Slight ink smudging/wear at the very bottom edge."
+  }
+}

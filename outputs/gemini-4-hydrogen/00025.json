@@ -1,0 +1,35 @@
+{
+  "file": "00025.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00025.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 620,
+    "thought_tokens": 1034,
+    "total_tokens": 3022
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Adres wysyłającego\nJ. Hüttner Tarnów\nSzopena 12\nDeutsche Post Osten\n\nPOCZTÓWKA\n\nPani Schlesingerowa kaza-\nła Ci się zapytać czy\nsię korespondujesz z Dorką\nSchlesingerem. Pozdrawia\nCię serdecznie osobne\npozdrowienie od Rodziców\nBajli i Babci wszyscy\nkrewni Ci zasyłają\nżyczenia noworoczne\nPozdrów kolegów\ni koleżanki F. S.\nTwa szczera siostra\nJanka\n\nTobias Hüttner\nRamigalos 48\nPanevežys\nLittau Litwa",
+    "translation_he": "כתובת השולח\nי. היטנר, טרנוב\nשופנה 12\nדויטשה פוסט אוסטן\n\nגלויה\n\nגברת שלזינגרובה ביקשה\nלשאול אותך האם\nאתה מתכתב עם דורקה\nשלזינגר. דורשת\nבשלומך בחום, דרישת\nשלום מיוחדת מההורים\nביילה והסבתא, כל\nהקרובים שולחים לך\nאיחולי שנה טובה\nמסור דרישת שלום לחברים\nולחברות פ. ס.\nאחותך המסורה\nיאנקה\n\nטוביאס היטנר\nרמיגלוס 48\nפוניבז'\nליטא ליטא",
+    "people": [
+      "J. Hüttner",
+      "Pani Schlesingerowa",
+      "Dorka Schlesinger",
+      "Bajla",
+      "Janka",
+      "Tobias Hüttner"
+    ],
+    "places": [
+      "Tarnów",
+      "Szopena 12",
+      "Ramigalos 48",
+      "Panevežys",
+      "Littau",
+      "Litwa"
+    ],
+    "dates": [],
+    "notes": "Postcard (POCZTÓWKA) with handwritten Polish text. Features a red circular German Wehrmacht censor stamp ('Oberkommando der Wehrmacht / Geprüft'). The postage stamp has been torn off, leaving a partial postmark. The sender's street address ('Szopena 12') is crossed out. Pencil markings '04' and '23' at the top."
+  }
+}

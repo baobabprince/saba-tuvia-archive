@@ -1,0 +1,35 @@
+{
+  "file": "00013.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00013.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 692,
+    "thought_tokens": 796,
+    "total_tokens": 2856
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Wilnius Stepono 5-10\n\nLIETUVA\nATVIRUKAS\n15 ct LIETUVA\nVILNIUS 30.12.40\nPANEVĖŽYS -2.1.41\n\nVilnius, vaizdas ties miesto rotuše\n\n[piszę?] koledzy. Ja przeby-\nwam stale w Wilnie\ni może jak mi się uda\nzrobić to co Ty a [lekto?]\nwie? Pisano mi z\nTarnowa że dzięki B.\nwszystko w porządku\ni pracują na przymuso-\nwych robotach. Pozatem\nu mnie nic nowego\ndo pisania a dużo do\nopowiadania. Sternberg\n\nTobias [Hübner?]\nPanevež\nPanevežys\nRamigalos - g-ve 48\n48",
+    "translation_he": "וילנה סטפונו 5-10\n\nליטא\nגלויה\n15 סנט ליטא\nוילנה 30.12.40\nפוניבז' -2.1.41\n\nוילנה, מראה ליד בית העירייה\n\n[כותב?] חברים. אני שוהה\nבאופן קבוע בוילנה\nואולי אם אצליח\nלעשות מה שאתה, ומי\nיודע? כתבו לי מ-\nטרנוב שתודה לאל\nהכל בסדר\nועובדים בעבודות\nכפייה. חוץ מזה\nאצלי אין שום דבר חדש\nלכתוב אבל הרבה\nלספר. שטרנברג\n\nטוביאס [היבנר?]\nפוניבז'\nפוניבז'ס\nרחוב רמיגלוס 48\n48",
+    "people": [
+      "Sternberg",
+      "Tobias [Hübner?]"
+    ],
+    "places": [
+      "Wilnius Stepono 5-10",
+      "Wilnie",
+      "Tarnowa",
+      "Panevežys",
+      "Ramigalos - g-ve 48",
+      "VILNIUS",
+      "PANEVĖŽYS"
+    ],
+    "dates": [
+      "30.12.40",
+      "-2.1.41"
+    ],
+    "notes": "גלויה ליטאית מודפסת עם תמונה של וילנה, בול של 15 סנט וחותמות דואר מווילנה (30.12.40) ומפוניבז' (2.1.41). הטקסט כתוב בכתב יד בפולנית."
+  }
+}

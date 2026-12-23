@@ -1,0 +1,35 @@
+{
+  "file": "00035.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00035.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 637,
+    "thought_tokens": 1031,
+    "total_tokens": 3036
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "ABSENDER\nH. Hüttner\nTarnow, Szopena 17/3\n\nPozdrawiam Cię serdecznie\nsłowne pozdrowienie od\nK. Rodziców, Babci, od K. Babci\ncioci Wujcia i od całej\nrodziny, koledzy cię\nrównież pozdrawiają.\nŻegnam Cię, bywaj\nbądź dobrej myśli. Zdrów.\nproszę Cię nie pisz podwó-\njnych kartek\nHanka.\n\nIX. 40.\n\nPOSTKARTE\nHerrn\nG. Jaffe. bei S. Hüttner\nPanevėžys\nRamigalos 48\nLietuva\nL.T.S.R.",
+    "translation_he": "שולח\nה. היטנר\nטרנוב, שופנה 17/3\n\nאני מברכת אותך בלבביות\nדרישת שלום בעל פה מ-\nההורים היקרים, סבתא, מסבתא היקרה\nדודה, דוד ומכל\nהמשפחה, החברים גם כן\nדורשים בשלומך.\nאני נפרדת ממך, היה שלום\nהיה אופטימי. היה בריא.\nאני מבקשת ממך אל תכתוב\nגלויות כפולות\nהנקה.\n\nIX. 40.\n\nגלויה\nלאדון\nג. יפה. אצל ס. היטנר\nפוניבז'\nרמיגלוס 48\nליטא\nהרפובליקה הסובייטית הסוציאליסטית הליטאית",
+    "people": [
+      "H. Hüttner",
+      "Hanka",
+      "G. Jaffe",
+      "S. Hüttner"
+    ],
+    "places": [
+      "Tarnow",
+      "Szopena 17/3",
+      "Panevėžys",
+      "Ramigalos 48",
+      "Lietuva",
+      "L.T.S.R."
+    ],
+    "dates": [
+      "IX. 40."
+    ],
+    "notes": "Postcard sent from Tarnow (Generalgouvernement) to Panevėžys (Lithuanian SSR). Features German printed headers, a 30-groschen Generalgouvernement stamp with a Tarnow postmark, a red German censorship stamp ('Zur Beförderung zugelassen'), and additional circular postal/censorship stamps."
+  }
+}

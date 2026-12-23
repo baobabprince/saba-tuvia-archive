@@ -1,0 +1,37 @@
+{
+  "file": "00021.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00021.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 652,
+    "thought_tokens": 714,
+    "total_tokens": 2734
+  },
+  "result": {
+    "language": "German",
+    "transcription": "Der Onkel\n[Jocheme?]\nund die Tante beide grüssen\ndich auch\n\nKartka pocztowa\nNadawca:\nMajer Griess\nTarnów\nTuchowska N. 28\n\nDein Kolega Schymek und\nLeibis lassen dich\ngrüssen und winsche\ndas es sol dir sehr gut\nsein seperate grisse\nfier dein Kolega [Schlome?]\nbitte zu schreuben baldige\nantwort nach erhalte\ndas Kartel\nSeperate grüse [küsse?] von [Tante?]\n\nKibuc Baderech\ndla Hüttnera T.\nPanevežys\n[Kranto?] Vilnius\nKijowska g-ve 4/37\nLietuva",
+    "translation_he": "הדוד\n[יוחמה?]\nוהדודה שניהם דורשים\nבשלומך גם כן\n\nגלוית דואר\nהשולח:\nמאיר גריס\nטרנוב\nטוכובסקה מס' 28\n\nחברך שימק ו\nלייביש מוסרים לך\nדרישת שלום ומאחלים\nשיהיה לך טוב מאוד\nדרישות שלום נפרדות\nעבור חברך [שלומה?]\nנא לכתוב תשובה\nמהירה לאחר קבלת\nהגלויה\nדרישות שלום נפרדות [נשיקות?] מ[הדודה?]\n\nקיבוץ בדרך\nעבור היטנר ט.\nפוניבז'\n[קרנטו?] וילנה\nרחוב קייבסקה 4/37\nליטא",
+    "people": [
+      "Jocheme",
+      "Majer Griess",
+      "Schymek",
+      "Leibis",
+      "Schlome",
+      "Hüttnera T."
+    ],
+    "places": [
+      "Tarnów",
+      "Tuchowska N. 28",
+      "Panevežys",
+      "Vilnius",
+      "Kijowska g-ve 4/37",
+      "Lietuva"
+    ],
+    "dates": [
+      "26. 1. 40"
+    ],
+    "notes": "Postcard with Polish printed header ('Kartka pocztowa', 'Nadawca:'), German 'Deutsche Post OSTEN' 30 Groschen stamp, postmark dated 26.1.40, red censor stamp, and faint pencil writing at the top and on the address."
+  }
+}

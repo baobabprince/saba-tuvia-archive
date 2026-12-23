@@ -1,0 +1,34 @@
+{
+  "file": "00033.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00033.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 519,
+    "thought_tokens": 945,
+    "total_tokens": 2832
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "ABSENDER\nH. Hüttner\nTarnów Tuchowska 28\n[לא קריא]\nOsobne pozdrowienie\nod K. Rodziców od\nBabci Cioci Wujcia\nod całej rodziny.\nPozdrów Twoją koleża-\nnkę i kolegów.\nBywaj zdrów wszystkiego\n[go] najlepszego życzy\nTwa siostra.\nHanka\nIX.40.\n\nPOSTKARTE\nZur Beförderung zugelassen\nTobiasz Hüttner\nPonevežys\nRamigalos 48\nLitwa",
+    "translation_he": "שולח\nה. היטנר\nטרנוב, טוחובסקה 28\n[לא קריא]\nדרישת שלום מיוחדת\nמההורים היקרים,\nמסבתא, מדודה, מדוד,\nמכל המשפחה.\nמסור דרישת שלום לחברה\nולחברים שלך.\nהיה בריא, כל טוב\nמאחלת לך\nאחותך.\nהנקה\nIX.40.\n\nגלויה\nאושר למשלוח\nטוביאש היטנר\nפוניבז'\nרמיגאלוס 48\nליטא",
+    "people": [
+      "H. Hüttner",
+      "Hanka",
+      "Tobiasz Hüttner"
+    ],
+    "places": [
+      "Tarnów",
+      "Tuchowska 28",
+      "Ponevežys",
+      "Ramigalos 48",
+      "Litwa"
+    ],
+    "dates": [
+      "IX.40.",
+      "25. I. 41."
+    ],
+    "notes": "Postcard with German printed headers (POSTKARTE, ABSENDER) and a 30-groschen Generalgouvernement stamp. Red censor stamp 'Zur Beförderung zugelassen'. Postmark 'PANEVĖŽYS 25. I. 41.'."
+  }
+}

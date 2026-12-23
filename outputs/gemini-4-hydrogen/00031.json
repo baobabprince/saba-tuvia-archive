@@ -1,0 +1,34 @@
+{
+  "file": "00031.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00031.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 527,
+    "thought_tokens": 978,
+    "total_tokens": 2873
+  },
+  "result": {
+    "language": "German",
+    "transcription": "POSTKARTE\nKARTKA POCZTOWA\nz opłaconą odpowiedzią\nADRES NADAWCY:\nB. Hüttner Tarnów\nSzopena 12\nbitte Antwort\nIch grüsse und küsse\ndie l. Mutterleben grüsst\nund küsst dich fiele mahl\nHani mit Beilkelé grüsst\nund küssen dich sehr\nherzlich fon mir dein\nFater Majer die Babciú\nmit ganze familie grüssen küssen dich sehr herzlich\n\nTobias Hüttner\nRamigalos 48\nPanevežys\nLitwa Litau",
+    "translation_he": "גלויה\nגלוית דואר\nעם תשובה משולמת\nמען השולח:\nב. היטנר טרנוב\nשופנה 12\nנא להשיב\nאני מברך ומנשק\nאמא היקרה מברכת\nומנשקת אותך פעמים רבות\nחני עם ביילקלה מברכת\nומנשקים אותך מאוד\nבלבביות ממני אביך\nמאיר, סבתא\nעם כל המשפחה מברכים ומנשקים אותך מאוד בלבביות\n\nטוביאס היטנר\nרמיגלוס 48\nפוניבז'\nליטא ליטא",
+    "people": [
+      "B. Hüttner",
+      "Hani",
+      "Beilkelé",
+      "Majer",
+      "Tobias Hüttner"
+    ],
+    "places": [
+      "Tarnów",
+      "Szopena 12",
+      "Ramigalos 48",
+      "Panevežys",
+      "Litwa",
+      "Litau"
+    ],
+    "dates": [],
+    "notes": "Printed Polish postcard overprinted with 'POSTKARTE' and Generalgouvernement 12+12 stamp. Red circular German military censor stamp ('Oberkommando der Wehrmacht / Geprüft'). Handwritten in German with phonetic spelling."
+  }
+}
