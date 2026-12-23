@@ -39,28 +39,37 @@ def parse_date(s: str):
     return None
 
 
-def load(out_dir: Path):
+def load(out_dirs):
+    if isinstance(out_dirs, (str, Path)):
+        out_dirs = [Path(out_dirs)]
     docs = []
-    for path in sorted(out_dir.glob("[0-9]*.json")):
-        rec = json.loads(path.read_text(encoding="utf-8"))
-        r = rec["result"]
-        parsed = [parse_date(d) for d in r.get("dates", [])]
-        parsed = [p for p in parsed if p]
-        docs.append({
-            "stem": path.stem, "file": rec["file"], "url": rec["source_url"],
-            "dates": r.get("dates", []), "sort_date": min(parsed) if parsed else None,
-            "people": r.get("people", []), "places": r.get("places", []),
-            "notes": r.get("notes", ""), "language": r.get("language", ""),
-        })
+    for out_dir in out_dirs:
+     for path in sorted(Path(out_dir).glob("[0-9]*.json")):
+         rec = json.loads(path.read_text(encoding="utf-8"))
+         r = rec["result"]
+         parsed = [parse_date(d) for d in r.get("dates", [])]
+         parsed = [p for p in parsed if p]
+         docs.append({
+             "stem": path.stem, "file": rec["file"], "url": rec["source_url"],
+             "dates": r.get("dates", []), "sort_date": min(parsed) if parsed else None,
+             "people": r.get("people", []), "places": r.get("places", []),
+             "notes": r.get("notes", ""), "language": r.get("language", ""),
+             "model": rec.get("model", Path(out_dir).name), "dir": Path(out_dir).name,
+         })
     return docs
 
 
-def doc_link(d):
-    return f"[{d['stem']}]({d['stem']}.json)"
+def doc_link(d, target_dir=None):
+    # Link relative to where TIMELINE/INDEX live; mark the model per doc.
+    prefix = "" if target_dir is None or d.get("dir") == Path(target_dir).name else f"../{d['dir']}/"
+    model = d.get("model", "")
+    tag = " · Helium" if "helium" in model else " · Hydrogen" if "hydrogen" in model else ""
+    return f"[{d['stem']}]({prefix}{d['stem']}.json){tag}"
 
 
-def build(out_dir: Path):
-    docs = load(out_dir)
+def build(out_dir, extra_dirs=()):
+    out_dir = Path(out_dir)
+    docs = load([out_dir, *[Path(d) for d in extra_dirs]])
     dated = sorted([d for d in docs if d["sort_date"]], key=lambda d: d["sort_date"])
     undated = [d for d in docs if not d["sort_date"]]
 
@@ -77,14 +86,14 @@ def build(out_dir: Path):
         who = ", ".join(d["people"][:4])
         where = ", ".join(d["places"][:3])
         extra = " · ".join(x for x in [who, where] if x)
-        lines.append(f"- **{when}** — {doc_link(d)}"
+        lines.append(f"- **{when}** — {doc_link(d, out_dir)}"
                      + (f" ({'; '.join(d['dates'])})" if d["dates"] else "")
                      + (f" — {extra}" if extra else ""))
     if undated:
         lines += ["", "## ללא תאריך מפוענח", ""]
         for d in undated:
             who = ", ".join(d["people"][:4])
-            lines.append(f"- {doc_link(d)}"
+            lines.append(f"- {doc_link(d, out_dir)}"
                          + (f" ({'; '.join(d['dates'])})" if d["dates"] else "")
                          + (f" — {who}" if who else ""))
     (out_dir / "TIMELINE.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -96,7 +105,7 @@ def build(out_dir: Path):
                 idx[str(name).strip()].append(d)
         out = [f"## {title}", ""]
         for name in sorted(idx, key=lambda n: (-len(idx[n]), n)):
-            links = ", ".join(doc_link(d) for d in idx[name])
+            links = ", ".join(doc_link(d, out_dir) for d in idx[name])
             out.append(f"- **{name}** ({len(idx[name])}): {links}")
         return out + [""]
 

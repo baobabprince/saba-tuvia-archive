@@ -208,7 +208,16 @@ def make_csv(out_dir: Path) -> Path:
     # Keep TIMELINE.md / INDEX.md current with every batch.
     try:
         import build_index
-        build_index.build(out_dir)
+        # Combined timeline/index across both models, canonical copy in
+        # the hydrogen dir (where it has always lived).
+        models = ["gemini-4-hydrogen", "gemini-helium"]
+        dirs = [out_dir.parent / m for m in models if (out_dir.parent / m).is_dir()]
+        if out_dir not in dirs:
+            dirs.append(out_dir)
+        canonical = out_dir.parent / "gemini-4-hydrogen"
+        if not canonical.is_dir():
+            canonical = dirs[0]
+        build_index.build(canonical, [d for d in dirs if d != canonical])
     except Exception as e:  # index is a bonus; never fail the batch for it
         print(f"index build skipped: {e}", flush=True)
     return csv_path
