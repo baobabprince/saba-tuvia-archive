@@ -1,0 +1,34 @@
+{
+  "file": "00341.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00341.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 1661,
+    "thought_tokens": 980,
+    "total_tokens": 4009
+  },
+  "result": {
+    "language": "Lithuanian",
+    "transcription": "LIETUVOS RESPUBLIKA\nVIDAUS REIKALŲ MINISTERIJA\nKaro Atbėgėliams Tvarkyti\nKomisariatas\n\nVilnius, 1940 m. vasario 20 d.\n\nKaro atbėgėlio liudijimas Nr. 474\n\nPavardė Hutner\nVardas Tobias\nGim 19[לא קריא] m. lapkričio mėn. 1 d.\nGimimo vieta Tavnovo m.\n\nTobias Gutman Huttner\n(Liudijimo savininko parašas\nir dešinės rankos smiliaus piršto\natspaudas)\n\nŠeimos padėtis nevedęs\nĮregistruoti iki 17 metų amžiaus vaikai: ne turi\nvardai ir amžius\n\nAsmens žymės:\nveidas pailgas, plaukai juodi\nakys rudos, ypat. žymės\n\nŠis liudijimas duoda teisę apsistoti žemiau nurodytoje\nvietoje bei sąlygomis ir galioja ligi bus atšauktas.\nLiudijimą davusi įstaiga: Vilniaus miesto 7-tos\npolicijos nuovados viršininkas, įst. registr. Nr. 474\n\nVilniaus m. Policijos\nVII Nuovados Viršininkas\n(A. V.) Pareigūno parašas ir pareigos\nRaštvedys\n\nKaro atbėgėliams tvarkyti įstatymo str. 14 p. 3\n(V. Ž. r. 681, eil. 5043) šis liudijimas nuo žyminio\nmokesčio atleidžiamas.\n\nL. R. K.\nKaro atbėgėlio šelpimo knygutė\n1940 m. III mėn. 6 d. Nr. 08281/2872\n\nČia žymima, kurioje vietoje bei kuriomis sąlygomis atbėgėliui(ei) leista apsistoti,\nir kiti policijos atžymėjimai.\n\nPagal Vilniaus m. ir apskrities viršininko raštą Nr. 5427\n1940 m. sausio mėn. 31 d., šiame liudijime pažymėt. atbėg.\ngyvenama vieta pakeista - nustatyta Panevėžio m.\nVilnius, 1940 m. vasario mėn. [לא קריא] d.\n7 Nuovados Viršininkas\n\n716/17612\n1541\nL.T.S.R.\n„Sp.“ 2937 — 39 m.",
+    "translation_he": "הרפובליקה הליטאית\nמשרד הפנים\nהקומיסריאט לטיפול בפליטי מלחמה\n\nוילנה, 20 בפברואר 1940\n\nתעודת פליט מלחמה מס' 474\n\nשם משפחה: הוטנר\nשם פרטי: טוביאס\nנולד: 1 בנובמבר 19[לא קריא]\nמקום לידה: העיר טבנובו (טרנוב)\n\nטוביאס גוטמן הוטנר\n(חתימת בעל התעודה\nוטביעת אצבע של האצבע המורה ביד ימין)\n\nמצב משפחתי: רווק\nילדים רשומים עד גיל 17: אין\nשמות וגילאים\n\nסימני זיהוי אישיים:\nפנים מאורכות, שיער שחור\nעיניים חומות, סימנים מיוחדים\n\nתעודה זו מעניקה את הזכות להתגורר במקום ובתנאים המצוינים להלן והיא תקפה עד לביטולה.\nהרשות שהנפיקה את התעודה: מפקד תחנת המשטרה ה-7 של העיר וילנה, מס' רישום 474\n\nמשטרת העיר וילנה\nמפקד התחנה ה-7\n(מקום חותם) חתימת ותפקיד הפקיד\nרשם\n\nעל פי סעיף 14 פסקה 3 לחוק הטיפול בפליטי מלחמה\n(V. Ž. מס' 681, שורה 5043) תעודה זו פטורה מאגרת בולים.\n\nצ.א.ל. (הצלב האדום הליטאי)\nפנקס סיוע לפליט מלחמה\n6 במרץ 1940 מס' 08281/2872\n\nכאן מצוין באיזה מקום ובאילו תנאים הותר לפליט/ה להתגורר,\nורישומי משטרה נוספים.\n\nעל פי מכתב מפקד העיר והמחוז וילנה מס' 5427\nמ-31 בינואר 1940, לפליט המצוין בתעודה זו\nמקום המגורים שונה - נקבע לעיר פוניבז'.\nוילנה, [לא קריא] בפברואר 1940\nמפקד תחנה 7\n\n716/17612\n1541\nL.T.S.R. (הרפובליקה הסובייטית הסוציאליסטית הליטאית)\n„Sp.“ 2937 — 39 m.",
+    "people": [
+      "Tobias Hutner",
+      "Tobias Gutman Huttner"
+    ],
+    "places": [
+      "Vilnius",
+      "Tavnovo m.",
+      "Panevėžio m."
+    ],
+    "dates": [
+      "1940 m. vasario 20 d.",
+      "19[לא קריא] m. lapkričio mėn. 1 d.",
+      "1940 m. III mėn. 6 d.",
+      "1940 m. sausio mėn. 31 d.",
+      "1940 m. vasario mėn. [לא קריא] d."
+    ],
+    "notes": "Printed Lithuanian war refugee certificate (Karo atbėgėlio liudijimas) with typed entries, handwritten signatures and annotations, black-and-white photograph, right index fingerprint, and multiple stamps (including a red cross stamp from the Lithuanian Red Cross / L.R.K. and police stamps from Vilnius 7th Police Precinct). The document is folded into four sections with creases and minor wear."
+  }
+}

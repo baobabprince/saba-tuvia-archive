@@ -1,0 +1,37 @@
+{
+  "file": "00043.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00043.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 669,
+    "thought_tokens": 785,
+    "total_tokens": 2822
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Absender: Szymon Gewölber.\nTarnów Osten\nul. M. Focha 37.\n\nOczekuję ich pisma\nteż. Kiedy wyjeżdżasz\ndo Zamówienia. Czy to ki-\nbuc, lub w innym słowie\nznaczeniu. Nasze codzien-\nne życie opisała Ci już\nGolda. Ja żadnej pracy nie\nmam, spędzam nad książką\nlub przy kursie. U rodziców\nw porządku, to samo u Leibke. B.\nOpisz mi Twój tryb życia. Pozdra-\nwiam Cię serdecznie Szynek.\n\nPostkarte\nKibuc „Baderech”\nZamiast dla Hüttnera\nVilnus\nul. Szeptyckiego 10/8\nLitva.",
+    "translation_he": "השולח: שמעון גוולבר.\nטרנוב אוסטן (המזרח)\nרח' מ. פושה 37.\n\nאני מצפה למכתבם\nגם כן. מתי אתה נוסע\nלזמובייניה [Zamówienia]. האם זה קי-\nבוץ, או במילה אחרת\nבמשמעות הזו. את חיי היומיום\nשלנו כבר תיארה לך\nגולדה. לי אין שום עבודה,\nאני מבלה מעל ספר\nאו בקורס. אצל ההורים\nהכל בסדר, אותו הדבר אצל לייבקה. ב.\nתאר לי את אורח חייך. אני דורש\nבשלומך בלבביות, שינק.\n\nגלויה\nקיבוץ „בדרך”\nעבור היטנר\nוילנה\nרח' שפטיצקייגו 10/8\nליטא.",
+    "people": [
+      "Szymon Gewölber",
+      "Golda",
+      "Leibke. B.",
+      "Szynek",
+      "Hüttner"
+    ],
+    "places": [
+      "Tarnów",
+      "Osten",
+      "ul. M. Focha 37",
+      "Zamówienia",
+      "Vilnus",
+      "ul. Szeptyckiego 10/8",
+      "Litva"
+    ],
+    "dates": [
+      "26.2.40"
+    ],
+    "notes": "Postcard with printed German fields ('Postkarte', 'Absender', etc.) and Polish handwritten text. Bears a 30 Groschen 'Deutsche Post OSTEN' stamp, a postmark dated 26.2.40 -17, and a red circular Nazi Wehrmacht censorship stamp ('Geprüft / Oberkommando der Wehrmacht')."
+  }
+}

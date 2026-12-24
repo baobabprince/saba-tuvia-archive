@@ -1,0 +1,27 @@
+{
+  "file": "00040.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00040.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 452,
+    "thought_tokens": 617,
+    "total_tokens": 2437
+  },
+  "result": {
+    "language": "German",
+    "transcription": "Feb 17, 1941\nLieber Tomek,\nIch habe dein telegram\nehatlen das du ferlangst\n50 dallers and du hast\nauch zu Esther geschickt\nsie soll dir schiken 50 dallers\nshreibe ich dir as ich kan\ndir schiken nur 25 dallers\nand Esther hat beil mir\ngeschriben as sie kan\nnur geben 25 dallers kenen\nwir zusamen shiken 50 dallers\nnicht mehr weil ich bin\nkrank es kost mich sehr viel\ngeld Doctorin so schreibe\nmir antwort wirst du\nbekomen das geld nur 50 dallers\nfon uns alle Bleib gesund\nfon uns alle. Bella.",
+    "translation_he": "17 בפברואר 1941\nטומק היקר,\nקיבלתי את המברק שלך שבו אתה מבקש 50 דולר ושלחת גם לאסתר שהיא תשלח לך 50 דולר. אני כותבת לך שאני יכולה לשלוח לך רק 25 דולר, ואסתר כתבה לי שהיא יכולה לתת רק 25 דולר. נוכל לשלוח יחד 50 דולר, לא יותר, כי אני חולה וזה עולה לי הרבה מאוד כסף לרופאים. אז כתוב לי תשובה, תקבל את הכסף, רק 50 דולר מכולנו. תהיה בריא, מכולנו. בלה.",
+    "people": [
+      "Tomek",
+      "Esther",
+      "Bella"
+    ],
+    "places": [],
+    "dates": [
+      "Feb 17, 1941"
+    ],
+    "notes": "Handwritten in German with Yiddish and English influences (e.g., 'dallers', 'and', 'as')."
+  }
+}

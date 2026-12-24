@@ -1,0 +1,29 @@
+{
+  "file": "00036.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00036.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 872,
+    "thought_tokens": 1103,
+    "total_tokens": 3343
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Kochany Towku. Tarnów 16/II.\nKartkę Twoją otrzymałyśmy z wielką\nradością, żeś Bogu dzięki zdrowy, ale mnie\nbardzo dziwi żeś nie otrzymał od nas\nsiedem tygodni pisma, mogę Ci napisać\nże cztery tygodnie temu pisałam do Ciebie\nkartkę. [Wybacz?] ta kartka była trochę zatrzy-\nmana, a to z powodu, mamusia była\nsłaba, leżała przez 3 tygodnie w łóżku,\nale teraz Bogu dzięki lepiej już wychodzi.\nCo do Cioci Beili, że się martwi o nas, jeśli\nchodzi o to to może posłać do Ciebie a Ty\nprzyślesz do nas. Kochany Towku piszesz\nże Twoi koledzy powyjeżdżali a Ty z jeszcze\njednym kolegą został, więc proszę Cię\nprzeto żebyś się nie martwił, żyj nadzie-\nją. Bardzo Cię proszę żebyś mi napisał\no wszystkiem napisz czy Schlesinger też\nwyjechał i czy Twoja koleżanka też została\ni czy pracujesz jeszcze u swego majstra\ni czy masz robotę\nproszę Cię bardzo napisz mi w ogóle jak\nCi się powodzi. Pytasz czy Tatuś w domu\nnarazie w domu, piszesz że u Was była\nciężka zima, u nas też były ciężkie\nmrozy, teraz, dopiero się lżej zrobiło.\nU nas narazie nic\nnowego.",
+    "translation_he": "טובק יקירי. טרנוב 16/II.\nקיבלנו את הגלויה שלך בשמחה רבה,\nשאתה ברוך השם בריא, אבל אני\nמאוד מתפלאת שלא קיבלת מאיתנו\nמכתב שבעה שבועות, אני יכולה לכתוב לך\nשלפני ארבעה שבועות כתבתי לך\nגלויה. [סלח לי?] הגלויה הזו קצת התעכבה,\nוזאת מהסיבה, שאמא הייתה\nחלשה, שכבה במשך 3 שבועות במיטה,\nאבל עכשיו ברוך השם מרגישה טוב יותר וכבר יוצאת.\nבאשר לדודה ביילה, שהיא דואגת לנו, אם\nמדובר בזה אז היא יכולה לשלוח אליך ואתה\nתשלח אלינו. טובק יקירי אתה כותב\nשהחברים שלך נסעו ואתה נשארת עם עוד\nחבר אחד, אז אני מבקשת ממך\nלכן שלא תדאג, תחיה בתקווה.\nאני מבקשת ממך מאוד שתכתוב לי\nעל הכל תכתוב אם שלזינגר גם\nנסע ואם החברה שלך גם נשארה\nואם אתה עובד עדיין אצל האומן (המעסיק) שלך\nואם יש לך עבודה\nאני מבקשת ממך מאוד תכתוב לי בכלל איך\nהולך לך. אתה שואל אם אבא בבית\nבינתיים בבית, אתה כותב שאצלכם היה\nחורף קשה, אצלנו גם היו כפור\nקשה, עכשיו, רק נהיה קל יותר.\nאצלנו בינתיים אין שום דבר\nחדש.",
+    "people": [
+      "Towku",
+      "Cioci Beili",
+      "Schlesinger"
+    ],
+    "places": [
+      "Tarnów"
+    ],
+    "dates": [
+      "16/II."
+    ],
+    "notes": "Handwritten postcard/letter in Polish. One line ('i czy masz robotę') is squeezed in between lines."
+  }
+}

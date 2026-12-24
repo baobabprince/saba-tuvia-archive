@@ -1,0 +1,27 @@
+{
+  "file": "00346.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00346.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 424,
+    "thought_tokens": 338,
+    "total_tokens": 2130
+  },
+  "result": {
+    "language": "Lithuanian",
+    "transcription": "III. PILNAS IŠLAIKYMAS\n(maitinimas, nakvynė ir p.).\n\nAtbėgėlio pavardė, vardas | Išlaikymo laikas nuo — ligi | Vietos pavadinimas ir pažymėjimai\nHutner Tobias | 40.I.3 | pabėg. bendrab.\n\n4\n\nIII. Pilnas išlaikymas\n\nAtbėgėlio pavardė, vardas | Išlaikymo laikas nuo — ligi | Vietos pavadinimas ir pažymėjimai\n\n5",
+    "translation_he": "III. אחזקה מלאה\n(מזון, לינה וכדומה).\n\nשם משפחה ופרטי של הפליט | תקופת האחזקה מ- — עד- | שם המקום והערות\nהוטנר טוביאס | 3.1.40 | מעון הפליטים.\n\n4\n\nIII. אחזקה מלאה\n\nשם משפחה ופרטי של הפליט | תקופת האחזקה מ- — עד- | שם המקום והערות\n\n5",
+    "people": [
+      "Hutner Tobias"
+    ],
+    "places": [
+      "pabėg. bendrab."
+    ],
+    "dates": [
+      "40.I.3"
+    ],
+    "notes": "Printed Lithuanian refugee booklet (pages 4–5) with one handwritten entry in ink on page 4. 'pabėg. bendrab.' is an abbreviation for 'pabėgėlių bendrabutis' (refugee dormitory/hostel)."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "file": "00339.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00339.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 579,
+    "thought_tokens": 602,
+    "total_tokens": 2549
+  },
+  "result": {
+    "language": "Lithuanian",
+    "transcription": "LIETUVOS\nPROFESINĖS SĄJUNGOS\nSKYR.\n\nNARIO LIUDIJIMAS\nNr. 304.\nPavardė Fletneris\nVardas [Pesilis?]\nTėvo vardas Meieris\nAmžius 1921\nAdresas Panevėžys\nRamygalos g-vė 48\nSpecialybė siuvėjas\nDarbovietė [לא קריא]\nĮstojo sąjungon 1940 m. IX m. 1 d.\nPirmininkas [לא קריא]\nSekretorius [Romaškus?]\nLiud. išduotas 1940 m. II m. 4 d.",
+    "translation_he": "ליטא\nאיגוד מקצועי\nסניף.\n\nתעודת חבר\nמס' 304.\nשם משפחה: פלטנריס\nשם פרטי: [פסיליס?]\nשם האב: מאיריס\nגיל (שנת לידה): 1921\nכתובת: פוניבז'\nרח' רמיגאלוס 48\nמקצוע: חייט\nמקום עבודה: [לא קריא]\nהצטרף לאיגוד ב-1 בספטמבר 1940\nיושב ראש: [לא קריא]\nמזכיר: [רומשקוס?]\nהתעודה הונפקה ב-4 בפברואר 1940",
+    "people": [
+      "Fletneris",
+      "[Pesilis?]",
+      "Meieris",
+      "[Romaškus?]"
+    ],
+    "places": [
+      "LIETUVOS",
+      "Panevėžys",
+      "Ramygalos g-vė 48"
+    ],
+    "dates": [
+      "1921",
+      "1940 m. IX m. 1 d.",
+      "1940 m. II m. 4 d."
+    ],
+    "notes": "Printed form on reddish/pinkish folded card, filled out by hand in dark ink. Contains a partially legible circular purple stamp over the left signature area. Color chart and ruler visible at the bottom of the image."
+  }
+}

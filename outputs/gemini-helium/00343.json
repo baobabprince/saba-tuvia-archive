@@ -1,0 +1,29 @@
+{
+  "file": "00343.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00343.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 763,
+    "thought_tokens": 591,
+    "total_tokens": 2722
+  },
+  "result": {
+    "language": "Lithuanian",
+    "transcription": "Hutner        Tobias\nPavardė              vardas\n\nLIETUVOS RAUDONASIS KRYŽIUS\nKaro Atbėgėliams Šelpti Vilniaus Skyrius\nŽydų poskyris\n\nKaro atbėgelio šelpimo knygutė\n\nSerija A  Nr. 08281  / 281-ž\n\nĮregistruota [S.?]\nLietuvos Raudonojo Kryžiaus karo atbėgėliams šelpti įstaigoje:\n1. 1940 m. III m. 6 d. Nr. 281-Žydų poskyris\n2. 1940 m. [IV?] m. [5?] d. Nr. [לא קריא] [Kaunas?]\n3. 1940 m.   m.   d. Nr. [לא קריא]\n4. 194  m.   m.   d. Nr. [לא קריא]\n5. 194  m.   m.   d. Nr. [לא קריא]\n6. 194  m.   m.   d. Nr. [לא קריא]",
+    "translation_he": "הוטנר        טוביאס\nשם משפחה              שם פרטי\n\nהצלב האדום הליטאי\nסניף וילנה לסיוע לפליטי מלחמה\nהמדור היהודי\n\nפנקס סיוע לפליט מלחמה\n\nסדרה A  מס' 08281  / 281-ž\n\nנרשם [S.?]\nבמוסד הצלב האדום הליטאי לסיוע לפליטי מלחמה:\n1. 1940, חודש III, יום 6, מס' 281-המדור היהודי\n2. 1940, חודש [IV?], יום [5?], מס' [לא קריא] [קובנה/קאונס?]\n3. 1940, חודש   , יום   , מס' [לא קריא]\n4. 194  , חודש   , יום   , מס' [לא קריא]\n5. 194  , חודש   , יום   , מס' [לא קריא]\n6. 194  , חודש   , יום   , מס' [לא קריא]",
+    "people": [
+      "Hutner Tobias"
+    ],
+    "places": [
+      "Vilniaus",
+      "Kaunas"
+    ],
+    "dates": [
+      "1940 m. III m. 6 d.",
+      "1940 m. [IV?] m. [5?] d."
+    ],
+    "notes": "Printed booklet cover of the Lithuanian Red Cross (with red cross emblem) featuring a green ink stamp for the Vilnius branch, Jewish section ('Žydų poskyris'). Personal details and registration entries are handwritten in ink and pencil; several lower entries are very faded and illegible. A blue ink '6' is written near the upper right corner."
+  }
+}

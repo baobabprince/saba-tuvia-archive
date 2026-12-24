@@ -1,0 +1,27 @@
+{
+  "file": "00347.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00347.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 433,
+    "thought_tokens": 623,
+    "total_tokens": 2424
+  },
+  "result": {
+    "language": "Lithuanian",
+    "transcription": "XII. KITOKIOS PAŠALPOS\nAtbėgėlio pavardė, vardas | Data | Pašalpa | Davėjo pažymėjimai ir parašas\nHubner Tobias | 23.VIII. 40 | 10 Lt. | Ch. Soloveičik\n| 25/9.40 | 5 Lt. | Ch. Soloveičik\n28\n\nXII. Kitokios pašalpos\nAtbėgėlio pavardė, vardas | Data | Pašalpa | Davėjo pažymėjimai ir parašas\n29",
+    "translation_he": "XII. קצבאות אחרות\nשם משפחה ושם פרטי של הפליט | תאריך | קצבה | אישורים וחתימת הנותן\nהובנר טוביאס | 23.VIII. 40 | 10 ליטאס (Lt.) | ח. סולובייצ'יק\n| 25/9.40 | 5 ליטאס (Lt.) | ח. סולובייצ'יק\n28\n\nXII. קצבאות אחרות\nשם משפחה ושם פרטי של הפליט | תאריך | קצבה | אישורים וחתימת הנותן\n29",
+    "people": [
+      "Hubner Tobias",
+      "Ch. Soloveičik"
+    ],
+    "places": [],
+    "dates": [
+      "23.VIII. 40",
+      "25/9.40"
+    ],
+    "notes": "Printed booklet spread (pages 28-29) with two handwritten entries in ink on page 28; page 29 is blank."
+  }
+}

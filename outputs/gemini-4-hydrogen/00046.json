@@ -1,0 +1,25 @@
+{
+  "file": "00046.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00046.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 534,
+    "thought_tokens": 789,
+    "total_tokens": 2691
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Minęło już trzy tygodnie, jak ja pisałem\ndo Ciebie list. Będę się bardzo cieszył\ngdy otrzymam potwierdzenie otrzymania.\nOpisałem w nim dokładnie moje życie\ni otoczenie, tak że jest zbędne jeszcze\nraz napisać. Ale i przytym postanowiłem\nkartkę napisać. List był wysłany pole-\ncony. Ostatnio byłem u Twoich rodziców.\nJak Ci jest wiadome matka Twoja przezię-\nbiła się lekko, ale Bogu dzięki jest Jej\nlepiej. O ile jest Ci możliwe ([poślij?])\nmożesz posłać trochę miodu. Kartkę ostat-\nnią rodzice otrzymali. Czy Josek D. jest\njuż na miejscu. Gdzie się obecnie znaj-\nduje Lew. Dla czego nic do mnie nie\npiszą. Pozdrowienie od wszystkich. Napisz\ncoś do wszystkich. Z Leibkiem R. już",
+    "translation_he": "עברו כבר שלושה שבועות מאז שכתבתי לך מכתב. אשמח מאוד כשאקבל אישור על קבלתו. תיארתי בו במדויק את חיי ואת סביבתי, כך שמיותר לכתוב שוב. אך יחד עם זאת החלטתי לכתוב גלויה. המכתב נשלח בדואר רשום. לאחרונה הייתי אצל הוריך. כפי שידוע לך, אמך הצטננה קלות, אך תודה לאל היא מרגישה טוב יותר. אם הדבר אפשרי עבורך ([שלח?]) תוכל לשלוח מעט דבש. ההורים קיבלו את הגלויה האחרונה. האם יוסק ד. כבר נמצא במקום. היכן נמצא כעת לב. מדוע אינם כותבים לי דבר. דרישת שלום מכולם. כתוב משהו לכולם. עם לייבק ר. כבר",
+    "people": [
+      "Josek D.",
+      "Lew",
+      "Leibkiem R."
+    ],
+    "places": [],
+    "dates": [],
+    "notes": "Handwritten in Polish on a small card/sheet, photographed with a color calibration and measurement chart. One word is crossed out in the last line before 'już'."
+  }
+}

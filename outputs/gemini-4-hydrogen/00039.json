@@ -1,0 +1,33 @@
+{
+  "file": "00039.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00039.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 409,
+    "thought_tokens": 660,
+    "total_tokens": 2437
+  },
+  "result": {
+    "language": "English",
+    "transcription": "J. Spiewak.\n1001 Daisy Street\nClearfield, Pa. U.S.A.\n\nTHIS SIDE OF CARD IS FOR ADDRESS\n\nG. Jaffe del Hüttner\nPonevežys\nRamigalos 48.\nEuropa.\nLituanien L.S.S.R.",
+    "translation_he": "י. ספיוואק.\nרחוב דייזי 1001\nקלירפילד, פנסילבניה, ארה\"ב.\n\nצד זה של הגלויה מיועד לכתובת\n\nג. יפה דל היטנר\nפוניבז'\nרמיגלוס 48.\nאירופה.\nליטא הסובייטית (L.S.S.R.).",
+    "people": [
+      "J. Spiewak",
+      "G. Jaffe del Hüttner"
+    ],
+    "places": [
+      "1001 Daisy Street, Clearfield, Pa. U.S.A.",
+      "Ponevežys",
+      "Ramigalos 48",
+      "Europa",
+      "Lituanien L.S.S.R."
+    ],
+    "dates": [
+      "FEB 17 1941",
+      "10.4.41"
+    ],
+    "notes": "US 1-cent Jefferson postal card. Handwritten addresses. Two postmarks: Clearfield, PA (Feb 17, 1941) and Panevėžys, Lithuanian SSR (April 10, 1941)."
+  }
+}

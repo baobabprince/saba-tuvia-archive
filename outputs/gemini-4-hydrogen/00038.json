@@ -1,0 +1,30 @@
+{
+  "file": "00038.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00038.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 447,
+    "thought_tokens": 596,
+    "total_tokens": 2411
+  },
+  "result": {
+    "language": "German",
+    "transcription": "[לא קריא]\nJuly - 2 - 1940\nLieber Tobias:\nIch habe Deine Carte erhalten, was wir\nhaben sich sehr derfreut, os Gottlob gesund\nbist Ich habe Deine liebe Mutti geschrieben\nos ich habe fon der schrieben erhalten\nwas sie hat sich sehr erfreut. Lieber [Touch?]\nwen ich werde sein in New Jork werde\nich Dir sehen paar Dollar zu schiken weil jetz\nich wohne in eine kleine Stadt und wir kenen\nnicht schiken fon da. Vielleicht werde trachten\nDich zu brengen noch America habe geduld\nund sehe zu lernen schreiben und das fach,",
+    "translation_he": "[לא קריא]\n2 ביולי 1940\nטוביאס היקר:\nקיבלתי את הגלויה שלך, ושמחנו\nמאוד, שברוך השם אתה בריא.\nכתבתי לאמא היקרה שלך\nשקיבלתי ממך מכתב,\nוהיא שמחה מאוד. [Touch?] היקר,\nכשאני אהיה בניו יורק אשתדל\nלשלוח לך כמה דולרים, כי עכשיו\nאני גר בעיר קטנה ואנחנו לא יכולים\nלשלוח מכאן. אולי אשתדל\nלהביא אותך לאמריקה, התאזר בסבלנות\nותשתדל ללמוד לכתוב ואת המקצוע,",
+    "people": [
+      "Tobias",
+      "Mutti",
+      "[Touch?]"
+    ],
+    "places": [
+      "New Jork",
+      "America"
+    ],
+    "dates": [
+      "July - 2 - 1940"
+    ],
+    "notes": "Handwritten postcard in German with Yiddish-influenced orthography. There is also a short upside-down note at the top."
+  }
+}

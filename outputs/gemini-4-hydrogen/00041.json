@@ -1,0 +1,33 @@
+{
+  "file": "00041.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00041.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 433,
+    "thought_tokens": 860,
+    "total_tokens": 2661
+  },
+  "result": {
+    "language": "English, German, Lithuanian",
+    "transcription": "Jack Spiewak\n1001 Daisy St.\nClearfield, Pa U.S. America.\n\nCLEARFIELD PA.\nJUL 20\n1 30PM\n1940\n\nTHIS SIDE OF CARD IS FOR ADDRESS\n\nKibuc Lanverechow\nPonewezys Kranto-g. Nr 13\nEuropa\nfür Tobias Hüttner\nLietuva - Lituanie",
+    "translation_he": "ג'ק ספיווק\nרחוב דייזי 1001\nקלירפילד, פנסילבניה, ארה\"ב (אמריקה).\n\nקלירפילד, פנסילבניה\n20 ביולי\n1:30 אחה\"צ\n1940\n\nצד זה של הגלויה מיועד לכתובת\n\nקיבוץ לן-ורשוב [?]\nפוניבז', רחוב קרנטו מס' 13\nאירופה\nעבור טוביאס היטנר\nליטא - ליטואניה",
+    "people": [
+      "Jack Spiewak",
+      "Tobias Hüttner"
+    ],
+    "places": [
+      "Clearfield, Pa",
+      "U.S. America",
+      "Ponewezys",
+      "Europa",
+      "Lietuva",
+      "Lituanie"
+    ],
+    "dates": [
+      "JUL 20 1940"
+    ],
+    "notes": "US 1-cent Jefferson postal card with a Clearfield, PA postmark dated July 20, 1940. Handwritten addresses in ink."
+  }
+}

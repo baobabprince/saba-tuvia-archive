@@ -1,0 +1,36 @@
+{
+  "file": "00340.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00340.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 394,
+    "thought_tokens": 296,
+    "total_tokens": 2058
+  },
+  "result": {
+    "language": "Lithuanian",
+    "transcription": "Mėnuo | | Lt | ct\nSausis | Nario mokestis\n[Č. Tomaškevičių?] | 1 | –\nVasaris\nKovas\nBalandis\nGegužė\nBirželis\n\nMėnuo | | Lt | ct\nLiepa\nRugpiūtis\nRugsėjis\nSpalis\nLapkritis\nGruodis",
+    "translation_he": "חודש | | ליטס | סנטים\nינואר | דמי חבר\n[צ'. טומשקביצ'יו?] | 1 | –\nפברואר\nמרץ\nאפריל\nמאי\nיוני\n\nחודש | | ליטס | סנטים\nיולי\nאוגוסט\nספטמבר\nאוקטובר\nנובמבר\nדצמבר",
+    "people": [
+      "[Č. Tomaškevičių?]"
+    ],
+    "places": [],
+    "dates": [
+      "Sausis",
+      "Vasaris",
+      "Kovas",
+      "Balandis",
+      "Gegužė",
+      "Birželis",
+      "Liepa",
+      "Rugpiūtis",
+      "Rugsėjis",
+      "Spalis",
+      "Lapkritis",
+      "Gruodis"
+    ],
+    "notes": "Printed pink/peach folded card (membership dues table in Lithuanian litas and cents). Only the row for January (Sausis) is filled in by hand."
+  }
+}

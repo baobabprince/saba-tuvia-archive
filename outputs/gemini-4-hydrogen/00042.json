@@ -1,0 +1,28 @@
+{
+  "file": "00042.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00042.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 462,
+    "thought_tokens": 973,
+    "total_tokens": 2803
+  },
+  "result": {
+    "language": "German",
+    "transcription": "July - 18 - 1940\nLieber [Jouch?],\nIch habe mich ser gefrey\nmit dein schreiben, du\nzolst mir schreiben often.\nIch habe nu fon zu hause\n[Gothlob?] ein schreiben erhalt[en]\nich bitte dich auch schreibe\nmir [af?] Polish, oder Deitsch\nkann ich besser [fer?] lessen\nich bitte lieber [Jouch?] sehr\nzolst dich lernen vielleich[t]\nwerde ich kenen dich\nnach Amerika bringen\nzolst dich lernen schreiben\nWenn [met?] kenen geld schiken\nwerde ich schiken, weil heute\njetzt, kann men nicht. Bleib\ngesund und küsse dich fon mir\nBella.",
+    "translation_he": "18 ביולי 1940\n[יוך?] היקר,\nשמחתי מאוד ממכתבך, עליך לכתוב לי לעיתים קרובות.\nקיבלתי עכשיו מכתב מהבית, ברוך השם,\nאני מבקשת ממך גם לכתוב לי בפולנית או בגרמנית,\nאוכל לקרוא זאת טוב יותר.\nאני מבקשת, [יוך?] היקר, מאוד\nשתלמד, אולי אוכל להביא אותך לאמריקה,\nעליך ללמוד לכתוב.\nכשאפשר יהיה לשלוח כסף אשלח, כי היום,\nעכשיו, אי אפשר. הישאר בריא ונשיקות לך ממני,\nבלה.",
+    "people": [
+      "Jouch",
+      "Bella"
+    ],
+    "places": [
+      "Amerika"
+    ],
+    "dates": [
+      "July - 18 - 1940"
+    ],
+    "notes": "Handwritten letter/postcard in Germanized Yiddish (Daytshmerish) using Latin script. Slight edge wear/fading on the right margin."
+  }
+}

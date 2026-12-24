@@ -1,0 +1,27 @@
+{
+  "file": "00350.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00350.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 474,
+    "thought_tokens": 345,
+    "total_tokens": 2187
+  },
+  "result": {
+    "language": "English",
+    "transcription": "H\n5\n\nBook Number LE 32143 O2E/4382\n\nSURNAME HUTTNER\nINITIALS TVUJA\nARMY No. PAL. 38512\n\nDISCHARGE BOOK\n\nLOCALLY ENLISTED\nTROOPS\n\nFOOD CONTROL OFFICE\nNATANYA AREA.\n[לא קריא]\n[לא קריא] OCT 1946\n\nThe pages of this book will be detached in\naccordance with the instructions at the head\nof each page.",
+    "translation_he": "H\n5\n\nמספר פנקס LE 32143 O2E/4382\n\nשם משפחה HUTTNER\nראשי תיבות TVUJA\nמספר צבאי PAL. 38512\n\nפנקס שחרור\n\nחיילים מגויסים\nמקומיים\n\nמשרד הפיקוח על המזון\nאזור נתניה.\n[לא קריא]\n[לא קריא] אוקטובר 1946\n\nדפי פנקס זה ייתלשו\nבהתאם להוראות שבראש\nכל דף.",
+    "people": [
+      "HUTTNER TVUJA"
+    ],
+    "places": [
+      "NATANYA AREA"
+    ],
+    "dates": [
+      "[לא קריא] OCT 1946"
+    ],
+    "notes": "Printed booklet cover folded across the middle with handwritten entries in pencil (\"H\", circled \"5\") and pen (surname, initials, army number, and a signature inside the stamp). Includes a stamped book number (\"32143\"), a rectangular rubber stamp reading \"FOOD CONTROL OFFICE NATANYA AREA.\", and a faint red date stamp ending in \"OCT 1946\". Two metal staples along the left spine."
+  }
+}
