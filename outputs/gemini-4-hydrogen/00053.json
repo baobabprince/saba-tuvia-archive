@@ -1,0 +1,31 @@
+{
+  "file": "00053.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00053.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 358,
+    "thought_tokens": 512,
+    "total_tokens": 2238
+  },
+  "result": {
+    "language": "Russian",
+    "transcription": "ПОЧТОВАЯ КАРТОЧКА\nCARTE POSTALE\n\nКуда Л. С. С. Р. Литва\nПаневежис Panevežys\nRamygalos 48\nКому C. Joffe [del From Tovia?]\n\nАдрес отправителя\nAdresse de l'expéditeur\nMajor.\n[Ured.?]",
+    "translation_he": "גלוית דואר\nCARTE POSTALE\n\nאל: הרפובליקה הסובייטית הסוציאליסטית הליטאית, ליטא\nפוניבז' Panevežys\nרמיגלוס 48\nלכבוד: C. Joffe [del From Tovia?]\n\nכתובת השולח\nמייג'ור.\n[Ured.?]",
+    "people": [
+      "C. Joffe",
+      "Tovia",
+      "Major"
+    ],
+    "places": [
+      "Л. С. С. Р.",
+      "Литва",
+      "Паневежис",
+      "Panevežys",
+      "Ramygalos 48"
+    ],
+    "dates": [],
+    "notes": "Soviet postcard with red printed headers in Russian and French, Soviet coat of arms on top left, and a printed 20-kopek red stamp on top right. Handwritten text is in faded pencil."
+  }
+}

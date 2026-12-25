@@ -1,0 +1,33 @@
+{
+  "file": "00044.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00044.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 800,
+    "thought_tokens": 1354,
+    "total_tokens": 3522
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Kochany Towku!\nZ wielką przyjemnością czytaliśmy wczoraj\nTwoją kartkę. Wracałyśmy prawie od Mali\nBaron no i wstąpiłyśmy do Szymka jak\nwięc widzisz grupa nasza się nie rozpadła\nco uważam mocno się ucieszy. Nie musisz\nsię starać opisać to co przeszliście ważnem\njednak jest to co przeżywacie w kibucu\nwiesz przecież jak to nas może [interesować?]\nA ty czy zadowolony jesteś z tego, że nareszcie\nspełniły się Twoje marzenia i Ty pierwszy\nznalazłeś się w gronie kibucników? Jak\nto mamy rozumieć żeście się rozłączyli\nz Dowem i Joskiem czy się widujecie?\nPozatem u nas nic nowego jesteśmy zdrowe\nspotykamy się bardzo często, a czas schodzi\nna miłych rozmowach powiedz o tem\nteż Dowowi. Na dziś dość bo i Szymek też\nchce coś napisać, a więc żegnamy się i poz-\ndrawiamy serdecznie nieodłączne\nGoldis i Luśka\nKochany bracie!\nPiszę do ciebie już drugą kartkę, jestem\npewny że jeszcze pierwszej nie otrzyma-\nłeś. Dziwi mnie bardzo dlaczego nigdy\nni Dow albo Josek nie dopisuje.",
+    "translation_he": "טובקו היקר!\nבהנאה רבה קראנו אתמול את גלוייתך. חזרנו כמעט ממלי ברון ונכנסנו לשמק, אז כפי שאתה רואה הקבוצה שלנו לא התפרקה, מה שאני חושבת שישמח אותך מאוד. אתה לא צריך להתאמץ לתאר את מה שעברתם, חשוב אך מה שאתם חווים בקיבוץ, אתה הרי יודע כמה זה יכול [לעניין?] אותנו.\nואתה, האם אתה מרוצה מכך שסוף סוף התגשמו חלומותיך ואתה הראשון שמצאת את עצמך בחוג הקיבוצניקים? איך עלינו להבין שנפרדתם מדב ומיוסק, האם אתם מתראים?\nחוץ מזה אצלנו אין חדש, אנו בריאות, נפגשות לעתים קרובות מאוד, והזמן עובר בשיחות נעימות, ספר על כך גם לדב. להיום די כי גם שמק רוצה לכתוב משהו, אז אנו נפרדות ומברכות בחום, הבלתי נפרדות\nגולדיס ולושקה\n\nאחי היקר!\nאני כותב לך כבר גלויה שנייה, אני בטוח שעדיין לא קיבלת את הראשונה. מפליא אותי מאוד מדוע אף פעם לא דב ולא יוסק מוסיפים כמה מילים.",
+    "people": [
+      "Towku",
+      "Mali Baron",
+      "Szymka",
+      "Dowem",
+      "Joskiem",
+      "Dowowi",
+      "Szymek",
+      "Goldis",
+      "Luśka",
+      "Dow",
+      "Josek"
+    ],
+    "places": [],
+    "dates": [],
+    "notes": "Handwritten letter/postcard in Polish with two different handwritings: the main letter signed by Goldis and Luśka, and a postscript at the bottom written by Szymek. One word in line 9 is crossed out with a correction written above it."
+  }
+}

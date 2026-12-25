@@ -1,0 +1,28 @@
+{
+  "file": "00058.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00058.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 468,
+    "thought_tokens": 1024,
+    "total_tokens": 2860
+  },
+  "result": {
+    "language": "Yiddish",
+    "transcription": "Kauno 12/II. 41 !!   ב\"ה\nליבע חברה...\nערשט [היינט?] איינציג פאר איך קיין\nמאסקווע איך פערן [א...] די [הלואות?] פין אל\nנאר אים אין לוי ער איז [מאנט?] איינגעזעצן\nזייט געזונט געגריסט אין געטרייסט..\nאיך האב ניט מער צייט שרייבן פין\nמאסקווע וועל איך מער שרייבן, שלום\nלהתראות בקרוב\n[ח\"כ?]\nגריסט הערצלאך אלע [שכנים?] אין די ליטאישע\nבחורות אלעמען באזונדער.",
+    "translation_he": "קובנה 12/II. 41 !!   ב\"ה\nחברה יקרה...\nרק [היום?] לבד אני נוסע ל\nמוסקבה אני [נוסע?] [א...] ה[הלוואות?] של כל\nרק אותו ואת לוי הוא [מאנט?] נעצר\nהיו בריאים, מבורכים ומנוחמים..\nאין לי יותר זמן לכתוב, מ\nמוסקבה אכתוב יותר, שלום\nלהתראות בקרוב\n[ח\"כ?]\nמסרו דרישת שלום לבבית לכל ה[שכנים?] ולבחורות הליטאיות\nלכולם בנפרד.",
+    "people": [
+      "לוי"
+    ],
+    "places": [
+      "Kauno",
+      "מאסקווע"
+    ],
+    "dates": [
+      "12/II. 41"
+    ],
+    "notes": "Handwritten in pencil on a small card. There is a dark ink smudge near the top left."
+  }
+}

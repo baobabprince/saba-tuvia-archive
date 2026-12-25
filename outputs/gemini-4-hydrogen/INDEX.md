@@ -1,32 +1,43 @@
 # אינדקס אנשים ומקומות — ארכיון סבא טוביה
 
-נבנה אוטומטית מ־54 מסמכים שתומללו. שמות כפי שחולצו מהמסמכים, בלי איחוד וריאציות כתיב.
+נבנה אוטומטית מ־80 מסמכים שתומללו. שמות כפי שחולצו מהמסמכים, בלי איחוד וריאציות כתיב.
 
 ## אנשים
 
 - **Tobias Hüttner** (6): [00023](00023.json) · Hydrogen, [00025](00025.json) · Hydrogen, [00029](00029.json) · Hydrogen, [00031](00031.json) · Hydrogen, [00037](00037.json) · Hydrogen, [00041](00041.json) · Hydrogen
 - **Hanka** (4): [00024](00024.json) · Hydrogen, [00029](00029.json) · Hydrogen, [00033](00033.json) · Hydrogen, [00035](00035.json) · Hydrogen
+- **Towku** (4): [00026](00026.json) · Hydrogen, [00034](00034.json) · Hydrogen, [00036](00036.json) · Hydrogen, [00044](00044.json) · Hydrogen
 - **Ella Schneider** (3): [00015](00015.json) · Hydrogen, [00017](00017.json) · Hydrogen, [00019](00019.json) · Hydrogen
 - **Hutner Tobias** (3): [00343](../gemini-helium/00343.json) · Helium, [00344](../gemini-helium/00344.json) · Helium, [00346](../gemini-helium/00346.json) · Helium
 - **Schlesinger** (3): [00022](00022.json) · Hydrogen, [00028](00028.json) · Hydrogen, [00036](00036.json) · Hydrogen
+- **Szymka** (3): [00024](00024.json) · Hydrogen, [00026](00026.json) · Hydrogen, [00044](00044.json) · Hydrogen
 - **Tobjas** (3): [00016](00016.json) · Hydrogen, [00018](00018.json) · Hydrogen, [00020](00020.json) · Hydrogen
-- **Towku** (3): [00026](00026.json) · Hydrogen, [00034](00034.json) · Hydrogen, [00036](00036.json) · Hydrogen
 - **Adolf Rosenzweig** (2): [00009](00009.json) · Hydrogen, [00011](00011.json) · Hydrogen
 - **Bella** (2): [00040](00040.json) · Hydrogen, [00042](00042.json) · Hydrogen
+- **C. Joffe** (2): [00051](00051.json) · Hydrogen, [00053](00053.json) · Hydrogen
+- **Dow** (2): [00020](00020.json) · Hydrogen, [00044](00044.json) · Hydrogen
+- **Golda** (2): [00043](00043.json) · Hydrogen, [00045](00045.json) · Hydrogen
 - **H. Hüttner** (2): [00033](00033.json) · Hydrogen, [00035](00035.json) · Hydrogen
 - **Hüttner** (2): [00011](00011.json) · Hydrogen, [00043](00043.json) · Hydrogen
 - **Jack Spiewak** (2): [00037](00037.json) · Hydrogen, [00041](00041.json) · Hydrogen
 - **Josek D.** (2): [00020](00020.json) · Hydrogen, [00046](00046.json) · Hydrogen
+- **Joskiem** (2): [00009](00009.json) · Hydrogen, [00044](00044.json) · Hydrogen
 - **Leibis** (2): [00021](00021.json) · Hydrogen, [00028](00028.json) · Hydrogen
 - **Leibka** (2): [00024](00024.json) · Hydrogen, [00026](00026.json) · Hydrogen
+- **Lew** (2): [00046](00046.json) · Hydrogen, [00048](00048.json) · Hydrogen
 - **Lubek** (2): [00005](00005.json) · Hydrogen, [00009](00009.json) · Hydrogen
+- **Luśka** (2): [00044](00044.json) · Hydrogen, [00045](00045.json) · Hydrogen
 - **Majer** (2): [00027](00027.json) · Hydrogen, [00031](00031.json) · Hydrogen
 - **Majer Griess** (2): [00021](00021.json) · Hydrogen, [00027](00027.json) · Hydrogen
-- **Szymka** (2): [00024](00024.json) · Hydrogen, [00026](00026.json) · Hydrogen
+- **Szymek** (2): [00044](00044.json) · Hydrogen, [00045](00045.json) · Hydrogen
 - **Tobias** (2): [00014](00014.json) · Hydrogen, [00038](00038.json) · Hydrogen
 - **Tobiasz Hüttner** (2): [00015](00015.json) · Hydrogen, [00033](00033.json) · Hydrogen
 - **Towek** (2): [00022](00022.json) · Hydrogen, [00028](00028.json) · Hydrogen
+- **חיים** (2): [00050](00050.json) · Hydrogen, [00056](00056.json) · Hydrogen
+- **A. [Szpigielman?]** (1): [00047](00047.json) · Hydrogen
+- **ABRAM SZPIGELMAN** (1): [00361](../gemini-helium/00361.json) · Helium
 - **Abe** (1): [00011](00011.json) · Hydrogen
+- **Abram** (1): [00048](00048.json) · Hydrogen
 - **Adolf** (1): [00009](00009.json) · Hydrogen
 - **B. Hüttner** (1): [00031](00031.json) · Hydrogen
 - **Babci** (1): [00028](00028.json) · Hydrogen
@@ -40,16 +51,19 @@
 - **C. Jofe** (1): [00017](00017.json) · Hydrogen
 - **Ch. Soloveičik** (1): [00347](../gemini-helium/00347.json) · Helium
 - **Chaitą** (1): [00018](00018.json) · Hydrogen
+- **Chanilu** (1): [00048](00048.json) · Hydrogen
 - **Chawity** (1): [00016](00016.json) · Hydrogen
 - **Cioci Beili** (1): [00036](00036.json) · Hydrogen
 - **Ciociu Riweli** (1): [00028](00028.json) · Hydrogen
 - **Damast** (1): [00027](00027.json) · Hydrogen
 - **Dawa** (1): [00005](00005.json) · Hydrogen
 - **Dorka Schlesinger** (1): [00025](00025.json) · Hydrogen
-- **Dow** (1): [00020](00020.json) · Hydrogen
 - **Dow S.** (1): [00006](00006.json) · Hydrogen
 - **Dow Schlesinger** (1): [00004](00004.json) · Hydrogen
 - **Dowa** (1): [00016](00016.json) · Hydrogen
+- **Dowem** (1): [00044](00044.json) · Hydrogen
+- **Dowowi** (1): [00044](00044.json) · Hydrogen
+- **Dwosia G.** (1): [00048](00048.json) · Hydrogen
 - **Este** (1): [00028](00028.json) · Hydrogen
 - **Esther** (1): [00040](00040.json) · Hydrogen
 - **F. Hüttner** (1): [00023](00023.json) · Hydrogen
@@ -58,31 +72,36 @@
 - **G Jaffe** (1): [00029](00029.json) · Hydrogen
 - **G. Jaffe** (1): [00035](00035.json) · Hydrogen
 - **G. Jaffe del Hüttner** (1): [00039](00039.json) · Hydrogen
-- **Golda** (1): [00043](00043.json) · Hydrogen
+- **Goldis** (1): [00044](00044.json) · Hydrogen
 - **Goldy** (1): [00009](00009.json) · Hydrogen
 - **Goldą** (1): [00010](00010.json) · Hydrogen
 - **Grymba** (1): [00020](00020.json) · Hydrogen
 - **HUTTNER TVUJA** (1): [00350](../gemini-helium/00350.json) · Helium
+- **HUTTNER, T** (1): [00351](../gemini-helium/00351.json) · Helium
 - **Hani** (1): [00031](00031.json) · Hydrogen
 - **Hania** (1): [00012](00012.json) · Hydrogen
 - **Hubner Tobias** (1): [00347](../gemini-helium/00347.json) · Helium
+- **HÜTTNER TOBIAS** (1): [00357](../gemini-helium/00357.json) · Helium
 - **Hüttnera** (1): [00027](00027.json) · Hydrogen
 - **Hüttnera T.** (1): [00021](00021.json) · Hydrogen
 - **I. Schlesinger** (1): [00032](00032.json) · Hydrogen
 - **Idy** (1): [00016](00016.json) · Hydrogen
+- **Itka** (1): [00048](00048.json) · Hydrogen
 - **J. Hüttner** (1): [00025](00025.json) · Hydrogen
 - **J. Joffe** (1): [00011](00011.json) · Hydrogen
 - **J. Spiewak** (1): [00039](00039.json) · Hydrogen
 - **Janka** (1): [00025](00025.json) · Hydrogen
 - **Jehuda Rosenzweig** (1): [00005](00005.json) · Hydrogen
 - **Jocheme** (1): [00021](00021.json) · Hydrogen
+- **John S. Grant** (1): [00342](../gemini-helium/00342.json) · Helium
+- **Josek** (1): [00044](00044.json) · Hydrogen
 - **Josiek D.** (1): [00006](00006.json) · Hydrogen
 - **Joska** (1): [00005](00005.json) · Hydrogen
 - **Joska S.** (1): [00005](00005.json) · Hydrogen
-- **Joskiem** (1): [00009](00009.json) · Hydrogen
 - **Jouch** (1): [00042](00042.json) · Hydrogen
 - **Jowek** (1): [00032](00032.json) · Hydrogen
 - **Jośkiem Zamastem** (1): [00034](00034.json) · Hydrogen
+- **Julka** (1): [00048](00048.json) · Hydrogen
 - **Jurek** (1): [00017](00017.json) · Hydrogen
 - **Jówku** (1): [00024](00024.json) · Hydrogen
 - **Lalikiem** (1): [00016](00016.json) · Hydrogen
@@ -93,27 +112,36 @@
 - **Leibke. B.** (1): [00043](00043.json) · Hydrogen
 - **Leibkiem R.** (1): [00046](00046.json) · Hydrogen
 - **Leile** (1): [00011](00011.json) · Hydrogen
-- **Lew** (1): [00046](00046.json) · Hydrogen
 - **Lowku** (1): [00030](00030.json) · Hydrogen
 - **Luska** (1): [00005](00005.json) · Hydrogen
 - **Lwem** (1): [00009](00009.json) · Hydrogen
 - **Majer Gries** (1): [00029](00029.json) · Hydrogen
+- **Major** (1): [00053](00053.json) · Hydrogen
 - **Mala B.** (1): [00006](00006.json) · Hydrogen
+- **Mali Baron** (1): [00044](00044.json) · Hydrogen
 - **Mali Boron** (1): [00027](00027.json) · Hydrogen
 - **Mamusia** (1): [00010](00010.json) · Hydrogen
+- **Masza G.** (1): [00048](00048.json) · Hydrogen
+- **Meder** (1): [00051](00051.json) · Hydrogen
 - **Meieris** (1): [00339](../gemini-helium/00339.json) · Helium
+- **Mejer** (1): [00049](00049.json) · Hydrogen
+- **Miszpacha Szafi** (1): [00048](00048.json) · Hydrogen
+- **Mr. Hutner Tobias** (1): [00354](../gemini-helium/00354.json) · Helium
 - **Mutti** (1): [00038](00038.json) · Hydrogen
 - **Nusek Hüttner** (1): [00006](00006.json) · Hydrogen
 - **P. Borgena** (1): [00009](00009.json) · Hydrogen
 - **Pani Schlesingerowa** (1): [00025](00025.json) · Hydrogen
 - **Romku** (1): [00012](00012.json) · Hydrogen
 - **S. Hüttner** (1): [00035](00035.json) · Hydrogen
+- **SPIGELMAN** (1): [00352](../gemini-helium/00352.json) · Helium
 - **Schlesingern** (1): [00028](00028.json) · Hydrogen
 - **Schlome** (1): [00021](00021.json) · Hydrogen
 - **Schymek** (1): [00021](00021.json) · Hydrogen
 - **Smek** (1): [00019](00019.json) · Hydrogen
+- **Sonia Hüttner** (1): [00045](00045.json) · Hydrogen
 - **Spiewakin** (1): [00022](00022.json) · Hydrogen
 - **Sternberg** (1): [00013](00013.json) · Hydrogen
+- **Szaloma** (1): [00048](00048.json) · Hydrogen
 - **Szimek Rom** (1): [00027](00027.json) · Hydrogen
 - **Szymek G.** (1): [00008](00008.json) · Hydrogen
 - **Szymkiem** (1): [00012](00012.json) · Hydrogen
@@ -128,10 +156,15 @@
 - **Tobias Gutman Huttner** (1): [00341](../gemini-helium/00341.json) · Helium
 - **Tobias Hutner** (1): [00341](../gemini-helium/00341.json) · Helium
 - **Tobias [Hübner?]** (1): [00013](00013.json) · Hydrogen
+- **Tobiasz Hutner** (1): [00047](00047.json) · Hydrogen
 - **Tobiasz [לא קריא]** (1): [00004](00004.json) · Hydrogen
 - **Tobjasz Hüttner** (1): [00019](00019.json) · Hydrogen
 - **Toliasie** (1): [00010](00010.json) · Hydrogen
 - **Tomek** (1): [00040](00040.json) · Hydrogen
+- **Tosia** (1): [00048](00048.json) · Hydrogen
+- **Tovia** (1): [00053](00053.json) · Hydrogen
+- **Weg Szymon** (1): [00045](00045.json) · Hydrogen
+- **Wischa Chaim** (1): [00049](00049.json) · Hydrogen
 - **Wujcio J.** (1): [00029](00029.json) · Hydrogen
 - **Wujciu Leibis** (1): [00028](00028.json) · Hydrogen
 - **Wujciu Majer** (1): [00028](00028.json) · Hydrogen
@@ -149,54 +182,90 @@
 - **hemi** (1): [00027](00027.json) · Hydrogen
 - **wujcio Balka** (1): [00023](00023.json) · Hydrogen
 - **Łuśki G.** (1): [00008](00008.json) · Hydrogen
+- **С. Иоффе** (1): [00051](00051.json) · Hydrogen
+- **אברהם [האדזע?]** (1): [00050](00050.json) · Hydrogen
+- **אברהם הכהן** (1): [00050](00050.json) · Hydrogen
 - **אורגלר** (1): [00002](00002.json) · Hydrogen
 - **אליזבט ברגנר** (1): [00335](../gemini-helium/00335.json) · Helium
 - **ארנאי** (1): [00003](00003.json) · Hydrogen
 - **דוב** (1): [00014](00014.json) · Hydrogen
+- **חיים [בלאט?]** (1): [00050](00050.json) · Hydrogen
 - **טובה גרין** (1): [00003](00003.json) · Hydrogen
 - **טוביאס** (1): [00014](00014.json) · Hydrogen
 - **טוביה** (1): [00014](00014.json) · Hydrogen
+- **טוביה [היטנר?]** (1): [00357](../gemini-helium/00357.json) · Helium
 - **טוביה הוטנר** (1): [00002](00002.json) · Hydrogen
+- **לוי** (1): [00058](00058.json) · Hydrogen
+- **מאיר** (1): [00052](00052.json) · Hydrogen
+- **מאמא** (1): [00054](00054.json) · Hydrogen
+- **מאמן** (1): [00054](00054.json) · Hydrogen
 - **מוברמן** (1): [00002](00002.json) · Hydrogen
 - **מלכה צוקרברוט** (1): [00002](00002.json) · Hydrogen
 - **מרגליות** (1): [00014](00014.json) · Hydrogen
 - **משה גימפל** (1): [00014](00014.json) · Hydrogen
+- **משה שפירא** (1): [00050](00050.json) · Hydrogen
 - **שלום** (1): [00014](00014.json) · Hydrogen
+- **שלמה [שמיז?]** (1): [00050](00050.json) · Hydrogen
 
 ## מקומות
 
 - **Tarnów** (23): [00004](00004.json) · Hydrogen, [00006](00006.json) · Hydrogen, [00008](00008.json) · Hydrogen, [00009](00009.json) · Hydrogen, [00010](00010.json) · Hydrogen, [00011](00011.json) · Hydrogen, [00012](00012.json) · Hydrogen, [00016](00016.json) · Hydrogen, [00019](00019.json) · Hydrogen, [00020](00020.json) · Hydrogen, [00021](00021.json) · Hydrogen, [00022](00022.json) · Hydrogen, [00024](00024.json) · Hydrogen, [00025](00025.json) · Hydrogen, [00027](00027.json) · Hydrogen, [00028](00028.json) · Hydrogen, [00029](00029.json) · Hydrogen, [00030](00030.json) · Hydrogen, [00031](00031.json) · Hydrogen, [00032](00032.json) · Hydrogen, [00033](00033.json) · Hydrogen, [00036](00036.json) · Hydrogen, [00043](00043.json) · Hydrogen
+- **Panevežys** (8): [00013](00013.json) · Hydrogen, [00015](00015.json) · Hydrogen, [00017](00017.json) · Hydrogen, [00021](00021.json) · Hydrogen, [00025](00025.json) · Hydrogen, [00031](00031.json) · Hydrogen, [00051](00051.json) · Hydrogen, [00053](00053.json) · Hydrogen
 - **Litwa** (7): [00005](00005.json) · Hydrogen, [00017](00017.json) · Hydrogen, [00025](00025.json) · Hydrogen, [00027](00027.json) · Hydrogen, [00029](00029.json) · Hydrogen, [00031](00031.json) · Hydrogen, [00033](00033.json) · Hydrogen
+- **Panevėžys** (7): [00023](00023.json) · Hydrogen, [00029](00029.json) · Hydrogen, [00035](00035.json) · Hydrogen, [00047](00047.json) · Hydrogen, [00339](../gemini-helium/00339.json) · Helium, [00342](../gemini-helium/00342.json) · Helium, [00354](../gemini-helium/00354.json) · Helium
+- **Ramigalos 48** (7): [00025](00025.json) · Hydrogen, [00031](00031.json) · Hydrogen, [00033](00033.json) · Hydrogen, [00035](00035.json) · Hydrogen, [00039](00039.json) · Hydrogen, [00045](00045.json) · Hydrogen, [00047](00047.json) · Hydrogen
 - **Lietuva** (6): [00007](00007.json) · Hydrogen, [00015](00015.json) · Hydrogen, [00021](00021.json) · Hydrogen, [00023](00023.json) · Hydrogen, [00035](00035.json) · Hydrogen, [00041](00041.json) · Hydrogen
-- **Panevežys** (6): [00013](00013.json) · Hydrogen, [00015](00015.json) · Hydrogen, [00017](00017.json) · Hydrogen, [00021](00021.json) · Hydrogen, [00025](00025.json) · Hydrogen, [00031](00031.json) · Hydrogen
-- **Ramigalos 48** (5): [00025](00025.json) · Hydrogen, [00031](00031.json) · Hydrogen, [00033](00033.json) · Hydrogen, [00035](00035.json) · Hydrogen, [00039](00039.json) · Hydrogen
 - **Litauen** (4): [00015](00015.json) · Hydrogen, [00017](00017.json) · Hydrogen, [00019](00019.json) · Hydrogen, [00023](00023.json) · Hydrogen
-- **Panevėžys** (4): [00023](00023.json) · Hydrogen, [00029](00029.json) · Hydrogen, [00035](00035.json) · Hydrogen, [00339](../gemini-helium/00339.json) · Helium
 - **Tarnow** (4): [00015](00015.json) · Hydrogen, [00017](00017.json) · Hydrogen, [00023](00023.json) · Hydrogen, [00035](00035.json) · Hydrogen
 - **Vilnius** (4): [00005](00005.json) · Hydrogen, [00007](00007.json) · Hydrogen, [00021](00021.json) · Hydrogen, [00341](../gemini-helium/00341.json) · Helium
 - **Amerika** (3): [00022](00022.json) · Hydrogen, [00028](00028.json) · Hydrogen, [00042](00042.json) · Hydrogen
 - **Europa** (3): [00037](00037.json) · Hydrogen, [00039](00039.json) · Hydrogen, [00041](00041.json) · Hydrogen
+- **PALESTINE** (3): [00342](../gemini-helium/00342.json) · Helium, [00352](../gemini-helium/00352.json) · Helium, [00361](../gemini-helium/00361.json) · Helium
 - **Ponevežys** (3): [00009](00009.json) · Hydrogen, [00033](00033.json) · Hydrogen, [00039](00039.json) · Hydrogen
 - **Szopena 12** (3): [00023](00023.json) · Hydrogen, [00025](00025.json) · Hydrogen, [00031](00031.json) · Hydrogen
+- **Vilniaus** (3): [00343](../gemini-helium/00343.json) · Helium, [00344](../gemini-helium/00344.json) · Helium, [00345](../gemini-helium/00345.json) · Helium
+- **Л. С. С. Р.** (3): [00049](00049.json) · Hydrogen, [00051](00051.json) · Hydrogen, [00053](00053.json) · Hydrogen
 - **Ameryka** (2): [00020](00020.json) · Hydrogen, [00032](00032.json) · Hydrogen
 - **Clearfield, Pa** (2): [00037](00037.json) · Hydrogen, [00041](00041.json) · Hydrogen
 - **Dębicy** (2): [00024](00024.json) · Hydrogen, [00026](00026.json) · Hydrogen
 - **G.G. Polen** (2): [00009](00009.json) · Hydrogen, [00011](00011.json) · Hydrogen
 - **L.T.S.R.** (2): [00019](00019.json) · Hydrogen, [00035](00035.json) · Hydrogen
+- **Litau** (2): [00031](00031.json) · Hydrogen, [00045](00045.json) · Hydrogen
+- **Palestine** (2): [00351](../gemini-helium/00351.json) · Helium, [00354](../gemini-helium/00354.json) · Helium
 - **Palestyny** (2): [00016](00016.json) · Hydrogen, [00034](00034.json) · Hydrogen
 - **Ramigalos. 48** (2): [00009](00009.json) · Hydrogen, [00029](00029.json) · Hydrogen
 - **Szeptyckiego 10/8** (2): [00005](00005.json) · Hydrogen, [00027](00027.json) · Hydrogen
 - **Tuchowska N. 28** (2): [00021](00021.json) · Hydrogen, [00029](00029.json) · Hydrogen
 - **U.S. America** (2): [00037](00037.json) · Hydrogen, [00041](00041.json) · Hydrogen
-- **Vilniaus** (2): [00343](../gemini-helium/00343.json) · Helium, [00344](../gemini-helium/00344.json) · Helium
 - **Zamkowa 2** (2): [00009](00009.json) · Hydrogen, [00011](00011.json) · Hydrogen
+- **Паневежис** (2): [00053](00053.json) · Hydrogen, [00342](../gemini-helium/00342.json) · Helium
+- **בירא-בידזשאן** (2): [00051](00051.json) · Hydrogen, [00056](00056.json) · Hydrogen
+- **מאסקווע** (2): [00050](00050.json) · Hydrogen, [00058](00058.json) · Hydrogen
 - **1001 Daisy Street, Clearfield, Pa. U.S.A.** (1): [00039](00039.json) · Hydrogen
+- **6. SHCHUNATH - MACCABI** (1): [00361](../gemini-helium/00361.json) · Helium
+- **Abbassia** (1): [00351](../gemini-helium/00351.json) · Helium
 - **America** (1): [00038](00038.json) · Hydrogen
 - **Ameryki** (1): [00018](00018.json) · Hydrogen
+- **Ankara** (1): [00342](../gemini-helium/00342.json) · Helium
+- **Beirut** (1): [00351](../gemini-helium/00351.json) · Helium
 - **Białokrynica** (1): [00005](00005.json) · Hydrogen
+- **Biro-Bidžan** (1): [00051](00051.json) · Hydrogen
+- **Channel Islands** (1): [00362](../gemini-helium/00362.json) · Helium
+- **Cyprus** (1): [00351](../gemini-helium/00351.json) · Helium
+- **Egypt** (1): [00351](../gemini-helium/00351.json) · Helium
+- **Guernsey** (1): [00362](../gemini-helium/00362.json) · Helium
+- **ITALY** (1): [00359](../gemini-helium/00359.json) · Helium
+- **Isle of Man** (1): [00362](../gemini-helium/00362.json) · Helium
+- **Jersey** (1): [00362](../gemini-helium/00362.json) · Helium
+- **Jerusalem** (1): [00351](../gemini-helium/00351.json) · Helium
+- **KOVNO** (1): [00354](../gemini-helium/00354.json) · Helium
+- **Kasr-el-Nil, Cairo** (1): [00351](../gemini-helium/00351.json) · Helium
 - **Kaunas** (1): [00343](../gemini-helium/00343.json) · Helium
+- **Kaune** (1): [00349](../gemini-helium/00349.json) · Helium
+- **Kauno** (1): [00058](00058.json) · Hydrogen
 - **Kijowska 9-ve 4/37** (1): [00007](00007.json) · Hydrogen
 - **Kijowska g-ve 4/37** (1): [00021](00021.json) · Hydrogen
+- **Kovno g-vė** (1): [00342](../gemini-helium/00342.json) · Helium
 - **Kraków** (1): [00004](00004.json) · Hydrogen
 - **Kranto-g-ve 13** (1): [00023](00023.json) · Hydrogen
 - **Kranto-gatve 13** (1): [00037](00037.json) · Hydrogen
@@ -204,37 +273,64 @@
 - **L.T.S.R. Lietuva** (1): [00009](00009.json) · Hydrogen
 - **LIETUVA** (1): [00011](00011.json) · Hydrogen
 - **LIETUVOS** (1): [00339](../gemini-helium/00339.json) · Helium
+- **Lebanon** (1): [00351](../gemini-helium/00351.json) · Helium
 - **Leśna** (1): [00020](00020.json) · Hydrogen
-- **Litau** (1): [00031](00031.json) · Hydrogen
+- **Lietuvos** (1): [00348](../gemini-helium/00348.json) · Helium
 - **Littau** (1): [00025](00025.json) · Hydrogen
 - **Lituanie** (1): [00041](00041.json) · Hydrogen
 - **Lituanien L.S.S.R.** (1): [00039](00039.json) · Hydrogen
 - **Litueva** (1): [00037](00037.json) · Hydrogen
 - **Lituwa** (1): [00037](00037.json) · Hydrogen
 - **Litva** (1): [00043](00043.json) · Hydrogen
+- **MERSINA** (1): [00342](../gemini-helium/00342.json) · Helium
+- **Minsk** (1): [00047](00047.json) · Hydrogen
+- **Mińsk** (1): [00048](00048.json) · Hydrogen
+- **Moscow** (1): [00342](../gemini-helium/00342.json) · Helium
+- **Moskova** (1): [00342](../gemini-helium/00342.json) · Helium
+- **Moskwie** (1): [00048](00048.json) · Hydrogen
+- **NATANIA** (1): [00352](../gemini-helium/00352.json) · Helium
 - **NATANYA AREA** (1): [00350](../gemini-helium/00350.json) · Helium
+- **Nepriklausomybės a. 4a** (1): [00349](../gemini-helium/00349.json) · Helium
 - **New Jork** (1): [00038](00038.json) · Hydrogen
+- **Odesy** (1): [00048](00048.json) · Hydrogen
 - **Osten** (1): [00043](00043.json) · Hydrogen
 - **Ołomuńca** (1): [00014](00014.json) · Hydrogen
 - **PANEVĖŽYS** (1): [00013](00013.json) · Hydrogen
+- **Panavažys** (1): [00049](00049.json) · Hydrogen
 - **Panemižys** (1): [00037](00037.json) · Hydrogen
 - **Paneverys** (1): [00011](00011.json) · Hydrogen
 - **Panevezys** (1): [00019](00019.json) · Hydrogen
+- **Panevėžio** (1): [00345](../gemini-helium/00345.json) · Helium
 - **Panevėžio m.** (1): [00341](../gemini-helium/00341.json) · Helium
+- **Polymedia** (1): [00351](../gemini-helium/00351.json) · Helium
 - **Ponewezys** (1): [00041](00041.json) · Hydrogen
+- **Poniewieżys** (1): [00045](00045.json) · Hydrogen
+- **QUASASSIN** (1): [00351](../gemini-helium/00351.json) · Helium
+- **RECHOVOTH** (1): [00351](../gemini-helium/00351.json) · Helium
 - **Ramigalos - g-ve 48** (1): [00013](00013.json) · Hydrogen
 - **Ramigosos 48** (1): [00011](00011.json) · Hydrogen
+- **Ramygalos 48** (1): [00053](00053.json) · Hydrogen
 - **Ramygalos g-vė 48** (1): [00339](../gemini-helium/00339.json) · Helium
+- **Ramygalos g. 48** (1): [00354](../gemini-helium/00354.json) · Helium
+- **Ramygolos 48** (1): [00342](../gemini-helium/00342.json) · Helium
 - **Ramygolos g-ve 48** (1): [00017](00017.json) · Hydrogen
+- **Remygalos 48** (1): [00049](00049.json) · Hydrogen
+- **SARAFAND** (1): [00357](../gemini-helium/00357.json) · Helium
+- **Sarafand** (1): [00351](../gemini-helium/00351.json) · Helium
+- **Scotland** (1): [00362](../gemini-helium/00362.json) · Helium
+- **Syria** (1): [00351](../gemini-helium/00351.json) · Helium
 - **Szopena 17/3** (1): [00035](00035.json) · Hydrogen
+- **TEL-AVIV** (1): [00361](../gemini-helium/00361.json) · Helium
 - **Targowa 10** (1): [00004](00004.json) · Hydrogen
 - **Tarnow Ost** (1): [00007](00007.json) · Hydrogen
 - **Tarnowa** (1): [00013](00013.json) · Hydrogen
 - **Tarnowie** (1): [00012](00012.json) · Hydrogen
+- **Tarnów Osten** (1): [00045](00045.json) · Hydrogen
 - **Tarnów, Osten** (1): [00005](00005.json) · Hydrogen
 - **Tavnovo m.** (1): [00341](../gemini-helium/00341.json) · Helium
 - **Tuchowska 28** (1): [00033](00033.json) · Hydrogen
 - **Tuchowska strasse 28** (1): [00027](00027.json) · Hydrogen
+- **Türkiye** (1): [00342](../gemini-helium/00342.json) · Helium
 - **VILNIUS** (1): [00013](00013.json) · Hydrogen
 - **Vilinus** (1): [00027](00027.json) · Hydrogen
 - **Vilnus** (1): [00043](00043.json) · Hydrogen
@@ -246,6 +342,7 @@
 - **[grabürki?]** (1): [00028](00028.json) · Hydrogen
 - **pabėg. bendrab.** (1): [00346](../gemini-helium/00346.json) · Helium
 - **ul. M. Focha 37** (1): [00043](00043.json) · Hydrogen
+- **ul. M. Focha 37/2** (1): [00045](00045.json) · Hydrogen
 - **ul. Pilz. Brama 3** (1): [00017](00017.json) · Hydrogen
 - **ul. Ramigalas g-ve 48** (1): [00015](00015.json) · Hydrogen
 - **ul. Ramigolos g-v 48** (1): [00019](00019.json) · Hydrogen
@@ -253,13 +350,24 @@
 - **ul. Wekslarska L. 4** (1): [00019](00019.json) · Hydrogen
 - **ul. Zamkowa 2** (1): [00005](00005.json) · Hydrogen
 - **ul. Zamkowa 3** (1): [00007](00007.json) · Hydrogen
+- **İSTANBUL** (1): [00342](../gemini-helium/00342.json) · Helium
 - **Łomienico** (1): [00006](00006.json) · Hydrogen
 - **Łomża** (1): [00020](00020.json) · Hydrogen
+- **Л.С.С.Р.** (1): [00047](00047.json) · Hydrogen
+- **Литва** (1): [00053](00053.json) · Hydrogen
+- **ПАНЕВЕЖИС** (1): [00051](00051.json) · Hydrogen
 - **אוגנדה** (1): [00336](../gemini-helium/00336.json) · Helium
+- **ביראבידזשאן** (1): [00054](00054.json) · Hydrogen
 - **בית מוברמן** (1): [00002](00002.json) · Hydrogen
 - **גבע** (1): [00002](00002.json) · Hydrogen
 - **ווילס** (1): [00335](../gemini-helium/00335.json) · Helium
+- **וולאדי** (1): [00054](00054.json) · Hydrogen
+- **וולאדיוואסטאק** (1): [00050](00050.json) · Hydrogen
+- **וולאדעוואסטאק** (1): [00050](00050.json) · Hydrogen
+- **נויארק** (1): [00052](00052.json) · Hydrogen
+- **ניאו-ברעטאן** (1): [00052](00052.json) · Hydrogen
 - **נתניה** (1): [00002](00002.json) · Hydrogen
+- **סאוויעטסק** (1): [00054](00054.json) · Hydrogen
 - **קאוונע** (1): [00014](00014.json) · Hydrogen
 - **קורקוב** (1): [00003](00003.json) · Hydrogen
 

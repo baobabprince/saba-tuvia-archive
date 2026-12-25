@@ -1,0 +1,31 @@
+{
+  "file": "00047.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00047.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 572,
+    "thought_tokens": 1153,
+    "total_tokens": 3093
+  },
+  "result": {
+    "language": "Russian",
+    "transcription": "ПОЧТОВАЯ КАРТОЧКА\nдля ответа\nCARTE POSTALE\nréponse\n\nКуда Panevėžys Л.С.С.Р.\nНаименование места, где находится почта, и области или края, а для станций—наименование железной дороги.\nRamigalos 48.\nРайон, село или деревня.\nУлица, № дома и квартиры.\n\nКому Tobiasz Hutner.\nПодробное наименование адресата.\n\nАдрес отправителя / Adresse de l'expéditeur\nA. [Szpigielman?]\nMinsk.",
+    "translation_he": "גלוית דואר\nלתשובה\nCARTE POSTALE\nréponse\n\nאל: פוניבז' (Panevėžys), הרפובליקה הסובייטית הסוציאליסטית הליטאית (Л.С.С.Р.)\nשם המקום שבו נמצא הדואר, והמחוז או החבל, ולתחנות — שם מסילת הברזל.\nרמיגלוס (Ramigalos) 48.\nנפה, כפר או יישוב.\nרחוב, מספר בית ודירה.\n\nלכבוד: טוביאש הוטנר (Tobiasz Hutner).\nשם מפורט של הנמען.\n\nכתובת השולח / Adresse de l'expéditeur\nא. [שפיגלמן?]\nמינסק.",
+    "people": [
+      "Tobiasz Hutner",
+      "A. [Szpigielman?]"
+    ],
+    "places": [
+      "Panevėžys",
+      "Л.С.С.Р.",
+      "Ramigalos 48",
+      "Minsk"
+    ],
+    "dates": [
+      "15.04.41"
+    ],
+    "notes": "Soviet reply postcard (ПОЧТОВАЯ КАРТОЧКА для ответа / CARTE POSTALE réponse) with a 10-kopek stamp (ПОЧТА СССР). Two postmarks: one from Minsk (МИНСК) over the stamp, and one from Panevėžys (ЛИТ. ССР. ПАНЕ...) dated 15.04.41. Printed text in Russian and French; handwritten addresses in Latin script and Cyrillic."
+  }
+}

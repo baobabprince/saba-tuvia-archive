@@ -1,0 +1,30 @@
+{
+  "file": "00049.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00049.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 304,
+    "thought_tokens": 500,
+    "total_tokens": 2172
+  },
+  "result": {
+    "language": "Russian",
+    "transcription": "ПОЧТОВАЯ КАРТОЧКА\nCARTE POSTALE\nКуда Л. С. С. Р. Panavažys\nRemygalos 48\nКому From Mejer\nАдрес отправителя / Adresse de l'expéditeur\nWischa Chaim",
+    "translation_he": "גלוית דואר\nCARTE POSTALE\nלאן: ליטא הסובייטית (ל.ס.ס.ר.) פוניבז'\nרמיגלוס 48\nלכבוד: מאת מאיר\nכתובת השולח\nווישא חיים",
+    "people": [
+      "Mejer",
+      "Wischa Chaim"
+    ],
+    "places": [
+      "Л. С. С. Р.",
+      "Panavažys",
+      "Remygalos 48"
+    ],
+    "dates": [
+      "14. 4. 41"
+    ],
+    "notes": "Soviet postcard with printed Russian and French headers, 20 kopek USSR stamp, and circular postmarks (one reading PANEVĖŽYS, 14.4.41). Handwritten address in pencil using Cyrillic and Latin scripts."
+  }
+}

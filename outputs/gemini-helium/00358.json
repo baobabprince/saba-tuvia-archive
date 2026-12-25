@@ -1,0 +1,25 @@
+{
+  "file": "00358.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00358.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 504,
+    "thought_tokens": 318,
+    "total_tokens": 2190
+  },
+  "result": {
+    "language": "English",
+    "transcription": "4\nPARTICULARS OF TRAINING.\nCourses and Schools. Specialist Qualifications. Showing result. | Date. | Initials of Officer.\nPassed Gas Chamber | 24.2.43 | [לא קריא]\n\" \" | 2.6.43 | [לא קריא]\nExperienced D.M | 25-5-44 | [לא קריא]\n\n5\nRECORD OF EMPLOYMENT AS AN ARMY TRADESMAN.\n(For men in receipt of tradesmen's rates of pay only.)\nTrade. | Group. | Class. | Remarks, e.g., On enlistment; Re-classified; Re-mustered, etc. | Date. | Initials of Officer.",
+    "translation_he": "4\nפרטי הכשרה.\nקורסים ובתי ספר. כישורים מיוחדים. הצגת תוצאה. | תאריך. | ראשי תיבות של קצין.\nעבר תא גזים | 24.2.43 | [לא קריא]\n\" \" | 2.6.43 | [לא קריא]\nD.M מנוסה | 25-5-44 | [לא קריא]\n\n5\nרישום העסקה כבעל מקצוע בצבא.\n(לחיילים המקבלים שכר של בעלי מקצוע בלבד.)\nמקצוע. | קבוצה. | דרגה. | הערות, למשל, בעת הגיוס; סווג מחדש; הוצב מחדש וכו'. | תאריך. | ראשי תיבות של קצין.",
+    "people": [],
+    "places": [],
+    "dates": [
+      "24.2.43",
+      "2.6.43",
+      "25-5-44"
+    ],
+    "notes": "Printed military booklet (pages 4–5) with handwritten ink entries and officer initials on page 4; page 5 is blank. Top-left corner of page 4 is torn, and top-right corner of page 5 is folded."
+  }
+}

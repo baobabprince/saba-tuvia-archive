@@ -1,0 +1,21 @@
+{
+  "file": "00355.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00355.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 155,
+    "thought_tokens": 114,
+    "total_tokens": 1637
+  },
+  "result": {
+    "language": "English",
+    "transcription": "ARMY BOOK [לא קריא]\n\nSOLDIER'S SERVICE\nAND\nPAY BOOK.",
+    "translation_he": "פנקס צבא [לא קריא]\n\nפנקס שירות\nותשלום של חייל.",
+    "people": [],
+    "places": [],
+    "dates": [],
+    "notes": "Printed brown cover of a military booklet. The top right corner is torn off, obscuring the rest of the first line (likely the Army Book number) and exposing folded inner pages. Visible wear along the spine and edges, with a metal staple near the bottom left."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "file": "00359.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00359.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 390,
+    "thought_tokens": 327,
+    "total_tokens": 2085
+  },
+  "result": {
+    "language": "English",
+    "transcription": "RECORD OF SPECIALIST EMPLOYMENT WHILST SERVING.*\nPeriod.\nFrom | To | Nature of Employment. | Remarks and Initia[ls]\nof Officer.\nAWARDED ITALY STAR AND 1939–45 | [לא קריא]\nSTAR, REF. Pt. II. O. 98 dd 26. Nov. 45.\n6\n7\n* To include (1) as Skilled Tradesman, (2) as Specialist,\ne.g., Signaller or M. Gunner.",
+    "translation_he": "רישום תעסוקה מקצועית במהלך השירות.*\nתקופה.\nמ- | עד | מהות התעסוקה. | הערות וראשי תיבות\nשל קצין.\nהוענק כוכב איטליה וכוכב 1939–45, | [לא קריא]\nאסמכתא חלק II. פקודה 98 מתאריך 26 בנובמבר 45.\n6\n7\n* לכלול (1) כבעל מלאכה מיומן, (2) כמומחה,\nלמשל, אותת או מקלען.",
+    "people": [],
+    "places": [
+      "ITALY"
+    ],
+    "dates": [
+      "1939–45",
+      "26. Nov. 45."
+    ],
+    "notes": "Printed booklet pages 6 and 7 with one handwritten entry in dark ink and an officer's initials. Top right corner of page 6 is torn off diagonally, partially cutting off the word 'Initials'."
+  }
+}

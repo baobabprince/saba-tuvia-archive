@@ -1,0 +1,31 @@
+{
+  "file": "00354.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00354.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 458,
+    "thought_tokens": 237,
+    "total_tokens": 2063
+  },
+  "result": {
+    "language": "English",
+    "transcription": "BRITISH CONSULATE\nKOVNO\n\n[1?]9th August 1940\n\nSir,\n\nI have to inform you\nthat I have been authorized to grant\nyou a visa for Palestine valid\nfor admission not later than October\n5th 1940.\n\nI am,\nSir,\nYours faithfully\n\n[לא קריא]\nH.B.M. Consul\n\nMr. Hutner Tobias\nPanevėžys, Ramygalos g. 48",
+    "translation_he": "הקונסוליה הבריטית\nקובנה\n\n[1?]9 באוגוסט 1940\n\nאדוני,\n\nהנני מתכבד להודיעך\nכי הוסמכתי להעניק\nלך אשרת כניסה לארץ ישראל התקפה\nלכניסה לא יאוחר מה-5 באוקטובר\n1940.\n\nהנני,\nאדוני,\nשלך בנאמנות\n\n[לא קריא]\nקונסול הוד מלכותו הבריטי\n\nמר הוטנר טוביאס\nפוניבז', רח' רמיגלוס 48",
+    "people": [
+      "Mr. Hutner Tobias"
+    ],
+    "places": [
+      "KOVNO",
+      "Palestine",
+      "Panevėžys",
+      "Ramygalos g. 48"
+    ],
+    "dates": [
+      "[1?]9th August 1940",
+      "October 5th 1940"
+    ],
+    "notes": "Typewritten document with a handwritten signature above 'H.B.M. Consul'. The paper is folded horizontally and vertically with minor staining and faded ink."
+  }
+}

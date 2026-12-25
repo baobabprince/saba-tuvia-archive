@@ -1,0 +1,47 @@
+{
+  "file": "00342.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00342.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 1638,
+    "thought_tokens": 1059,
+    "total_tokens": 4065
+  },
+  "result": {
+    "language": "Multilingual (Lithuanian, Russian, English, Turkish, Hebrew)",
+    "transcription": "Įregistruota\nPanevėžio miest.\nKovno g-vė\nNr. 13 Bt. Nr. —\n1940 m. III mėn. [11?] d.\nĮregistravo (parašas) [לא קריא]\n\nPANEVĖŽIO MIESTO\nAdresų Biure\nUŽREGISTRUOTAS\nRamygolos 48\n1940 m. [XI?] m. 22 d.\nVedėjas [לא קריא]\n\nUžregistruota\nPanevėžio Miesto Policijoje\n1940 kov. [19?] d.\n\nЗарегистрирован 13 января 1941 г.\nЗа получением документов явиться\nВ 15-и дневный срок.\nНач. паспортного стола\n[לא קריא] РКМ гор. Паневежис\n\nVisa for PALESTINE\nDate 26-4-41 No. 7580\nGranted at Moscow\nSignature John S. Grant\nAuthority: Ankara telegram\nNo 135 of 19th November, 1940\n\n[Va]lidity of visa for Palestine\n[ex]tended until 30/6/41.\nBRITISH CONSULATE\n11 JUN 41\nMERSINA\nİSTANBUL\nEMNİYET. Ş. 5 - MÜD.\n15 Mayıs 1941\n\nTRANZIT\nVİZE N° 5722-2879\nLeh Tebeasından [לא קריא]\nMoskovadan İstanbul tarikile [Filistin?]\ngitmek üzere görülmüştür.\nMoskova 3.5.941\nİşbu Vize Türkiye hudutlarına girmek için\n3.7.941 tarihine kadar muteberdir\nH.4.202.\nMoskova Büyük Elçiliği\nKonsolosluk Şubesi Müd.\nHariciye\nVekâletinin\n21.3.941 tarihli\nemri üzerine\nHarcı Alınmıştır\n\nWar refugee\nGOVERNMENT of PALESTINE\nDEPARTMENT of MIGRATION\nAdmitted for temporary residence not\nexceeding [לא קריא] months or for as long as\nthis passport is valid, whichever period is\nshorter, on condition that no paid employment\nis sought or accepted.\n10.4.43 [לא קריא]\nInspector of Migration\n\n[לא קריא]",
+    "translation_he": "נרשם\nבעיר פוניבז'\nרחוב קובנו\nמס' 13 דירה מס' —\n1940 חודש III יום [11?]\nרשם (חתימה) [לא קריא]\n\nמשרד הכתובות של\nעיריית פוניבז'\nנרשם\nרמיגולוס 48\n1940 חודש [XI?] יום 22\nמנהל [לא קריא]\n\nנרשם\nבמשטרת העיר פוניבז'\n1940 מרץ יום [19?]\n\nנרשם 13 בינואר 1941\nלהתייצב לקבלת מסמכים\nתוך 15 יום.\nראש מחלקת הדרכונים\n[לא קריא] משטרת העיר פוניבז'\n\nאשרה לפלשתינה (א\"י)\nתאריך 26-4-41 מס' 7580\nניתנה במוסקבה\nחתימה ג'ון ס. גרנט\nסמכות: מברק אנקרה\nמס' 135 מיום 19 בנובמבר 1940\n\nתוקף האשרה לפלשתינה (א\"י)\nהוארך עד 30/6/41.\nהקונסוליה הבריטית\n11 ביוני 41\nמרסינה\nאיסטנבול\nאגף הביטחון. ש. 5\n15 במאי 1941\n\nמעבר (טרנזיט)\nאשרה מס' 5722-2879\nמאזרחי פולין [לא קריא]\nנראתה לשם נסיעה ממוסקבה דרך איסטנבול ל[פלשתינה?]\nמוסקבה 3.5.1941\nאשרה זו תקפה לכניסה לגבולות טורקיה\nעד תאריך 3.7.1941\nH.4.202.\nשגרירות טורקיה במוסקבה\nמנהל המחלקה הקונסולרית\nעל פי פקודת\nמשרד החוץ\nמיום 21.3.1941\nהאגרה שולמה\n\nפליט מלחמה\nממשלת פלשתינה (א\"י)\nמחלקת ההגירה\nאושרה שהייה זמנית שלא תעלה על [לא קריא] חודשים או כל עוד דרכון זה תקף, לפי התקופה הקצרה מביניהן, בתנאי שלא תבוקש או תתקבל עבודה בשכר.\n10.4.43 [לא קריא]\nמפקח ההגירה\n\n[לא קריא]",
+    "people": [
+      "John S. Grant"
+    ],
+    "places": [
+      "Panevėžys",
+      "Kovno g-vė",
+      "Ramygolos 48",
+      "Паневежис",
+      "PALESTINE",
+      "Moscow",
+      "Ankara",
+      "MERSINA",
+      "İSTANBUL",
+      "Türkiye",
+      "Moskova"
+    ],
+    "dates": [
+      "1940",
+      "13 января 1941 г.",
+      "26-4-41",
+      "19th November, 1940",
+      "30/6/41",
+      "11 JUN 41",
+      "15 Mayıs 1941",
+      "3.5.941",
+      "3.7.941",
+      "21.3.941",
+      "10.4.43"
+    ],
+    "notes": "Multi-page passport spread taped together in a cross shape with fabric tape. Contains Lithuanian and Turkish revenue stamps, multiple overlapping consular, police, and immigration stamps, handwritten notes in ink and red ink, and very faint pencil writing in Hebrew on the bottom right corner."
+  }
+}

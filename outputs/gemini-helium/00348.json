@@ -1,0 +1,23 @@
+{
+  "file": "00348.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00348.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 995,
+    "thought_tokens": 578,
+    "total_tokens": 2941
+  },
+  "result": {
+    "language": "Lithuanian",
+    "transcription": "XIII. PASTABOS\n\n32\n\nŽINOTINA:\n\n1. Knygutė galioja su karo atbėgėlio liudijimu.\n2. Knygutėje įrašus rašo karo atbėgėlius šelpianti Lietuvos Raudonojo Kryžiaus įstaiga.\n3. Knygutėn įrašoma kiekviena bet kuria forma karo atbėgėliui arba jo šeimai teikiama pašalpa.\n4. Atbėgėlius šelpianti L. R. K. įstaiga teikiamą pašalpą įrašo ir knygutės dublikatan.\n5. Knygutės dublikatą veda atskirai kiekviena, pagal knygutę šelpiant, L. R. K. įstaiga.\n6. Knygutės savininkas, pakeitęs gyvenamąją vietą, norėdamas naudotis pašalpa kitoje L. R. K. atbėgėliams šelpti įstaigoje, turi įregistruoti knygutę šioje įstaigoje.\n7. Knygutei dingus, jos savininkas tą turi raštu pareikšti L. R. K. atbėgėliams šelpti įstaigai, kurioje knygutė buvo paskiausiai registruota.\n8. Sugadinta ar pilnai prirašyta knygutė atiduodama L. R. K. atbėgėliams šelpti įstaigai, kurioje knygutė paskiausiai registruota.\n9. Knygutei dingus, ją sugadinus ar pilnai prirašius, išduodama kita knygutė, ir tas įrašoma naujoje knygutėje ir jos dublikate.\n10. Išdavus knygutę, atitinkamai pažymima karo atbėgėlio liudijime.",
+    "translation_he": "XIII. הערות\n\n32\n\nלידיעה:\n\n1. הפנקס תקף בצירוף תעודת פליט מלחמה.\n2. את הרישומים בפנקס מבצעת לשכת הצלב האדום הליטאי התומכת בפליטי מלחמה.\n3. בפנקס נרשמת כל קצבה הניתנת בכל צורה שהיא לפליט מלחמה או למשפחתו.\n4. לשכת ה-L. R. K. (הצלב האדום הליטאי) התומכת בפליטים רושמת את הקצבה הניתנת גם בהעתק הפנקס.\n5. כל לשכת L. R. K. התומכת על פי הפנקס מנהלת את העתק הפנקס בנפרד.\n6. בעל הפנקס ששינה את מקום מגוריו ורוצה ליהנות מקצבה בלשכה אחרת של L. R. K. לתמיכה בפליטים, חייב לרשום את הפנקס בלשכה זו.\n7. במקרה של אובדן הפנקס, על בעליו להודיע על כך בכתב ללשכת ה-L. R. K. לתמיכה בפליטים שבה נרשם הפנקס לאחרונה.\n8. פנקס שניזוק או התמלא כולו נמסר ללשכת ה-L. R. K. לתמיכה בפליטים שבה נרשם הפנקס לאחרונה.\n9. במקרה של אובדן הפנקס, פגיעה בו או מילויו המלא, מונפק פנקס אחר, והדבר נרשם בפנקס החדש ובהעתקו.\n10. עם הנפקת הפנקס, מצוין הדבר בהתאם בתעודת פליט המלחמה.",
+    "people": [],
+    "places": [
+      "Lietuvos"
+    ],
+    "dates": [],
+    "notes": "Printed text inside the back of a Lithuanian Red Cross (L. R. K.) war refugee aid booklet. Left page is numbered 32 and blank below the heading. Paper is aged/yellowed with minor wear along the edges and binding."
+  }
+}

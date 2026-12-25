@@ -1,0 +1,27 @@
+{
+  "file": "00056.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00056.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 454,
+    "thought_tokens": 615,
+    "total_tokens": 2437
+  },
+  "result": {
+    "language": "Yiddish",
+    "transcription": "בירא-בידזשאן 3/VI 41\nליבע חברה.\nיעצט פארן מיר אדורכ בירא-\nבידזשאן עס איז א שיינע שטאט\nעס מאכט מיך [לא קריא]\nאיז געשריבן אין יידיש די שילדן\nא. א. וו. איך בין זייער צופרידן\nאז איך פיל זיך זייער גוט די\nבאציאונג צווישן אונדז איז\nאויסערגעוויינלעך פאר אלעמען\nדאס הייסט [לא קריא]\nמער אינטערעסאנט איז\nגעזונד און פריילעך.\nאייער חבר, חיים",
+    "translation_he": "בירוביג'אן 3/VI 41\nחברה יקרה.\nעכשיו אנו עוברים דרך בירו-\nביג'אן, זו עיר יפה.\nזה עושה אותי [לא קריא]\nכתובים ביידיש השלטים\nוכו'. אני מאוד מרוצה\nשאני מרגיש טוב מאוד, ה-\nיחס בינינו הוא\nיוצא מן הכלל עבור כולם.\nזאת אומרת [לא קריא]\nיותר מעניין הוא\nבריא ושמח.\nחברך, חיים",
+    "people": [
+      "חיים"
+    ],
+    "places": [
+      "בירא-בידזשאן"
+    ],
+    "dates": [
+      "3/VI 41"
+    ],
+    "notes": "Handwritten in pencil on a small card/postcard. Faint round postmark/stamp over the lower middle section, making a few words difficult to read."
+  }
+}

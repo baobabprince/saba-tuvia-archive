@@ -1,0 +1,26 @@
+{
+  "file": "00345.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00345.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 434,
+    "thought_tokens": 321,
+    "total_tokens": 2123
+  },
+  "result": {
+    "language": "Lithuanian",
+    "transcription": "II. L. R. K. ATBĖGĖLIAMS ŠELPTI ĮSTAIGŲ\nPAŽYMĖJIMAI:\nNemok. gelž. bilietas iš Vilniaus iki Panevėžio\n1940. III. 13 d.\n[לא קריא]\n\n[חותמת]:\nLietuvos Raudonasis Kryžius\nVilniaus Skyrius\n\n2\n\n---\n\nII. L. R. K. atbėgėliams šelpti įstaigų pažymėjimai:\n\n3",
+    "translation_he": "II. אישורים של מוסדות הצלב האדום הליטאי (L. R. K.) לסיוע לפליטים:\nכרטיס רכבת חינם מווילנה לפוניבז'\n13 במרץ 1940\n[לא קריא]\n\n[חותמת]:\nהצלב האדום הליטאי\nסניף וילנה\n\n2\n\n---\n\nII. אישורים של מוסדות הצלב האדום הליטאי (L. R. K.) לסיוע לפליטים:\n\n3",
+    "people": [],
+    "places": [
+      "Vilniaus",
+      "Panevėžio"
+    ],
+    "dates": [
+      "1940. III. 13 d."
+    ],
+    "notes": "Open booklet (pages 2 and 3) with printed headers. Page 2 contains a handwritten note in black ink, a faint signature in pencil/grey ink, and a red circular stamp of the Lithuanian Red Cross (Vilnius branch) with a red cross in the center. Page 3 is blank except for the printed header and page number."
+  }
+}

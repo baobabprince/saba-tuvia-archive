@@ -1,0 +1,33 @@
+{
+  "file": "00045.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00045.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 561,
+    "thought_tokens": 492,
+    "total_tokens": 2421
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "ABSENDER\nWeg Szymon\nTarnów Osten\nul. M. Focha 37/2.\n\njej długo nie widziałem.\nOstatnio częściej się widzę\nz Luśką i Goldą. Napisz coś\ndo Luśki ale nie wspominaj\no mnie że ja Tobie pisał.\nNa tym kończę i pozdrawiam\nCię serdecznie Szymek.\nOsobne pozdrowienie dla Twoich\n\nPOSTKARTE\nzur Beförderung zugelassen\n\nSonia Hüttner\nRamigalos 48\nPoniewieżys\nLitau.",
+    "translation_he": "השולח\nווג שימון\nטרנוב אוסטן\nרחוב מ. פוכה 37/2.\n\nלא ראיתי אותה זמן רב.\nלאחרונה אני נפגש לעיתים קרובות יותר\nעם לושקה וגולדה. כתבי משהו\nללושקה אבל אל תזכירי\nאותי, שאני כתבתי לך.\nבזאת אני מסיים ודורש\nבשלומך בלבביות, שימק.\nדרישת שלום נפרדת לבני ביתך\n\nגלויה\nאושר למשלוח\n\nסוניה היטנר\nרמיגאלוס 48\nפוניבז'\nליטא.",
+    "people": [
+      "Weg Szymon",
+      "Luśka",
+      "Golda",
+      "Szymek",
+      "Sonia Hüttner"
+    ],
+    "places": [
+      "Tarnów Osten",
+      "ul. M. Focha 37/2",
+      "Ramigalos 48",
+      "Poniewieżys",
+      "Litau"
+    ],
+    "dates": [],
+    "notes": "Handwritten postcard in Polish with printed German headers ('ABSENDER', 'POSTKARTE'). Features a 30-groszy Generalgouvernement postage stamp postmarked 'TARNÓW 2', a red censor/approval stamp ('zur Beförderung zugelassen'), a faint blue circular stamp over the text, and several archival pencil markings ('08', '251', '47', 'L4')."
+  }
+}

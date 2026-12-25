@@ -1,0 +1,24 @@
+{
+  "file": "00349.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00349.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 339,
+    "thought_tokens": 338,
+    "total_tokens": 2045
+  },
+  "result": {
+    "language": "Lithuanian",
+    "transcription": "[לא קריא]\n[לא קריא] 28\n[לא קריא]\n20\n[Bogin?]\n[לא קריא]\n[לא קריא]\n[לא קריא]\n„VILNIAUS“ sp. Kaune, Nepriklausomybės a. 4a. Tel. 2 07 26.\n[לא קריא]",
+    "translation_he": "[לא קריא]\n[לא קריא] 28\n[לא קריא]\n20\n[בוגין?]\n[לא קריא]\n[לא קריא]\n[לא קריא]\nדפוס \"וילניאוס\" בקובנה, כיכר העצמאות 4a. טלפון 2 07 26.\n[לא קריא]",
+    "people": [],
+    "places": [
+      "Kaune",
+      "Nepriklausomybės a. 4a"
+    ],
+    "dates": [],
+    "notes": "גב של כרטיס/תצלום. בחלק העליון הדבקת סרט דביק על גבי כיתוב בעיפרון דהוי. בצד שמאל המספר 20 מוקף בעיגול בדיו כחולה. בחלק התחתון שורת דפוס של בית הדפוס בליטאית."
+  }
+}

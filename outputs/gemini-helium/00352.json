@@ -1,0 +1,29 @@
+{
+  "file": "00352.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00352.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 415,
+    "thought_tokens": 335,
+    "total_tokens": 2118
+  },
+  "result": {
+    "language": "English",
+    "transcription": "6/7 - 19/7\nfor Two weeks\n150 cigaretts\n[לא קריא]\nNo 1[לא קריא]23\n2/3/46\n\nPERSONAL ADDRESS OF INDIVIDUAL\nc/o SPIGELMAN\nNATANIA PALESTINE\n\nIn the event of a change of address within the next\nthree months you must inform the Paymaster and the\nRecords Office whose addresses you will find on the\ninside front cover.",
+    "translation_he": "6/7 - 19/7\nלשבועיים\n150 סיגריות\n[לא קריא]\nמס' 1[לא קריא]23\n2/3/46\n\nכתובתו האישית של הפרט\nאצל שפיגלמן (c/o SPIGELMAN)\nנתניה פלשתינה\n\nבמקרה של שינוי כתובת במהלך\nשלושת החודשים הקרובים עליך להודיע לקצין התשלומים\nולמשרד הרישום שכתובותיהם מופיעות\nבכריכה הפנימית הקדמית.",
+    "people": [
+      "SPIGELMAN"
+    ],
+    "places": [
+      "NATANIA",
+      "PALESTINE"
+    ],
+    "dates": [
+      "6/7 - 19/7",
+      "2/3/46"
+    ],
+    "notes": "Mixed printed text and handwritten entries in ink (left side) and pencil (right side). Faint/illegible ink stamps on the left page and bleed-through from the reverse side."
+  }
+}

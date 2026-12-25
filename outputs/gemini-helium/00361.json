@@ -1,0 +1,29 @@
+{
+  "file": "00361.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00361.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 593,
+    "thought_tokens": 467,
+    "total_tokens": 2428
+  },
+  "result": {
+    "language": "English",
+    "transcription": "10\nNEXT OF KIN\n[לא קריא]y change becoming known is to be duly noted with date of\nE.—No entry in these pages has any legal effect as a WILL (see\nNearest degree of relationship. | Names. | Date.\nWife.\nChildren.\nFather.\nMother.\n* Brothers and Sisters.\nOther Relations (stating relationship)\nFRIEND\nABRAM\nSZPIGELMAN | [18/2/43?]\n* State whether brothers are older or younger.\n\n11\nNOW LIVING.\nsuch change and reported by O.C. Unit to the Officer i/c Records\npages 12 to 14).\nLatest known Address in full.\n6. SHCHUNATH - MACCABI\nTEL-AVIV PALESTINE",
+    "translation_he": "10\nקרוב משפחה מדרגה ראשונה\n[לא קריא] שינוי שיובא לידיעה יש לרשום כדין עם תאריך ה\n[לא קריא] — אין לרישום כלשהו בעמודים אלה כל תוקף משפטי כצוואה (ראה\nדרגת הקרבה הקרובה ביותר. | שמות. | תאריך.\nאישה.\nילדים.\nאב.\nאם.\n* אחים ואחיות.\nקרובים אחרים (יש לציין את הקרבה)\nחבר\nאברם\nשפיגלמן | [18/2/43?]\n* ציין האם האחים מבוגרים או צעירים יותר.\n\n11\nהחי כיום.\nשינוי כזה וידווח על ידי מפקד היחידה לקצין הממונה על הרישומים\nעמודים 12 עד 14).\nכתובת אחרונה ידועה במלואה.\n6. שכונת - מכבי\nתל-אביב פלשתינה",
+    "people": [
+      "ABRAM SZPIGELMAN"
+    ],
+    "places": [
+      "6. SHCHUNATH - MACCABI",
+      "TEL-AVIV",
+      "PALESTINE"
+    ],
+    "dates": [
+      "[18/2/43?]"
+    ],
+    "notes": "Printed military booklet pages (10 and 11) with handwritten pencil entries. The top outer corners of both pages are torn/damaged, and there is rust/staining around the staples in the center binding."
+  }
+}

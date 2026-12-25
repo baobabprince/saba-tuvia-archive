@@ -1,0 +1,31 @@
+{
+  "file": "00051.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00051.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 413,
+    "thought_tokens": 771,
+    "total_tokens": 2552
+  },
+  "result": {
+    "language": "Russian",
+    "transcription": "ПОЧТОВАЯ КАРТОЧКА\nCARTE POSTALE\nКуда Л. С. С. Р.\nПАНЕВЕЖИС (Panevežys)\nul. [?]palos g-ve 48.\nКому C. Joffe С. Иоффе.\nАдрес отправителя\nAdresse de l'expéditeur\nMeder בירא-בידזשאן\nBiro-Bidžan",
+    "translation_he": "גלוית דואר\nCARTE POSTALE\nאל: הרפובליקה הסובייטית הסוציאליסטית הליטאית (ל.ס.ס.ר.)\nפוניבז' (Panevežys)\nרח' [?]palos מס' 48.\nלכבוד: C. Joffe ס. יופה.\nכתובת השולח:\nMeder בירא-בידזשאן\nבירוביג'ן",
+    "people": [
+      "C. Joffe",
+      "С. Иоффе",
+      "Meder"
+    ],
+    "places": [
+      "Л. С. С. Р.",
+      "ПАНЕВЕЖИС",
+      "Panevežys",
+      "בירא-בידזשאן",
+      "Biro-Bidžan"
+    ],
+    "dates": [],
+    "notes": "Printed Soviet postcard (20 kopeks stamp) with faded handwritten green/blue ink in Russian, Latin/Lithuanian, and Yiddish. Contains circular postmarks from Birobidzhan (БИРОБИДЖАН ЕАО-ДВК) and Panevėžys (ПАНЕВЕЖИС ЛИТ. ССР)."
+  }
+}

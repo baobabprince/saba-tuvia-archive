@@ -1,0 +1,30 @@
+{
+  "file": "00357.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00357.JPG",
+  "model": "gemini-helium",
+  "model_version": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 1239,
+    "thought_tokens": 536,
+    "total_tokens": 3143
+  },
+  "result": {
+    "language": "English",
+    "transcription": "2\n[SOLDI]ER'S NAME and DESCRIPTION on ATTESTATION.\n[Nu]mber PAL/38512\n[Surn]ame (in capitals) HÜTTNER\nChristian Names (in full) TOBIAS\nDate of Birth 1.11.1921\nPlace of Birth.\nParish\nIn or near the town of\nIn the county of [לא קריא]\nDISCHARGED\nשוחרר\nسرح من الخدمة\nTrade on Enlistment TAILOR\nNationality of Father at birth\nNationality of Mother at birth\nReligious Denomination JEW\nApproved Society\nMembership No.\nEnlisted at SARAFAND On 13.1.43\nFor the :—\n* Regular Army. * Supplementary Reserve.\n* Territorial Army. * Army Reserve Section D.\nD of E * Strike out those inapplicable.\nFor 1 years with the Colours and years in the Reserve.\nDISCHARGED\nשוחרר\nسرح من الخدمة\nSignature of Soldier טוביה [היטנר?]\nDate 1.1.44.\n\n3\nDESCRIPTION ON ENLISTMENT.\nHeight 5 ft. 5 1/2 ins. Weight 130\nMaximum Chest 36 ins. Complexion fresh\nEyes hazel Hair black\nDistinctive Marks and Minor Defects\nDISCHARGED\nשוחרר\nسرح من الخدمة\nSizes: Boots 9/5 Trousers B D 7/A\nCap 6 7/8 Blouse 7/A\n\nCONDITION ON TRANSFER TO RESERVE.\nFound fit for\nDefects or History of past illness which should be\nenquired into if called up for Service\nDISCHARGED\nשוחרר\nسرح من الخدمة\nDate 19\nInitials of M.O. i/c\nA 2",
+    "translation_he": "2\nשם החייל ותיאורו בעת ההתגייסות.\nמספר PAL/38512\nשם משפחה (באותיות גדולות) HÜTTNER\nשמות פרטיים (במלואם) TOBIAS\nתאריך לידה 1.11.1921\nמקום לידה.\nקהילה/רובע\nבעיר או בסמוך לעיר\nבמחוז [לא קריא]\nשוחרר (אנגלית)\nשוחרר\nשוחרר מהשירות (ערבית)\nמקצוע בעת ההתגייסות חייט\nאזרחות האב בלידה\nאזרחות האם בלידה\nדת יהודי\nאגודה מאושרת\nמספר חבר\nהתגייס בצריפין ב- 13.1.43\nל- :—\n* צבא סדיר. * מילואים משלימים.\n* צבא טריטוריאלי. * מילואי הצבא סעיף D.\nD of E * מחק את המיותר.\nלמשך 1 שנה בשירות פעיל ושנים במילואים.\nשוחרר (אנגלית)\nשוחרר\nשוחרר מהשירות (ערבית)\nחתימת החייל טוביה [היטנר?]\nתאריך 1.1.44.\n\n3\nתיאור בעת ההתגייסות.\nגובה 5 רגל 5 1/2 אינץ'. משקל 130\nהיקף חזה מרבי 36 אינץ'. גוון עור רענן/בריא\nעיניים אגוז שיער שחור\nסימנים מיוחדים ופגמים קלים\nשוחרר (אנגלית)\nשוחרר\nשוחרר מהשירות (ערבית)\nמידות: מגפיים 9/5 מכנסיים B D 7/A\nכובע 6 7/8 חולצה 7/A\n\nמצב בעת העברה למילואים.\nנמצא כשיר ל-\nפגמים או היסטוריה של מחלות עבר שיש\nלברר לגביהן אם ייקרא לשירות\nשוחרר (אנגלית)\nשוחרר\nשוחרר מהשירות (ערבית)\nתאריך 19\nראשי תיבות של קצין הרפואה האחראי\nA 2",
+    "people": [
+      "HÜTTNER TOBIAS",
+      "טוביה [היטנר?]"
+    ],
+    "places": [
+      "SARAFAND"
+    ],
+    "dates": [
+      "1.11.1921",
+      "13.1.43",
+      "1.1.44."
+    ],
+    "notes": "Printed British Army booklet with handwritten entries in ink, purple trilingual rubber stamps ('DISCHARGED' / 'שוחרר' / 'سرح من الخدمة') repeated four times across both pages, Hebrew signature, heavy black ink redaction covering the county of birth, and minor tearing/wear along the top-left corner."
+  }
+}

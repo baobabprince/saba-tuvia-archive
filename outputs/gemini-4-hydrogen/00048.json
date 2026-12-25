@@ -1,0 +1,38 @@
+{
+  "file": "00048.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00048.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 548,
+    "thought_tokens": 698,
+    "total_tokens": 2614
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "Mińsk dnia 25/II 41.\nMoi drodzy!\nPiszę wam z drogi już dojeżdżam\nMińsk. jadę do Odesy. Rano\nbędę w Moskwie gdzie\nwam dalej będę pisał.\nTosia i Lew nie martwcie\nsię wszystko będzie w naj-\nlepszym porządku. Od Julka\nmacie wziąć 50 rubli.\nTrzymajcie się blisko\nSzaloma Wasz Abram\nUkłony dla wszystkich\nznajomych specjalnie dla\n[Chanilu?], Masza G. Itka\ni [Dwosia?] G. i Miszpacha\nSzafi. dla całej [chewry?] [לא קריא]",
+    "translation_he": "מינסק, יום 25/II 41.\nיקיריי!\nאני כותב לכם מהדרך, כבר מתקרב\nלמינסק. אני נוסע לאודסה. בבוקר\nאהיה במוסקבה, משם\nאמשיך לכתוב לכם.\nטוסיה ולב, אל תדאגו,\nהכל יהיה בסדר\nהטוב ביותר. מיולק\nעליכם לקחת 50 רובל.\nהחזיקו מעמד קרוב\nלשלום. שלכם, אברם.\nדרישת שלום לכל\nהמכרים, במיוחד ל\n[חנילו?], מאשה ג., איטקה\nו[דבוסיה?] ג. ומשפחת\nשאפי. לכל ה[חבר'ה?] [לא קריא]",
+    "people": [
+      "Tosia",
+      "Lew",
+      "Julka",
+      "Szaloma",
+      "Abram",
+      "Chanilu",
+      "Masza G.",
+      "Itka",
+      "Dwosia G.",
+      "Miszpacha Szafi"
+    ],
+    "places": [
+      "Mińsk",
+      "Odesy",
+      "Moskwie"
+    ],
+    "dates": [
+      "25/II 41"
+    ],
+    "notes": "Handwritten in ink on a small card; the bottom line is cramped and partially illegible."
+  }
+}
