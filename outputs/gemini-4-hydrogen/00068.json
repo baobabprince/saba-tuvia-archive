@@ -1,0 +1,29 @@
+{
+  "file": "00068.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00068.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 582,
+    "thought_tokens": 882,
+    "total_tokens": 2832
+  },
+  "result": {
+    "language": "German",
+    "transcription": "Fielgielibtes Kind Towus\nich bite Dich in giedenk one Dir,\nmir bengien zen one Dir, ich gievisse\nund kisse Dich fil mal, und di\nganze Famili gievist Dich jeder besunder\nDein gietrae Sara GrosMutter.\nzol dir sehr gut sein fon dein l. Fater M.\nKochany Towek!\nSerdecznie cię pozdrawiam i całuję twoja\nsiostrzyczka:\nBalka H.\n\nBitte zu grüssen unbekant deinem\nScheff unt seine Familie fon mir dein\nFater auch bitte baldige atwort umb\nzu schreiben alles genau mein l. Sohn\nTowek. Seperate grüssen hast du\nfon deine Kolegin Simek mit Leibel\nund fon alle bekannte sehr herzlich fiel\nmal gleich antwort",
+    "translation_he": "ילד אהוב מאוד טובוש,\nאני מבקשת ממך, אני חושבת עליך,\nאנחנו מתגעגעים אליך מאוד, אני דורשת בשלומך\nומנשקת אותך פעמים רבות, וכל\nהמשפחה דורשת בשלומך, כל אחד בנפרד.\nסבתך הנאמנה שרה.\nשיהיה לך טוב מאוד, מאביך היקר מ.\n\nטובק היקר!\nאני מברכת אותך בלבביות ומנשקת אותך, אחותך\nהקטנה:\nבלקה ה.\n\nאנא מסור דרישת שלום בלי להכיר את\nהבוס שלך ואת משפחתו ממני, אביך,\nוגם אבקש תשובה מהירה כדי\nלכתוב הכל במדויק, בני היקר\nטובק. דרישת שלום נפרדת יש לך\nמחברתך סימק עם לייבל\nומכל המכרים בלבביות רבה, פעמים\nרבות, ענה מיד.",
+    "people": [
+      "Towus",
+      "Sara",
+      "M.",
+      "Towek",
+      "Balka H.",
+      "Simek",
+      "Leibel"
+    ],
+    "places": [],
+    "dates": [],
+    "notes": "Handwritten letter on squared paper in German (with Yiddish-inflected spelling) and Polish, written by multiple family members (grandmother Sara, father M., sister Balka H.). Includes a hand-drawn decorative divider line."
+  }
+}

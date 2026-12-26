@@ -1,6 +1,6 @@
 # ציר זמן — ארכיון סבא טוביה
 
-נבנה אוטומטית מ־80 מסמכים שתומללו. תאריכים שלא ניתן היה לפענח מופיעים בסוף.
+נבנה אוטומטית מ־86 מסמכים שתומללו. תאריכים שלא ניתן היה לפענח מופיעים בסוף.
 
 ## 941
 
@@ -44,6 +44,7 @@
 - **1941** — [00039](00039.json) · Hydrogen (FEB 17 1941; 10.4.41) — J. Spiewak, G. Jaffe del Hüttner · 1001 Daisy Street, Clearfield, Pa. U.S.A., Ponevežys, Ramigalos 48
 - **1941** — [00040](00040.json) · Hydrogen (Feb 17, 1941) — Tomek, Esther, Bella
 - **30.1.1941** — [00050](00050.json) · Hydrogen (30/I 1941 r.) — חיים [בלאט?], אברהם הכהן, משה שפירא, שלמה [שמיז?] · מאסקווע, וולאדיוואסטאק, וולאדעוואסטאק
+- **23.2.1941** — [00057](00057.json) · Hydrogen (23.2.41; 28.2.41) — Trom Jey, Chaja · Поневеж, Panevėžys, Remigala 18
 - **7.3.1941** — [00030](00030.json) · Hydrogen (7/III 1941) — Lowku · Tarnów
 - **15.4.1941** — [00047](00047.json) · Hydrogen (15.04.41) — Tobiasz Hutner, A. [Szpigielman?] · Panevėžys, Л.С.С.Р., Ramigalos 48
 ## 1943
@@ -96,6 +97,11 @@
 - [00054](00054.json) · Hydrogen — מאמא, מאמן
 - [00056](00056.json) · Hydrogen (3/VI 41) — חיים
 - [00058](00058.json) · Hydrogen (12/II. 41) — לוי
+- [00059](00059.json) · Hydrogen (31.III.41) — Волф Фром, Ш. Капланский
+- [00060](00060.json) · Hydrogen (26/III; 26/11) — מאשע, מאטיל, ברוינער, רוזשע
+- [00064](00064.json) · Hydrogen — Tosia, Szymek, Luśka, Hanka
+- [00066](00066.json) · Hydrogen — Simek, Babciu, Wujciu Jochene, Towek
+- [00068](00068.json) · Hydrogen — Towus, Sara, M., Towek
 - [00335](../gemini-helium/00335.json) · Helium — אליזבט ברגנר
 - [00336](../gemini-helium/00336.json) · Helium
 - [00338](../gemini-helium/00338.json) · Helium

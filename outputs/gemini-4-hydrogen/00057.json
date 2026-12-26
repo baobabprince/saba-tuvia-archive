@@ -1,0 +1,34 @@
+{
+  "file": "00057.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00057.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 505,
+    "thought_tokens": 513,
+    "total_tokens": 2386
+  },
+  "result": {
+    "language": "Russian",
+    "transcription": "ПОЧТОВАЯ КАРТОЧКА\nс оплаченным ответом\nCARTE POSTALE\navec réponse payée\n\nПоневеж\nКуда Panevėžys [Лит?]\nНаименование места, где находится почта, и области или края, а для станций — наименование железной дороги.\nРайон, село или деревня.\nRemigala 18\nУлица, № дома и квартиры.\nКому [Trom Jey?]\nПодробное наименование адресата.\n\nАдрес отправителя / Adresse de l'expéditeur\nKauno [לא קריא]\nChaja [Зар...?]",
+    "translation_he": "גלוית דואר\nעם תשובה משולמת מראש\nגלוית דואר\nעם תשובה משולמת מראש\n\nפוניבז'\nלאן: פוניבז' [ליטא?]\nשם המקום שבו נמצא הדואר, והמחוז או החבל, ולתחנות — שם מסילת הברזל.\nנפה, כפר או יישוב.\nרמיגלה 18\nרחוב, מספר בית ודירה.\nלכבוד: [טרום ג'יי?]\nפירוט שם הנמען.\n\nכתובת השולח\nקובנה [לא קריא]\nחיה [זר...?]",
+    "people": [
+      "Trom Jey",
+      "Chaja"
+    ],
+    "places": [
+      "Поневеж",
+      "Panevėžys",
+      "Remigala 18",
+      "Kauno",
+      "Гомель",
+      "Минск"
+    ],
+    "dates": [
+      "23.2.41",
+      "28.2.41"
+    ],
+    "notes": "Soviet postcard with printed Russian and French text, handwritten address in pencil and blue ink. Postmarks from Gomel, Minsk (BSSR), and Panevėžys (Lithuanian SSR) from February 1941."
+  }
+}

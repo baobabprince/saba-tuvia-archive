@@ -1,0 +1,29 @@
+{
+  "file": "00066.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00066.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 597,
+    "thought_tokens": 940,
+    "total_tokens": 2905
+  },
+  "result": {
+    "language": "German",
+    "transcription": "dir dein Kolego Simek komt zu uns\nsehr oft und kimert zich mit dem\ngiertil wier haben dieses Jahr sehr ein schen\nferarbeit Simek helft uns mit arbeiten\nes freit Ihm sehr. dan fragst dich an\nob die Babciu komt es ist ein schen\nweter zo komt Sie jeden Tag alles ist\nGott lob gesund und der Wujciu Jochene\nhat noch das Geschäft wie du wirst\nbekomen schreiben fon Ameryka zolst\nuns gleich schreiben zu hauze. Lieber\nTowek Ich beht dich zolst schreiben was\ndu hast dir gekaufft Ich glaube das du hast dir\ngebraucht zu kaufen. ein handzeigeril?\nnicht wahr jedenfalls was du hast dir gekaufft\nzo zolst du schreiben dan kan Ich dir\nmitteilen es ist shon mehr wie fier\nwochen wie das Frailein Goldy komt\nnicht zu uns und letztens das brievel",
+    "translation_he": "לך, החבר שלך שימק בא אלינו\nלעתים קרובות מאוד ומטפל ב\nגינה [?], השנה עיבדנו אותה יפה מאוד,\nשימק עוזר לנו לעבוד,\nזה משמח אותו מאוד. ואז אתה שואל\nאם סבתא באה. יש מזג אוויר\nיפה, אז היא באה כל יום. הכל\nברוך השם בריא, והדוד יוכנה\nעדיין מחזיק בעסק. כשתקבל\nמכתב מאמריקה, עליך\nלכתוב לנו מיד הביתה. טווק\nהיקר, אני מבקש ממך שתכתוב מה\nקנית לעצמך. אני חושב שהיית\nצריך לקנות לעצמך שעון יד?\nנכון? בכל אופן, מה שקנית לעצמך,\nתכתוב, ואז אוכל\nלהודיע לך. עברו כבר יותר מארבעה\nשבועות מאז שהעלמה גולדי\nלא באה אלינו, ולאחרונה המכתב [הקצר]",
+    "people": [
+      "Simek",
+      "Babciu",
+      "Wujciu Jochene",
+      "Towek",
+      "Frailein Goldy"
+    ],
+    "places": [
+      "Ameryka"
+    ],
+    "dates": [],
+    "notes": "Handwritten in Latin script on grid paper; German with Yiddish and Polish linguistic influences."
+  }
+}

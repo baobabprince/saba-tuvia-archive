@@ -1,0 +1,32 @@
+{
+  "file": "00059.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00059.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 595,
+    "thought_tokens": 623,
+    "total_tokens": 2586
+  },
+  "result": {
+    "language": "Russian",
+    "transcription": "ПОЧТОВАЯ КАРТОЧКА\nс оплаченным ответом\nCARTE POSTALE\navec réponse payée\n\nПОЧТА 10 коп. СССР\n\nКуда: Лит. С.С.Р.\nНаименование места, где находится почта, и области или края, а для станций—наименование железной дороги.\nПоневеж.\nРайон, село или деревня.\nРемигалос 48\nУлица, № дома и квартиры.\nКому: Волф Фром.\nПодробное наименование адресата.\n\nАдрес отправителя / Adresse de l'expéditeur:\n[Ш. Капланский?]\nРостов н/Дону.\n\n[Штемпель: PANEVĖŽYS 31.III.41 C.]",
+    "translation_he": "גלוית דואר\nעם תשובה משולמת\nCARTE POSTALE\navec réponse payée\n\nדואר 10 קופייקות ברית המועצות\n\nלאן: ליטא ס.ס.ר. (הרפובליקה הסובייטית הסוציאליסטית הליטאית)\nשם המקום בו נמצא הדואר, והמחוז או האזור, ולתחנות — שם מסילת הברזל.\nפוניבז'.\nנפה, כפר או יישוב.\nרמיגלוס 48\nרחוב, מספר בית ודירה.\nלכבוד: וולף פרום.\nשם מלא של הנמען.\n\nכתובת השולח:\n[ש. קפלנסקי?]\nרוסטוב על הדון.\n\n[חותמת: PANEVĖŽYS 31.III.41 C.]",
+    "people": [
+      "Волф Фром",
+      "Ш. Капланский"
+    ],
+    "places": [
+      "Лит. С.С.Р.",
+      "Поневеж",
+      "Ремигалос 48",
+      "Ростов н/Дону",
+      "PANEVĖŽYS"
+    ],
+    "dates": [
+      "31.III.41"
+    ],
+    "notes": "Printed Soviet postcard with French subtitle, handwritten address in Russian, 10 kopecks USSR stamp, and a circular postmark from Panevėžys dated 31.III.41."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "file": "00064.JPG",
+  "source_url": "https://assets.yadvashem.org/image/upload/t_f_low_image/f_auto/v1/remote_media/documentation4/16/12612299_03263622/00064.JPG",
+  "model": "gemini-4-hydrogen",
+  "model_version": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1368,
+    "output_tokens": 850,
+    "thought_tokens": 837,
+    "total_tokens": 3055
+  },
+  "result": {
+    "language": "Polish",
+    "transcription": "II\nLecz nie martw się Tosia! życie jest mimowszystko piękne\ni warto żyć. Taka cudna wiosna tego roku tak mile już\nsłońce grzeje i wabi nas swemi promieniami, więc pocóż się\nmartwić, może się jeszcze kiedyś zobaczymy, a wtedy napewno\nśmiać się będę serdecznie z tych wszystkich bzdur. - .....\nBywamy to jest ja, Szymek i Luśka często u Was w domu,\ngdzie bardzo mile z Twoją Mamusią wspominamy ubiegłe\nlata, gdy zgrani i zlani potem goniliśmy z Góry Marcina,\naby u Was w Waszym potulnym mieszkaniu szukać\nschronienia, napoić zakurzone prochem usta trochą\nświeżą orzeźwiającą wodą, a potem krótki odpoczynek\ni jazda do domu! I tak nam było dobrze, młodzi,\nsilni, uśmiechnięci. Widzę jak się uśmiechasz, mimo-\nwoli prawda? ale powiedz szczerze czy to nie było piękne?\nTwoja Mamusia chętnie nas widuje i dlatego nasze wi-\nzyty są dość częste, Hanka zaś przychodzi do mnie no i jak\nCi się to podoba? Z Leibkiem Rozencweigiem mało się spoty-\nkamy, bardzo go nie lubię, dziwię się, że zaliczyłeś go do grona\nnaszych przyjaciół, wiesz przecież jaki on jest.",
+    "translation_he": "II\nאך אל תדאגי טוסיה! החיים יפים למרות הכול\nוכדאי לחיות. אביב כה נפלא השנה, השמש כבר מחממת\nכה בנעימות ומפתה אותנו בקרניה, אז למה\nלדאוג, אולי עוד נתראה מתישהו, ואז בוודאי\nאצחק מכל הלב על כל השטויות האלה. - .....\nאנו מבקרים, כלומר אני, שימק ולושקה, לעיתים קרובות בביתכם,\nשם אנו מעלים זיכרונות נעימים מאוד עם אמא שלך על השנים\nשחלפו, כשהיינו מגובשים ומיוזעים ורצנו מהר מרצין,\nכדי לחפש מקלט בדירתכם השלווה,\nלהרוות את השפתיים המאובקות במעט\nמים טריים ומרעננים, ואחר כך מנוחה קצרה\nונסיעה הביתה! והיה לנו כל כך טוב, צעירים,\nחזקים, מחייכים. אני רואה איך את מחייכת, בעל-\nכורחך נכון? אבל תגידי בכנות, האם זה לא היה יפה?\nאמא שלך שמחה לראות אותנו ולכן הביקורים\nשלנו תכופים למדי, והנקה באה אליי, נו ואיך\nזה מוצא חן בעינייך? עם לייבק רוזנצווייג אנו נפגשים\nמעט, אני מאוד לא אוהב אותו, אני מתפלא שצירפת אותו לחוג\nחברינו, הרי את יודעת איך הוא.",
+    "people": [
+      "Tosia",
+      "Szymek",
+      "Luśka",
+      "Hanka",
+      "Leibkiem Rozencweigiem"
+    ],
+    "places": [
+      "Góry Marcina"
+    ],
+    "dates": [],
+    "notes": "Handwritten letter in Polish, numbered 'II' at the top. Fold creases visible across the page."
+  }
+}
